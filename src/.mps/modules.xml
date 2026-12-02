@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="MPSProject">
+    <projectModules>
+      <modulePath path="$PROJECT_DIR$/languages/verbal.cmftbl/verbal.cmftbl.mpl" folder="" />
+      <modulePath path="$PROJECT_DIR$/languages/verbal.generator.tex/verbal.generator.tex.mpl" folder="" />
+      <modulePath path="$PROJECT_DIR$/languages/verbal.kotlin.source/verbal.kotlin.source.mpl" folder="" />
+      <modulePath path="$PROJECT_DIR$/languages/verbal.kotlin/verbal.kotlin.mpl" folder="" />
+      <modulePath path="$PROJECT_DIR$/languages/verbal.stars.link/verbal.stars.link.mpl" folder="" />
+      <modulePath path="$PROJECT_DIR$/languages/verbal.tex/verbal.tex.mpl" folder="" />
+      <modulePath path="$PROJECT_DIR$/languages/verbal.util/verbal.util.mpl" folder="" />
+      <modulePath path="$PROJECT_DIR$/languages/verbal.visual/verbal.visual.mpl" folder="" />
+      <modulePath path="$PROJECT_DIR$/languages/verbal/verbal.mpl" folder="" />
+      <modulePath path="$PROJECT_DIR$/solutions/sandbox/sandbox.msd" folder="" />
+      <modulePath path="$PROJECT_DIR$/solutions/visSand/visualSandbox.msd" folder="" />
+    </projectModules>
+  </component>
+</project>
