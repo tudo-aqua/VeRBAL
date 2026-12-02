@@ -15,6 +15,10 @@
 
 ---
 
+VeRBAL is a visual domain-specific language that lets domain experts specify behavioral requirements for automated driving, such as traffic rules, without writing formal logic by hand. Requirements are translated into formulas in [CMFTBL](https://github.com/tudo-aqua/stars) and into monitors for the [STARS](https://tudo-aqua.github.io/stars/) framework ([GitHub](https://github.com/tudo-aqua/stars)), which uses them to classify and validate recorded driving scenarios.
+
+More about the project: [VeRBAL at AQUA, TU Dortmund](https://aqua.cs.tu-dortmund.de/research/projects/verbal/)
+
 ## 🛠️ Setup
 
 Requires [JetBrains MPS 2025.1](https://www.jetbrains.com/mps/download/previous.html) and [MPSExtensions](https://github.com/jetbrains/mps-extensions/releases) 2025.1. Everything else is included in the repository.
