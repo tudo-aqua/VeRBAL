@@ -50,7 +50,6 @@
         <child id="6309174178045080272" name="value" index="2rZKaG" />
         <child id="204457583199270290" name="doc" index="2KV5i4" />
       </concept>
-      <concept id="6309174178045080268" name="verbal.kotlin.source.structure.IKotlinValue" flags="ngI" index="2rZKaK" />
       <concept id="6309174178029640411" name="verbal.kotlin.source.structure.KotlinEnumerationMember" flags="ng" index="2s2aEB" />
       <concept id="6309174178029640404" name="verbal.kotlin.source.structure.KotlinEnumeration" flags="ng" index="2s2aEC">
         <child id="6309174178029640418" name="member" index="2s2aEu" />
@@ -284,6 +283,9 @@
       <concept id="4770486813625671355" name="verbal.kotlin.structure.BooleanLiteral" flags="ng" index="pSZb0">
         <property id="4770486813625671428" name="value" index="pSZdZ" />
       </concept>
+      <concept id="4770486813624979408" name="verbal.kotlin.structure.StringLiteral" flags="ng" index="pYmeF">
+        <property id="4770486813624979472" name="value" index="pYnLF" />
+      </concept>
       <concept id="2469507443651761202" name="verbal.kotlin.structure.BinaryExpression" flags="ng" index="2ZjEvt">
         <child id="2469507443651761322" name="right" index="2ZjEt5" />
         <child id="2469507443651761294" name="left" index="2ZjEtx" />
@@ -311,23 +313,25 @@
   </registry>
   <node concept="bUwia" id="5ueG7N7y62g">
     <property role="TrG5h" value="main" />
-    <node concept="3aamgX" id="5ueG7N8Gh_2" role="3acgRq">
+    <node concept="3aamgX" id="62MojEka3B0" role="3acgRq">
       <property role="36QftV" value="true" />
       <ref role="30HIoZ" to="i0ns:53SsGmkkrBt" resolve="IDataModelTypeDefinition" />
-      <node concept="gft3U" id="5ueG7N8Ourh" role="1lVwrX">
-        <node concept="2VYdi" id="5ueG7N8Ourm" role="gfFT$">
-          <node concept="1sPUBX" id="5ueG7N8Ouro" role="lGtFl">
+      <node concept="gft3U" id="62MojEka3F2" role="1lVwrX">
+        <node concept="pYmeF" id="62MojEka3Fb" role="gfFT$">
+          <property role="pYnLF" value="IDataModelTypeDefinition" />
+          <node concept="1sPUBX" id="62MojEka3Gf" role="lGtFl">
             <ref role="v9R2y" node="5ueG7N8Gh_4" resolve="IDataModelTypeDefinition_Switch" />
           </node>
         </node>
       </node>
     </node>
-    <node concept="3aamgX" id="5ueG7Nafsiq" role="3acgRq">
+    <node concept="3aamgX" id="62MojEka3S2" role="3acgRq">
       <property role="36QftV" value="true" />
       <ref role="30HIoZ" to="i0ns:2CzeTUGWnjl" resolve="AbstractClassMember" />
-      <node concept="gft3U" id="5ueG7Nafsyp" role="1lVwrX">
-        <node concept="2VYdi" id="5ueG7Nafsyr" role="gfFT$">
-          <node concept="1sPUBX" id="5ueG7Nafsyu" role="lGtFl">
+      <node concept="gft3U" id="62MojEka3V5" role="1lVwrX">
+        <node concept="pYmeF" id="62MojEka3Vh" role="gfFT$">
+          <property role="pYnLF" value="AbstractClassMember" />
+          <node concept="1sPUBX" id="62MojEka3VC" role="lGtFl">
             <ref role="v9R2y" node="5ueG7Nafsis" resolve="AbstractClassMember_Switch" />
           </node>
         </node>
@@ -493,12 +497,13 @@
         </node>
       </node>
     </node>
-    <node concept="3aamgX" id="5eGqi9EfU1t" role="3acgRq">
+    <node concept="3aamgX" id="62MojEka47r" role="3acgRq">
       <property role="36QftV" value="true" />
       <ref role="30HIoZ" to="i0ns:295sYYt0H67" resolve="Expression" />
-      <node concept="gft3U" id="5eGqi9EfU6g" role="1lVwrX">
-        <node concept="2VYdi" id="5eGqi9EfU6i" role="gfFT$">
-          <node concept="1sPUBX" id="5eGqi9EfU6l" role="lGtFl">
+      <node concept="gft3U" id="62MojEka4Pa" role="1lVwrX">
+        <node concept="pYmeF" id="62MojEka5nc" role="gfFT$">
+          <property role="pYnLF" value="Expression" />
+          <node concept="1sPUBX" id="62MojEka5np" role="lGtFl">
             <ref role="v9R2y" node="5eGqi9EfU6m" resolve="Expression_Switch" />
           </node>
         </node>
@@ -1005,7 +1010,9 @@
     </node>
     <node concept="2rKimU" id="5eGqi9E7q$y" role="2iy4QX">
       <property role="TrG5h" value="predicate" />
-      <node concept="2rZKaK" id="5eGqi9E7q$z" role="2rZKaG" />
+      <node concept="2rKimQ" id="62MojEktlo0" role="2rZKaG">
+        <property role="TrG5h" value="testPredicate" />
+      </node>
       <node concept="2b32R4" id="5eGqi9E7q_v" role="lGtFl">
         <node concept="3JmXsc" id="5eGqi9E7q_y" role="2P8S$">
           <node concept="3clFbS" id="5eGqi9E7q_z" role="2VODD2">
@@ -1104,12 +1111,13 @@
   <node concept="jVnub" id="5eGqi9EfU6m">
     <property role="TrG5h" value="Expression_Switch" />
     <property role="3GE5qa" value="predicates" />
-    <node concept="3aamgX" id="5eGqi9EwF9a" role="3aUrZf">
+    <node concept="3aamgX" id="62MojEjVD0n" role="3aUrZf">
       <property role="36QftV" value="true" />
       <ref role="30HIoZ" to="i0ns:295sYYt51rl" resolve="UnaryExpression" />
-      <node concept="gft3U" id="5eGqi9EU0DI" role="1lVwrX">
-        <node concept="2VYdi" id="5eGqi9EU0DK" role="gfFT$">
-          <node concept="1sPUBX" id="5eGqi9EU0DN" role="lGtFl">
+      <node concept="gft3U" id="62MojEjVD5t" role="1lVwrX">
+        <node concept="pYmeF" id="62MojEjVD5$" role="gfFT$">
+          <property role="pYnLF" value="Unary Expression" />
+          <node concept="1sPUBX" id="62MojEjVD5Q" role="lGtFl">
             <ref role="v9R2y" node="5eGqi9EU0DD" resolve="UnaryExpression_Switch" />
           </node>
         </node>
@@ -1322,12 +1330,13 @@
   <node concept="jVnub" id="5eGqi9EU0DD">
     <property role="3GE5qa" value="predicates.unary" />
     <property role="TrG5h" value="UnaryExpression_Switch" />
-    <node concept="3aamgX" id="5eGqi9EU0DO" role="3aUrZf">
+    <node concept="3aamgX" id="62MojEka2TB" role="3aUrZf">
       <property role="36QftV" value="true" />
       <ref role="30HIoZ" to="i0ns:59GwLWXUOui" resolve="LocalVariableScopeExpression" />
-      <node concept="gft3U" id="5eGqi9F2tf9" role="1lVwrX">
-        <node concept="2VYdi" id="5eGqi9F2tfb" role="gfFT$">
-          <node concept="1sPUBX" id="5eGqi9F2tfe" role="lGtFl">
+      <node concept="gft3U" id="62MojEka2TD" role="1lVwrX">
+        <node concept="pYmeF" id="62MojEka2U6" role="gfFT$">
+          <property role="pYnLF" value="Local Variable Scope Expression" />
+          <node concept="1sPUBX" id="62MojEka2Uo" role="lGtFl">
             <ref role="v9R2y" node="5eGqi9EU0Lo" resolve="LocalVariableScopeExpression_Switch" />
           </node>
         </node>
