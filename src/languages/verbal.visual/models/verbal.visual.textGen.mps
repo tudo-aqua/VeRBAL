@@ -4831,7 +4831,7 @@
                 <property role="TrG5h" value="otherName" />
                 <node concept="17QB3L" id="7mndnVe4oaX" role="1tU5fm" />
                 <node concept="Xl_RD" id="7mndnVe4s3y" role="33vP2m">
-                  <property role="Xl_RC" value="!!OTHER_NAME_WRONG! !&quot;" />
+                  <property role="Xl_RC" value="OTHER_NAME_WRONG" />
                 </node>
               </node>
             </node>
