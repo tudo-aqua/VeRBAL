@@ -11,7 +11,7 @@
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
     <import index="eitg" ref="r:bb1ba525-6a31-4007-b8e5-3b394c346fdf(verbal.cmftbl.structure)" />
     <import index="i0ns" ref="r:8dad3e06-460c-4837-b0b8-037782a7419e(verbal.kotlin.structure)" />
-    <import index="g69y" ref="r:5286741f-949c-468e-a112-1720b4ed0f77(verbal.structure)" implicit="true" />
+    <import index="g69y" ref="r:5286741f-949c-468e-a112-1720b4ed0f77(verbal.structure)" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
   </imports>
   <registry>
@@ -86,7 +86,6 @@
       <concept id="5765556193690568670" name="verbal.tex.structure.TeXLineContainer" flags="ng" index="39up$h">
         <child id="5765556193690568671" name="lines" index="39up$g" />
       </concept>
-      <concept id="5765556193692122884" name="verbal.tex.structure.ITeXLineContainer" flags="ngI" index="39$i7b" />
       <concept id="5765556193694180585" name="verbal.tex.structure.TeXHorizontalLine" flags="ng" index="39GFCA">
         <child id="5765556193694180587" name="lines" index="39GFC$" />
       </concept>
@@ -247,16 +246,16 @@
           <node concept="38II8H" id="503nGYpGug9" role="39up$g">
             <property role="38II8G" value="\begin{align}" />
           </node>
-          <node concept="39$i7b" id="503nGYpGqnb" role="39up$g">
-            <node concept="29HgVG" id="503nGYpGtPV" role="lGtFl">
-              <node concept="3NFfHV" id="503nGYpGtPW" role="3NFExx">
-                <node concept="3clFbS" id="503nGYpGtPX" role="2VODD2">
-                  <node concept="3clFbF" id="503nGYpGtQ3" role="3cqZAp">
-                    <node concept="2OqwBi" id="503nGYpGtPY" role="3clFbG">
-                      <node concept="3TrEf2" id="503nGYpGtQ1" role="2OqNvi">
+          <node concept="38II8H" id="62MojEjChav" role="39up$g">
+            <node concept="29HgVG" id="62MojEjChfW" role="lGtFl">
+              <node concept="3NFfHV" id="62MojEjChfX" role="3NFExx">
+                <node concept="3clFbS" id="62MojEjChfY" role="2VODD2">
+                  <node concept="3clFbF" id="62MojEjChg4" role="3cqZAp">
+                    <node concept="2OqwBi" id="62MojEjChfZ" role="3clFbG">
+                      <node concept="3TrEf2" id="62MojEjChg2" role="2OqNvi">
                         <ref role="3Tt5mk" to="g69y:295sYYsOPFK" resolve="expression" />
                       </node>
-                      <node concept="30H73N" id="503nGYpGtQ2" role="2Oq$k0" />
+                      <node concept="30H73N" id="62MojEjChg3" role="2Oq$k0" />
                     </node>
                   </node>
                 </node>
