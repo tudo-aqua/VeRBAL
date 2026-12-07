@@ -356,6 +356,7 @@
       </node>
       <node concept="PMmxH" id="2CzeTUIfw89" role="3EZMnx">
         <ref role="PMmxG" node="2CzeTUIfw0k" resolve="ClassDefinitionMembers" />
+        <node concept="2jxsUO" id="62MojEmJP3y" role="lGtFl" />
       </node>
       <node concept="3F0ifn" id="295sYYsOdtg" role="3EZMnx">
         <property role="3F0ifm" value="}" />
