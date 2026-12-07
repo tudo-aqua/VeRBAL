@@ -82,7 +82,7 @@
     <node concept="2YywU5" id="62MojEmJOyP" role="33tMuL">
       <property role="TrG5h" value="Test" />
       <property role="1Kxrne" value="false" />
-      <property role="2YyI4s" value="false" />
+      <property role="2YyI4s" value="true" />
       <ref role="2RU2$f" node="62MojEmJOy2" resolve="EntityType" />
       <node concept="1iiXHo" id="62MojEmJOzC" role="27cWwJ">
         <property role="TrG5h" value="testField" />

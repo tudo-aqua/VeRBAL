@@ -201,6 +201,9 @@
       <concept id="1154032098014" name="jetbrains.mps.baseLanguage.structure.AbstractLoopStatement" flags="nn" index="2LF5Ji">
         <child id="1154032183016" name="body" index="2LFqv$" />
       </concept>
+      <concept id="1081516740877" name="jetbrains.mps.baseLanguage.structure.NotExpression" flags="nn" index="3fqX7Q">
+        <child id="1081516765348" name="expression" index="3fr31v" />
+      </concept>
       <concept id="1197027756228" name="jetbrains.mps.baseLanguage.structure.DotExpression" flags="nn" index="2OqwBi">
         <child id="1197027771414" name="operand" index="2Oq$k0" />
         <child id="1197027833540" name="operation" index="2OqNvi" />
@@ -1195,9 +1198,29 @@
           <ref role="1NtTu8" to="i0ns:295sYYsNTbN" resolve="abstract" />
           <ref role="1k5W1q" node="3X4lOwJ_gj3" resolve="Constant" />
         </node>
-        <node concept="1kHk_G" id="1VrBQk00002" role="3EZMnx">
-          <ref role="1NtTu8" to="i0ns:1VrBQs00003" resolve="open" />
-          <ref role="1k5W1q" node="3X4lOwJ_gj3" resolve="Constant" />
+        <node concept="1QoScp" id="1VrBQk20010" role="3EZMnx">
+          <property role="1QpmdY" value="true" />
+          <node concept="pkWqt" id="1VrBQk20001" role="3e4ffs">
+            <node concept="3clFbS" id="1VrBQk20002" role="2VODD2">
+              <node concept="3clFbF" id="1VrBQk20003" role="3cqZAp">
+                <node concept="2OqwBi" id="1VrBQk20005" role="3clFbG">
+                  <node concept="pncrf" id="1VrBQk20006" role="2Oq$k0" />
+                  <node concept="3TrcHB" id="1VrBQk20007" role="2OqNvi">
+                    <ref role="3TsBF5" to="i0ns:295sYYsNTbN" resolve="abstract" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3F0ifn" id="1VrBQk20011" role="1QoS34">
+            <node concept="11L4FC" id="1VrBQk20012" role="3F10Kt">
+              <property role="VOm3f" value="true" />
+            </node>
+          </node>
+          <node concept="1kHk_G" id="1VrBQk00002" role="1QoVPY">
+            <ref role="1NtTu8" to="i0ns:1VrBQs00003" resolve="open" />
+            <ref role="1k5W1q" node="3X4lOwJ_gj3" resolve="Constant" />
+          </node>
         </node>
         <node concept="1kHk_G" id="53SsGmkTOUf" role="3EZMnx">
           <ref role="1NtTu8" to="skxi:53SsGmkTOKY" resolve="actor" />

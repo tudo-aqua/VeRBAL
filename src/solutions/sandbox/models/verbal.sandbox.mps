@@ -171,7 +171,7 @@
     </node>
   </node>
   <node concept="1_F75V" id="7FX_o5Fk2Hf">
-    <property role="TrG5h" value="Tesst" />
+    <property role="TrG5h" value="Test" />
     <ref role="1_2B_q" node="7FX_o5Fk2DW" resolve="TestDataModel" />
   </node>
 </model>
