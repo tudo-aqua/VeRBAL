@@ -485,9 +485,14 @@
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
         <property id="1193676396447" name="virtualPackage" index="3GE5qa" />
+        <child id="5169995583184591170" name="smodelAttribute" index="lGtFl" />
       </concept>
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+      <concept id="4222318806802425298" name="jetbrains.mps.lang.core.structure.SuppressErrorsAnnotation" flags="ng" index="15s5l7">
+        <property id="8575328350543493365" name="message" index="huDt6" />
+        <property id="2423417345669755629" name="filter" index="1eyWvh" />
       </concept>
     </language>
     <language id="3bdedd09-792a-4e15-a4db-83970df3ee86" name="de.itemis.mps.editor.collapsible">
@@ -2516,6 +2521,10 @@
           <node concept="2fs66k" id="4AdcqOHGejt" role="2fs69h">
             <node concept="3clFbS" id="4AdcqOHGeju" role="2VODD2">
               <node concept="3clFbF" id="4AdcqOHGeUj" role="3cqZAp">
+                <node concept="15s5l7" id="62MojElUKA$" role="lGtFl">
+                  <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Warning: The node 'delete' is an instance of deprecated concept&quot;;FLAVOUR_RULE_ID=&quot;[r:cec599e3-51d2-48a7-af31-989e3cbd593c(jetbrains.mps.lang.core.typesystem)/8524227390952646895]&quot;;" />
+                  <property role="huDt6" value="Warning: The node 'delete' is an instance of deprecated concept" />
+                </node>
                 <node concept="2OqwBi" id="4AdcqOHGf5m" role="3clFbG">
                   <node concept="37u81S" id="4AdcqOHGeUi" role="2Oq$k0" />
                   <node concept="1PgB_6" id="4AdcqOHGflH" role="2OqNvi" />
@@ -2573,6 +2582,10 @@
           <node concept="2fs66k" id="4AdcqOHGdCM" role="1ide8m">
             <node concept="3clFbS" id="4AdcqOHGdCN" role="2VODD2">
               <node concept="3clFbF" id="4AdcqOHGdJ$" role="3cqZAp">
+                <node concept="15s5l7" id="62MojElPTrS" role="lGtFl">
+                  <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Warning: The node 'delete' is an instance of deprecated concept&quot;;FLAVOUR_RULE_ID=&quot;[r:cec599e3-51d2-48a7-af31-989e3cbd593c(jetbrains.mps.lang.core.typesystem)/8524227390952646895]&quot;;" />
+                  <property role="huDt6" value="Warning: The node 'delete' is an instance of deprecated concept" />
+                </node>
                 <node concept="2OqwBi" id="4AdcqOHGdTB" role="3clFbG">
                   <node concept="37u81S" id="4AdcqOHGdJz" role="2Oq$k0" />
                   <node concept="1PgB_6" id="4AdcqOHGeiV" role="2OqNvi" />
@@ -2642,6 +2655,10 @@
           <node concept="2fs66k" id="4AdcqOIdM3K" role="1ide8m">
             <node concept="3clFbS" id="4AdcqOIdM3L" role="2VODD2">
               <node concept="3clFbF" id="4AdcqOIdMly" role="3cqZAp">
+                <node concept="15s5l7" id="62MojElfw52" role="lGtFl">
+                  <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Warning: The node 'delete' is an instance of deprecated concept&quot;;FLAVOUR_RULE_ID=&quot;[r:cec599e3-51d2-48a7-af31-989e3cbd593c(jetbrains.mps.lang.core.typesystem)/8524227390952646895]&quot;;" />
+                  <property role="huDt6" value="Warning: The node 'delete' is an instance of deprecated concept" />
+                </node>
                 <node concept="2OqwBi" id="4AdcqOIdMv_" role="3clFbG">
                   <node concept="37u81S" id="4AdcqOIdMlx" role="2Oq$k0" />
                   <node concept="1PgB_6" id="4AdcqOIdN4H" role="2OqNvi" />
