@@ -670,9 +670,9 @@
     </node>
     <node concept="1TJgyj" id="59GwLWXUOxq" role="1TKVEi">
       <property role="IQ2ns" value="5939266178800896090" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="fieldReference" />
       <property role="20lbJX" value="fLJekj4/_1" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
       <ref role="20lvS9" node="eBSBXhV3tf" resolve="VariableAccessExpression" />
     </node>
     <node concept="PrWs8" id="eBSBXhoXcw" role="PzmwI">
@@ -924,7 +924,7 @@
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="2CzeTUGWnjl" resolve="AbstractClassMember" />
     </node>
-    <node concept="1TJgyj" id="UokdqUoYfUP" role="1TKVEi">
+    <node concept="1TJgyj" id="aokdqUoYfUP" role="1TKVEi">
       <property role="IQ2ns" value="6358009877460784196" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="arguments" />
