@@ -7133,29 +7133,6 @@
             </node>
           </node>
         </node>
-        <node concept="3cpWs8" id="5Snzbdrp$lu" role="3cqZAp">
-          <node concept="3cpWsn" id="5Snzbdrp$lv" role="3cpWs9">
-            <property role="TrG5h" value="ASPHALT_DARK" />
-            <node concept="3uibUv" id="5Snzbdrp$lw" role="1tU5fm">
-              <ref role="3uigEE" to="z60i:~Color" resolve="Color" />
-            </node>
-            <node concept="2ShNRf" id="5Snzbdrp$lx" role="33vP2m">
-              <node concept="1pGfFk" id="5Snzbdrp$ly" role="2ShVmc">
-                <property role="373rjd" value="true" />
-                <ref role="37wK5l" to="z60i:~Color.&lt;init&gt;(int,int,int)" resolve="Color" />
-                <node concept="3cmrfG" id="5Snzbdrp$lz" role="37wK5m">
-                  <property role="3cmrfH" value="65" />
-                </node>
-                <node concept="3cmrfG" id="5Snzbdrp$l$" role="37wK5m">
-                  <property role="3cmrfH" value="57" />
-                </node>
-                <node concept="3cmrfG" id="5Snzbdrp$l_" role="37wK5m">
-                  <property role="3cmrfH" value="70" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
         <node concept="3cpWs8" id="5Snzbdrp$lA" role="3cqZAp">
           <node concept="3cpWsn" id="5Snzbdrp$lB" role="3cpWs9">
             <property role="TrG5h" value="PANEL_WIDTH" />
@@ -9578,7 +9555,6 @@
           <node concept="3cpWsn" id="u99FrcUMkJ" role="3cpWs9">
             <property role="TrG5h" value="changed" />
             <node concept="10P_77" id="u99FrcUMkE" role="1tU5fm" />
-            <node concept="3clFbT" id="u99FrcUXDc" role="33vP2m" />
           </node>
         </node>
         <node concept="3clFbH" id="u99FrcW3xR" role="3cqZAp" />

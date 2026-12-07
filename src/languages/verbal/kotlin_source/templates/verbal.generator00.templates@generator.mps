@@ -25,17 +25,14 @@
       <concept id="6309174177918500757" name="verbal.kotlin.source.structure.Comment" flags="ng" index="2jq8ZD">
         <property id="6309174177918500761" name="content" index="2jq8Z_" />
       </concept>
+      <concept id="3036336126555473934" name="verbal.kotlin.source.structure.KotlinClassSuperclassInheritance" flags="ng" index="2o9neg">
+        <property id="2318764509871234502" name="superclassName" index="1Kxrnf" />
+      </concept>
       <concept id="3036336126555473925" name="verbal.kotlin.source.structure.KotlinClass" flags="ng" index="2o9ner">
         <property id="3036336126555473943" name="paramString" index="2o9ne9" />
-        <property id="3036336126555473928" name="abstract" index="1VrQa1" />
-        <property id="2318764509871234501" name="open" index="1VrQa2" />
-        <child id="3036336126555473940" name="superclass" index="1VrQa3" />
         <child id="3036336126555551903" name="content" index="2o94c1" />
+        <child id="3036336126555473940" name="superclass" index="2o9nea" />
         <child id="204457583173368328" name="docString" index="2Mu9Gu" />
-      </concept>
-      <concept id="3036336126555473934" name="verbal.kotlin.source.structure.KotlinClassSuperclassInheritance" flags="ng" index="1VrQa4">
-        <property id="2318764509871234502" name="superclassName" index="1VrQa5" />
-        <property id="3036336126555473936" name="paramString" index="1VrQa6" />
       </concept>
       <concept id="3036336126549122248" name="verbal.kotlin.source.structure.KotlinFileImport" flags="ng" index="2rxAtm" />
       <concept id="3036336126549122242" name="verbal.kotlin.source.structure.KotlinFile" flags="ng" index="2rxAts">
@@ -599,8 +596,8 @@
         <node concept="2o9ner" id="5ueG7N8OvOv" role="gfFT$">
           <property role="TrG5h" value="name" />
           <property role="2o9ne9" value="params" />
-          <node concept="1VrQa4" id="1VrBQg00019" role="1VrQa3">
-            <property role="1VrQa5" value="Superclass" />
+          <node concept="2o9neg" id="1VrBQg00019" role="2o9nea">
+            <property role="1Kxrnf" value="Superclass" />
             <node concept="1W57fq" id="1VrBQg00020" role="lGtFl">
               <node concept="3IZrLx" id="1VrBQg00021" role="3IZSJc">
                 <node concept="3clFbS" id="1VrBQg00022" role="2VODD2">
@@ -618,7 +615,7 @@
                 </node>
               </node>
             </node>
-  <node concept="17Uvod" id="1VrBQg00024" role="lGtFl">
+            <node concept="17Uvod" id="1VrBQg00024" role="lGtFl">
               <property role="2qtEX9" value="superclassName" />
               <property role="P4ACc" value="46c22b75-8b98-4c24-9853-1885de660eb5/3036336126555473934/2318764509871234502" />
               <node concept="3zFVjK" id="1VrBQg00025" role="3zH0cK">
@@ -639,7 +636,7 @@
                 </node>
               </node>
             </node>
-  <node concept="17Uvod" id="1VrBQg00032" role="lGtFl">
+            <node concept="17Uvod" id="1VrBQg00032" role="lGtFl">
               <property role="2qtEX9" value="paramString" />
               <property role="P4ACc" value="46c22b75-8b98-4c24-9853-1885de660eb5/3036336126555473934/3036336126555473936" />
               <node concept="3zFVjK" id="1VrBQg00033" role="3zH0cK">
@@ -774,14 +771,14 @@
                     <node concept="liA8E" id="1VrBQg00047" role="2OqNvi">
                       <ref role="37wK5l" to="wyt6:~StringBuilder.append(java.lang.String)" resolve="append" />
                       <node concept="2OqwBi" id="1VrBQg00048" role="37wK5m">
-                    <node concept="30H73N" id="1VrBQg00049" role="2Oq$k0" />
-                    <node concept="2qgKlT" id="1VrBQg00050" role="2OqNvi">
-                      <ref role="37wK5l" to="nh3v:1VrBQb00001" resolve="getInheritedConstructorString" />
-                      <node concept="3clFbT" id="1VrBQg00051" role="37wK5m">
-                        <property role="3clFbU" value="true" />
+                        <node concept="30H73N" id="1VrBQg00049" role="2Oq$k0" />
+                        <node concept="2qgKlT" id="1VrBQg00050" role="2OqNvi">
+                          <ref role="37wK5l" to="nh3v:1VrBQb00001" resolve="getInheritedConstructorString" />
+                          <node concept="3clFbT" id="1VrBQg00051" role="37wK5m">
+                            <property role="3clFbU" value="true" />
+                          </node>
+                        </node>
                       </node>
-                    </node>
-                  </node>
                     </node>
                   </node>
                 </node>
