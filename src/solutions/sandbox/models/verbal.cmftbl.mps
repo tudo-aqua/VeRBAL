@@ -28,6 +28,9 @@
       <concept id="2469507443647806826" name="verbal.kotlin.structure.ClassDefinition" flags="ng" index="2YywU5">
         <property id="5872846259994059057" name="interface" index="2qVuIZ" />
         <property id="204457583130795901" name="documentation" index="2GWNTF" />
+        <property id="2469507443647812339" name="abstract" index="2YyI4s" />
+        <property id="2318764509871234503" name="open" index="1Kxrne" />
+        <reference id="204457583249868825" name="superclass" index="2RU2$f" />
         <child id="3036336126472287153" name="members" index="27cWwJ" />
       </concept>
       <concept id="2469507443648658596" name="verbal.kotlin.structure.KObjectType" flags="ng" index="2YAgXb">
@@ -61,8 +64,8 @@
       <node concept="1iiXHo" id="62MojEmJOy6" role="27cWwJ">
         <property role="TrG5h" value="ego" />
         <property role="2MJ41x" value="The ego [EntityType]" />
-        <node concept="2YAgXb" id="62MojEmJOy7" role="1iiXJw">
-          <ref role="2YAgWb" node="62MojEmJOy2" resolve="EntityType" />
+        <node concept="2YAgXb" id="62MojEpkPxW" role="1iiXJw">
+          <ref role="2YAgWb" node="62MojEmJOyP" resolve="Test" />
         </node>
       </node>
     </node>
@@ -78,6 +81,9 @@
     </node>
     <node concept="2YywU5" id="62MojEmJOyP" role="33tMuL">
       <property role="TrG5h" value="Test" />
+      <property role="1Kxrne" value="false" />
+      <property role="2YyI4s" value="false" />
+      <ref role="2RU2$f" node="62MojEmJOy2" resolve="EntityType" />
       <node concept="1iiXHo" id="62MojEmJOzC" role="27cWwJ">
         <property role="TrG5h" value="testField" />
         <node concept="2YAgXb" id="62MojEmJO$m" role="1iiXJw">

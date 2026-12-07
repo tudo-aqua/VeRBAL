@@ -217,6 +217,9 @@
         <node concept="1kHk_G" id="5ueG7N4KP8m" role="3EZMnx">
           <ref role="1NtTu8" to="je3i:2CzeTUM1$w7" resolve="data" />
         </node>
+        <node concept="1kHk_G" id="1VrBQe00001" role="3EZMnx">
+          <ref role="1NtTu8" to="je3i:1VrBQs00001" resolve="open" />
+        </node>
         <node concept="3F0ifn" id="2CzeTUM1$xk" role="3EZMnx">
           <property role="3F0ifm" value="class" />
         </node>
@@ -237,6 +240,9 @@
           <node concept="11L4FC" id="2CzeTUM1$x$" role="3F10Kt">
             <property role="VOm3f" value="true" />
           </node>
+        </node>
+        <node concept="3F1sOY" id="1VrBQe00002" role="3EZMnx">
+          <ref role="1NtTu8" to="je3i:2CzeTUM1$wk" resolve="superclass" />
         </node>
         <node concept="3F0ifn" id="2CzeTUM1$xD" role="3EZMnx">
           <property role="3F0ifm" value="{" />
@@ -269,6 +275,33 @@
       </node>
       <node concept="3F0ifn" id="2CzeTUM1$xH" role="3EZMnx">
         <property role="3F0ifm" value="}" />
+      </node>
+    </node>
+  </node>
+  <node concept="24kQdi" id="1VrBQe00003">
+    <ref role="1XX52x" to="je3i:2CzeTUM1$we" resolve="KotlinClassSuperclassInheritance" />
+    <node concept="3EZMnI" id="1VrBQe00004" role="2wV5jI">
+      <node concept="2iRfu4" id="1VrBQe00005" role="2iSdaV" />
+      <node concept="3F0ifn" id="1VrBQe00006" role="3EZMnx">
+        <property role="3F0ifm" value=":" />
+      </node>
+      <node concept="3F0A7n" id="1VrBQe00007" role="3EZMnx">
+        <ref role="1NtTu8" to="je3i:1VrBQs00002" resolve="superclassName" />
+      </node>
+      <node concept="3F0ifn" id="1VrBQe00008" role="3EZMnx">
+        <property role="3F0ifm" value="(" />
+        <node concept="11LMrY" id="1VrBQe00009" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F0A7n" id="1VrBQe00010" role="3EZMnx">
+        <ref role="1NtTu8" to="je3i:2CzeTUM1$wg" resolve="paramString" />
+      </node>
+      <node concept="3F0ifn" id="1VrBQe00011" role="3EZMnx">
+        <property role="3F0ifm" value=")" />
+        <node concept="11L4FC" id="1VrBQe00012" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
       </node>
     </node>
   </node>

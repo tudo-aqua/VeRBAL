@@ -318,6 +318,21 @@
               </node>
             </node>
           </node>
+          <node concept="3eNFk2" id="1VrBQt00001" role="3eNLev">
+            <node concept="2OqwBi" id="1VrBQt00002" role="3eO9$A">
+              <node concept="117lpO" id="1VrBQt00003" role="2Oq$k0" />
+              <node concept="3TrcHB" id="1VrBQt00004" role="2OqNvi">
+                <ref role="3TsBF5" to="je3i:1VrBQs00001" resolve="open" />
+              </node>
+            </node>
+            <node concept="3clFbS" id="1VrBQt00005" role="3eOfB_">
+              <node concept="lc7rE" id="1VrBQt00006" role="3cqZAp">
+                <node concept="la8eA" id="1VrBQt00007" role="lcghm">
+                  <property role="lacIc" value="open " />
+                </node>
+              </node>
+            </node>
+          </node>
         </node>
         <node concept="lc7rE" id="5ueG7N6BZqG" role="3cqZAp">
           <node concept="la8eA" id="5ueG7N6BZru" role="lcghm">
@@ -343,7 +358,35 @@
             </node>
           </node>
           <node concept="la8eA" id="5ueG7N6C0$y" role="lcghm">
-            <property role="lacIc" value=") {" />
+            <property role="lacIc" value=")" />
+          </node>
+        </node>
+        <node concept="3clFbJ" id="1VrBQt00008" role="3cqZAp">
+          <node concept="2OqwBi" id="1VrBQt00009" role="3clFbw">
+            <node concept="2OqwBi" id="1VrBQt00010" role="2Oq$k0">
+              <node concept="117lpO" id="1VrBQt00011" role="2Oq$k0" />
+              <node concept="3TrEf2" id="1VrBQt00012" role="2OqNvi">
+                <ref role="3Tt5mk" to="je3i:2CzeTUM1$wk" resolve="superclass" />
+              </node>
+            </node>
+            <node concept="3x8VRR" id="1VrBQt00013" role="2OqNvi" />
+          </node>
+          <node concept="3clFbS" id="1VrBQt00014" role="3clFbx">
+            <node concept="lc7rE" id="1VrBQt00015" role="3cqZAp">
+              <node concept="l9hG8" id="1VrBQt00016" role="lcghm">
+                <node concept="2OqwBi" id="1VrBQt00017" role="lb14g">
+                  <node concept="117lpO" id="1VrBQt00018" role="2Oq$k0" />
+                  <node concept="3TrEf2" id="1VrBQt00019" role="2OqNvi">
+                    <ref role="3Tt5mk" to="je3i:2CzeTUM1$wk" resolve="superclass" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="lc7rE" id="1VrBQt00020" role="3cqZAp">
+          <node concept="la8eA" id="1VrBQt00021" role="lcghm">
+            <property role="lacIc" value=" {" />
           </node>
           <node concept="l8MVK" id="5ueG7N6C0GU" role="lcghm" />
         </node>
@@ -366,6 +409,40 @@
             <property role="lacIc" value="}" />
           </node>
           <node concept="l8MVK" id="5ueG7N6C1gT" role="lcghm" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="WtQ9Q" id="1VrBQt00022">
+    <ref role="WuzLi" to="je3i:2CzeTUM1$we" resolve="KotlinClassSuperclassInheritance" />
+    <node concept="11bSqf" id="1VrBQt00023" role="11c4hB">
+      <node concept="3clFbS" id="1VrBQt00024" role="2VODD2">
+        <node concept="lc7rE" id="1VrBQt00025" role="3cqZAp">
+          <node concept="la8eA" id="1VrBQt00026" role="lcghm">
+            <property role="lacIc" value=" : " />
+          </node>
+          <node concept="l9hG8" id="1VrBQt00027" role="lcghm">
+            <node concept="2OqwBi" id="1VrBQt00028" role="lb14g">
+              <node concept="117lpO" id="1VrBQt00029" role="2Oq$k0" />
+              <node concept="3TrcHB" id="1VrBQt00030" role="2OqNvi">
+                <ref role="3TsBF5" to="je3i:1VrBQs00002" resolve="superclassName" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="1VrBQt00031" role="lcghm">
+            <property role="lacIc" value="(" />
+          </node>
+          <node concept="l9hG8" id="1VrBQt00032" role="lcghm">
+            <node concept="2OqwBi" id="1VrBQt00033" role="lb14g">
+              <node concept="117lpO" id="1VrBQt00034" role="2Oq$k0" />
+              <node concept="3TrcHB" id="1VrBQt00035" role="2OqNvi">
+                <ref role="3TsBF5" to="je3i:2CzeTUM1$wg" resolve="paramString" />
+              </node>
+            </node>
+          </node>
+          <node concept="la8eA" id="1VrBQt00036" role="lcghm">
+            <property role="lacIc" value=")" />
+          </node>
         </node>
       </node>
     </node>

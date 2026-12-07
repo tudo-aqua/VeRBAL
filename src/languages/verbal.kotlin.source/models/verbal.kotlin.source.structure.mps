@@ -119,6 +119,11 @@
       <property role="TrG5h" value="abstract" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
+    <node concept="1TJgyi" id="1VrBQs00001" role="1TKVEl">
+      <property role="IQ2nx" value="2318764509871234501" />
+      <property role="TrG5h" value="open" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
     <node concept="1TJgyi" id="2CzeTUM1$wn" role="1TKVEl">
       <property role="IQ2nx" value="3036336126555473943" />
       <property role="TrG5h" value="paramString" />
@@ -151,11 +156,10 @@
     <property role="EcuMT" value="3036336126555473934" />
     <property role="TrG5h" value="KotlinClassSuperclassInheritance" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyj" id="2CzeTUM1$wf" role="1TKVEi">
-      <property role="IQ2ns" value="3036336126555473935" />
-      <property role="20kJfa" value="superclass" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="2CzeTUM1$w5" resolve="KotlinClass" />
+    <node concept="1TJgyi" id="1VrBQs00002" role="1TKVEl">
+      <property role="IQ2nx" value="2318764509871234502" />
+      <property role="TrG5h" value="superclassName" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
     </node>
     <node concept="1TJgyi" id="2CzeTUM1$wg" role="1TKVEl">
       <property role="IQ2nx" value="3036336126555473936" />

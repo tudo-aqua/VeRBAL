@@ -43,6 +43,7 @@
         <property id="5872846259994059057" name="interface" index="2qVuIZ" />
         <property id="204457583130795901" name="documentation" index="2GWNTF" />
         <property id="2469507443647812339" name="abstract" index="2YyI4s" />
+        <property id="2318764509871234503" name="open" index="1Kxrne" />
         <reference id="204457583249868825" name="superclass" index="2RU2$f" />
         <child id="3036336126472287153" name="members" index="27cWwJ" />
       </concept>
@@ -100,6 +101,7 @@
       <property role="TrG5h" value="AbstractActor" />
       <property role="2YyI4s" value="true" />
       <property role="2GWNTF" value="Abstract superclass for actors" />
+      <property role="1Kxrne" value="false" />
       <ref role="2RU2$f" node="7FX_o5Fk2DX" resolve="EntityType" />
       <node concept="26s0jM" id="7FX_o5Fk2Ea" role="27cWwJ">
         <property role="TrG5h" value="leftOf" />

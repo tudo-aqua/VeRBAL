@@ -11,6 +11,7 @@
     <import index="tpd4" ref="r:00000000-0000-4000-0000-011c895902b4(jetbrains.mps.lang.typesystem.structure)" />
     <import index="i0ns" ref="r:8dad3e06-460c-4837-b0b8-037782a7419e(verbal.kotlin.structure)" />
     <import index="94u5" ref="r:e9f551d4-5ef6-42cb-8c21-bcf66c3d0954(verbal.kotlin.intentions)" />
+    <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" implicit="true" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -73,6 +74,13 @@
         <child id="1081773367580" name="leftExpression" index="3uHU7B" />
       </concept>
       <concept id="1073239437375" name="jetbrains.mps.baseLanguage.structure.NotEqualsExpression" flags="nn" index="3y3z36" />
+      <concept id="1081516740877" name="jetbrains.mps.baseLanguage.structure.NotExpression" flags="nn" index="3fqX7Q">
+        <child id="1081516765348" name="expression" index="3fr31v" />
+      </concept>
+      <concept id="1068581242875" name="jetbrains.mps.baseLanguage.structure.PlusExpression" flags="nn" index="3cpWs3" />
+      <concept id="1068580123137" name="jetbrains.mps.baseLanguage.structure.BooleanConstant" flags="nn" index="3clFbT">
+        <property id="1068580123138" name="value" index="3clFbU" />
+      </concept>
       <concept id="6329021646629104954" name="jetbrains.mps.baseLanguage.structure.SingleLineComment" flags="nn" index="3SKdUt">
         <child id="8356039341262087992" name="line" index="1aUNEU" />
       </concept>
@@ -141,6 +149,16 @@
         <child id="1195213635060" name="body" index="18ibNy" />
       </concept>
       <concept id="1195214364922" name="jetbrains.mps.lang.typesystem.structure.NonTypesystemRule" flags="ig" index="18kY7G" />
+      <concept id="1216383170661" name="jetbrains.mps.lang.typesystem.structure.TypesystemQuickFix" flags="ng" index="Q5z_Y">
+        <child id="1216383424566" name="executeBlock" index="Q6x$H" />
+        <child id="1216391046856" name="descriptionBlock" index="QzAvj" />
+      </concept>
+      <concept id="1216383287005" name="jetbrains.mps.lang.typesystem.structure.QuickFixExecuteBlock" flags="in" index="Q5ZZ6" />
+      <concept id="1216383337216" name="jetbrains.mps.lang.typesystem.structure.ConceptFunctionParameter_node" flags="nn" index="Q6c8r" />
+      <concept id="1216390987552" name="jetbrains.mps.lang.typesystem.structure.QuickFixDescriptionBlock" flags="in" index="QznSV" />
+      <concept id="1210784285454" name="jetbrains.mps.lang.typesystem.structure.TypesystemIntention" flags="ng" index="3Cnw8n">
+        <reference id="1216388525179" name="quickFix" index="QpYPw" />
+      </concept>
       <concept id="1236083041311" name="jetbrains.mps.lang.typesystem.structure.OverloadedOperatorTypeRule" flags="ng" index="3ciAk0">
         <child id="1236083115043" name="leftOperandType" index="3ciSkW" />
         <child id="1236083115200" name="rightOperandType" index="3ciSnv" />
@@ -157,6 +175,7 @@
         <child id="1236165725858" name="rule" index="3he0YX" />
       </concept>
       <concept id="3937244445246642777" name="jetbrains.mps.lang.typesystem.structure.AbstractReportStatement" flags="ng" index="1urrMJ">
+        <child id="3937244445246643221" name="helginsIntention" index="1urrFz" />
         <child id="3937244445246642781" name="nodeToReport" index="1urrMF" />
       </concept>
       <concept id="1176543928247" name="jetbrains.mps.lang.typesystem.structure.IsSubtypeExpression" flags="nn" index="3JuTUA">
@@ -200,6 +219,9 @@
         <child id="1177027386292" name="conceptArgument" index="cj9EA" />
       </concept>
       <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI" />
+      <concept id="1138056022639" name="jetbrains.mps.lang.smodel.structure.SPropertyAccess" flags="nn" index="3TrcHB">
+        <reference id="1138056395725" name="property" index="3TsBF5" />
+      </concept>
       <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2">
         <reference id="1138405853777" name="concept" index="ehGHo" />
       </concept>
@@ -1724,6 +1746,144 @@
     <node concept="1YaCAy" id="1Q1$JAXAXfT" role="1YuTPh">
       <property role="TrG5h" value="enumerationDefinition" />
       <ref role="1YaFvo" to="i0ns:53SsGmlQRBw" resolve="EnumerationDefinition" />
+    </node>
+  </node>
+  <node concept="18kY7G" id="1VrBQy00021">
+    <property role="3GE5qa" value="datamodel.class" />
+    <property role="TrG5h" value="check_ClassDefinition_SuperclassOpen" />
+    <node concept="3clFbS" id="1VrBQy00022" role="18ibNy">
+      <node concept="3cpWs8" id="1VrBQy00023" role="3cqZAp">
+        <node concept="3cpWsn" id="1VrBQy00001" role="3cpWs9">
+          <property role="TrG5h" value="superclass" />
+          <node concept="3Tqbb2" id="1VrBQy00024" role="1tU5fm">
+            <ref role="ehGHo" to="i0ns:295sYYsNRPE" resolve="ClassDefinition" />
+          </node>
+          <node concept="2OqwBi" id="1VrBQy00025" role="33vP2m">
+            <node concept="1YBJjd" id="1VrBQy00026" role="2Oq$k0">
+              <ref role="1YBMHb" node="1VrBQy00002" resolve="classDefinition" />
+            </node>
+            <node concept="3TrEf2" id="1VrBQy00027" role="2OqNvi">
+              <ref role="3Tt5mk" to="i0ns:bmohqPf$wp" resolve="superclass" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbJ" id="1VrBQy00028" role="3cqZAp">
+        <node concept="1Wc70l" id="1VrBQy00003" role="3clFbw">
+          <node concept="1Wc70l" id="1VrBQy00004" role="3uHU7B">
+            <node concept="1Wc70l" id="1VrBQy00005" role="3uHU7B">
+              <node concept="3y3z36" id="1VrBQy00006" role="3uHU7B">
+                <node concept="37vLTw" id="1VrBQy00007" role="3uHU7B">
+                  <ref role="3cqZAo" node="1VrBQy00001" resolve="superclass" />
+                </node>
+                <node concept="10Nm6u" id="1VrBQy00008" role="3uHU7w" />
+              </node>
+              <node concept="3fqX7Q" id="1VrBQy00009" role="3uHU7w">
+                <node concept="2OqwBi" id="1VrBQy00010" role="3fr31v">
+                  <node concept="37vLTw" id="1VrBQy00011" role="2Oq$k0">
+                    <ref role="3cqZAo" node="1VrBQy00001" resolve="superclass" />
+                  </node>
+                  <node concept="3TrcHB" id="1VrBQy00012" role="2OqNvi">
+                    <ref role="3TsBF5" to="i0ns:1VrBQs00003" resolve="open" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3fqX7Q" id="1VrBQy00013" role="3uHU7w">
+                <node concept="2OqwBi" id="1VrBQy00014" role="3fr31v">
+                  <node concept="37vLTw" id="1VrBQy00015" role="2Oq$k0">
+                    <ref role="3cqZAo" node="1VrBQy00001" resolve="superclass" />
+                  </node>
+                  <node concept="3TrcHB" id="1VrBQy00016" role="2OqNvi">
+                    <ref role="3TsBF5" to="i0ns:295sYYsNTbN" resolve="abstract" />
+                  </node>
+                </node>
+              </node>
+          </node>
+          <node concept="3fqX7Q" id="1VrBQy00017" role="3uHU7w">
+                <node concept="2OqwBi" id="1VrBQy00018" role="3fr31v">
+                  <node concept="37vLTw" id="1VrBQy00019" role="2Oq$k0">
+                    <ref role="3cqZAo" node="1VrBQy00001" resolve="superclass" />
+                  </node>
+                  <node concept="3TrcHB" id="1VrBQy00020" role="2OqNvi">
+                    <ref role="3TsBF5" to="i0ns:560yCVbrm4L" resolve="interface" />
+                  </node>
+                </node>
+              </node>
+        </node>
+        <node concept="3clFbS" id="1VrBQy00029" role="3clFbx">
+          <node concept="2MkqsV" id="1VrBQy00030" role="3cqZAp">
+            <node concept="3cpWs3" id="1VrBQy00031" role="2MkJ7o">
+              <node concept="3cpWs3" id="1VrBQy00032" role="3uHU7B">
+                <node concept="Xl_RD" id="1VrBQy00033" role="3uHU7B">
+                  <property role="Xl_RC" value="Superclass '" />
+                </node>
+                <node concept="2OqwBi" id="1VrBQy00034" role="3uHU7w">
+                  <node concept="37vLTw" id="1VrBQy00035" role="2Oq$k0">
+                    <ref role="3cqZAo" node="1VrBQy00001" resolve="superclass" />
+                  </node>
+                  <node concept="3TrcHB" id="1VrBQy00036" role="2OqNvi">
+                    <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+                  </node>
+                </node>
+              </node>
+              <node concept="Xl_RD" id="1VrBQy00037" role="3uHU7w">
+                <property role="Xl_RC" value="' must be open or abstract to be extended." />
+              </node>
+            </node>
+            <node concept="3Cnw8n" id="1VrBQq00002" role="1urrFz">
+              <ref role="QpYPw" node="1VrBQq00001" resolve="fix_MakeSuperclassOpen" />
+            </node>
+            <node concept="1YBJjd" id="1VrBQy00038" role="1urrMF">
+              <ref role="1YBMHb" node="1VrBQy00002" resolve="classDefinition" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="1VrBQy00002" role="1YuTPh">
+      <property role="TrG5h" value="classDefinition" />
+      <ref role="1YaFvo" to="i0ns:295sYYsNRPE" resolve="ClassDefinition" />
+    </node>
+  </node>
+  <node concept="Q5z_Y" id="1VrBQq00001">
+    <property role="3GE5qa" value="datamodel.class" />
+    <property role="TrG5h" value="fix_MakeSuperclassOpen" />
+    <node concept="Q5ZZ6" id="1VrBQq00003" role="Q6x$H">
+      <node concept="3clFbS" id="1VrBQq00004" role="2VODD2">
+        <node concept="3clFbF" id="1VrBQq00005" role="3cqZAp">
+          <node concept="37vLTI" id="1VrBQq00006" role="3clFbG">
+            <node concept="3clFbT" id="1VrBQq00007" role="37vLTx">
+              <property role="3clFbU" value="true" />
+            </node>
+            <node concept="2OqwBi" id="1VrBQq00008" role="37vLTJ">
+              <node concept="2OqwBi" id="1VrBQq00009" role="2Oq$k0">
+                <node concept="1PxgMI" id="1VrBQq00010" role="2Oq$k0">
+                  <node concept="chp4Y" id="1VrBQq00011" role="3oSUPX">
+                    <ref role="cht4Q" to="i0ns:295sYYsNRPE" resolve="ClassDefinition" />
+                  </node>
+                  <node concept="Q6c8r" id="1VrBQq00012" role="1m5AlR" />
+                </node>
+                <node concept="3TrEf2" id="1VrBQq00013" role="2OqNvi">
+                  <ref role="3Tt5mk" to="i0ns:bmohqPf$wp" resolve="superclass" />
+                </node>
+              </node>
+              <node concept="3TrcHB" id="1VrBQq00014" role="2OqNvi">
+                <ref role="3TsBF5" to="i0ns:1VrBQs00003" resolve="open" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="QznSV" id="1VrBQq00015" role="QzAvj">
+      <node concept="3clFbS" id="1VrBQq00016" role="2VODD2">
+        <node concept="3clFbF" id="1VrBQq00017" role="3cqZAp">
+          <node concept="Xl_RD" id="1VrBQq00018" role="3clFbG">
+            <property role="Xl_RC" value="Make superclass open" />
+          </node>
+        </node>
+      </node>
     </node>
   </node>
 </model>

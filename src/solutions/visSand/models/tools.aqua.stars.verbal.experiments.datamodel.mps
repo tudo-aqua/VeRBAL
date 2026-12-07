@@ -41,6 +41,7 @@
       <concept id="2469507443647806826" name="verbal.kotlin.structure.ClassDefinition" flags="ng" index="2YywU5">
         <property id="5872846259994059057" name="interface" index="2qVuIZ" />
         <property id="204457583130795901" name="documentation" index="2GWNTF" />
+        <property id="2318764509871234503" name="open" index="1Kxrne" />
         <reference id="204457583249868825" name="superclass" index="2RU2$f" />
         <child id="3036336126472287153" name="members" index="27cWwJ" />
       </concept>
@@ -103,6 +104,7 @@
       <property role="TrG5h" value="Car" />
       <property role="347NVV" value="true" />
       <property role="2GWNTF" value="Actor as EntityType" />
+      <property role="1Kxrne" value="true" />
       <ref role="2RU2$f" node="7N3uKgoMQtz" resolve="EntityType" />
       <node concept="1iiXHo" id="1aGVDPGI7FJ" role="27cWwJ">
         <property role="TrG5h" value="effVelocityInKmPH" />
@@ -158,7 +160,7 @@
     </node>
     <node concept="34EsGs" id="1aGVDPGI6CP" role="33tMuL">
       <property role="TrG5h" value="Truck" />
-      <property role="2GWNTF" value="Truck" />
+      <property role="2GWNTF" value="Truck " />
       <property role="347NVV" value="true" />
       <ref role="2RU2$f" node="7N3uKgoMQvO" resolve="Car" />
       <node concept="38Q7ZG" id="1aGVDPGI6D3" role="34EsGC">
