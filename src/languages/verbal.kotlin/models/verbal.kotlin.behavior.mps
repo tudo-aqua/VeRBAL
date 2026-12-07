@@ -1101,10 +1101,13 @@
     <ref role="13h7C2" to="i0ns:eBSBXhV3tf" resolve="VariableAccessExpression" />
     <node concept="13i0hz" id="eBSBXin5RF" role="13h7CS">
       <property role="TrG5h" value="getClassDefinition" />
-      <property role="13i0iv" value="true" />
       <property role="13i0it" value="true" />
       <node concept="3Tm1VV" id="eBSBXin5RG" role="1B3o_S" />
-      <node concept="3clFbS" id="eBSBXin5RI" role="3clF47" />
+      <node concept="3clFbS" id="eBSBXin5RI" role="3clF47">
+        <node concept="3cpWs6" id="eBSBXin5RJ" role="3cqZAp">
+          <node concept="10Nm6u" id="eBSBXin5RK" role="3cqZAk" />
+        </node>
+      </node>
       <node concept="3Tqbb2" id="eBSBXin5VT" role="3clF45">
         <ref role="ehGHo" to="i0ns:295sYYsNRPE" resolve="ClassDefinition" />
       </node>
