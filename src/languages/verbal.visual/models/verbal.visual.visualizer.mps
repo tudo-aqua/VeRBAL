@@ -9434,7 +9434,7 @@
             <node concept="2xdQw9" id="aCollideD03" role="3cqZAp">
               <property role="2xdLsb" value="gZ5fh_4/error" />
               <node concept="Xl_RD" id="aCollideD04" role="9lYJi">
-                <property role="Xl_RC" value="Scenario not solvable: at least two actors ended up in the same cell." />
+                <property role="Xl_RC" value="Actor positions in scene not solvable: at least two actors ended up in the same cell." />
               </node>
             </node>
           </node>
