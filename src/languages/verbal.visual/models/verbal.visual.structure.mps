@@ -409,12 +409,6 @@
       <property role="TrG5h" value="milliseconds" />
     </node>
   </node>
-  <node concept="1TIwiD" id="3X4lOwOUdG6">
-    <property role="EcuMT" value="4558864690442722054" />
-    <property role="3GE5qa" value="actor.position" />
-    <property role="TrG5h" value="AttributeComparison" />
-    <ref role="1TJDcQ" node="3X4lOwO$81J" resolve="ActorPositionModifier" />
-  </node>
   <node concept="1TIwiD" id="sHfrBXaFRX">
     <property role="EcuMT" value="517137401243155965" />
     <property role="3GE5qa" value="datamodel" />
@@ -654,18 +648,6 @@
       <property role="IQ2nx" value="3036336126500826122" />
       <property role="TrG5h" value="type" />
       <ref role="AX2Wp" node="2CzeTUIL6K4" resolve="SequenceConnector" />
-    </node>
-  </node>
-  <node concept="1TIwiD" id="7Qn1cIctCpC">
-    <property role="EcuMT" value="9049707248505751144" />
-    <property role="TrG5h" value="SnapshotReference" />
-    <property role="3GE5qa" value="snapshot" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyj" id="7Qn1cIctCpD" role="1TKVEi">
-      <property role="IQ2ns" value="9049707248505751145" />
-      <property role="20kJfa" value="snapshot" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="u99FrayuB7" resolve="Scene" />
     </node>
   </node>
   <node concept="25R3W" id="3suDdBPe6sI">
