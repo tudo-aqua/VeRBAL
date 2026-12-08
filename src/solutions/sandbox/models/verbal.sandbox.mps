@@ -499,5 +499,13 @@
       </node>
     </node>
   </node>
+  <node concept="1_F75V" id="1hKvMR6QXs9">
+    <property role="TrG5h" value="VisPred" />
+    <ref role="1_2B_q" node="7N3uKgoMQty" resolve="stars-data-av" />
+    <node concept="3ll6C" id="1hKvMR6QXsa" role="1_2B_k">
+      <property role="TrG5h" value="dsa" />
+      <ref role="37OOkq" node="7N3uKgoMQvO" resolve="Car" />
+    </node>
+  </node>
 </model>
 

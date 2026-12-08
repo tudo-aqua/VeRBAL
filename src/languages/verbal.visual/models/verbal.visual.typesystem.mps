@@ -136,6 +136,7 @@
       </concept>
       <concept id="1172254888721" name="jetbrains.mps.baseLanguage.collections.structure.ContainsOperation" flags="nn" index="3JPx81" />
       <concept id="1160612413312" name="jetbrains.mps.baseLanguage.collections.structure.AddElementOperation" flags="nn" index="TSZUe" />
+      <concept id="1176501494711" name="jetbrains.mps.baseLanguage.collections.structure.IsNotEmptyOperation" flags="nn" index="3GX2aA" />
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
       <concept id="1138056282393" name="jetbrains.mps.lang.smodel.structure.SLinkListAccess" flags="nn" index="3Tsc0h">
@@ -149,6 +150,12 @@
       </concept>
       <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2">
         <reference id="1138405853777" name="concept" index="ehGHo" />
+      </concept>
+      <concept id="5779574625830813396" name="jetbrains.mps.lang.smodel.structure.EnumerationIdRefExpression" flags="ng" index="1XH99k">
+        <reference id="5779574625830813397" name="enumDeclaration" index="1XH99l" />
+      </concept>
+      <concept id="1966870290088668512" name="jetbrains.mps.lang.smodel.structure.Enum_MemberLiteral" flags="ng" index="2ViDtV">
+        <reference id="1966870290088668516" name="memberDeclaration" index="2ViDtZ" />
       </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
@@ -961,6 +968,186 @@
     <node concept="1YaCAy" id="vts04S" role="1YuTPh">
       <property role="TrG5h" value="actor" />
       <ref role="1YaFvo" to="skxi:62VqQpzVzFe" resolve="ActorInitialization" />
+    </node>
+  </node>
+  <node concept="18kY7G" id="vta019">
+    <property role="TrG5h" value="check_VisualPredicate_Actors" />
+    <node concept="3clFbS" id="vta018" role="18ibNy">
+      <node concept="3cpWs8" id="vta007" role="3cqZAp">
+        <node concept="3cpWsn" id="vta004" role="3cpWs9">
+          <property role="TrG5h" value="egoCount" />
+          <node concept="10Oyi0" id="vta005" role="1tU5fm" />
+          <node concept="3cmrfG" id="vta006" role="33vP2m">
+            <property role="3cmrfH" value="0" />
+          </node>
+        </node>
+      </node>
+      <node concept="2Gpval" id="vta00V" role="3cqZAp">
+        <node concept="2GrKxI" id="vta002" role="2Gsz3X">
+          <property role="TrG5h" value="actor" />
+        </node>
+        <node concept="2OqwBi" id="vta00a" role="2GsD0m">
+          <node concept="1YBJjd" id="vta008" role="2Oq$k0">
+            <ref role="1YBMHb" node="vta001" resolve="visualPredicate" />
+          </node>
+          <node concept="3Tsc0h" id="vta009" role="2OqNvi">
+            <ref role="3TtcxE" to="skxi:4AdcqOGxOzT" resolve="actorInitializations" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="vta00U" role="2LFqv$">
+          <node concept="3clFbJ" id="vta00m" role="3cqZAp">
+            <node concept="3clFbS" id="vta00l" role="3clFbx">
+              <node concept="3clFbF" id="vta00k" role="3cqZAp">
+                <node concept="3uNrnE" id="vta00j" role="3clFbG">
+                  <node concept="37vLTw" id="vta00i" role="2$L3a6">
+                    <ref role="3cqZAo" node="vta004" resolve="egoCount" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3clFbC" id="vta00h" role="3clFbw">
+              <node concept="2OqwBi" id="vta00d" role="3uHU7B">
+                <node concept="2GrUjf" id="vta00b" role="2Oq$k0">
+                  <ref role="2Gs0qQ" node="vta002" resolve="actor" />
+                </node>
+                <node concept="3TrcHB" id="vta00c" role="2OqNvi">
+                  <ref role="3TsBF5" to="skxi:62VqQpzVzFw" resolve="color" />
+                </node>
+              </node>
+              <node concept="2OqwBi" id="vta00g" role="3uHU7w">
+                <node concept="1XH99k" id="vta00e" role="2Oq$k0">
+                  <ref role="1XH99l" to="skxi:62VqQpzVzFi" resolve="ActorColor" />
+                </node>
+                <node concept="2ViDtV" id="vta00f" role="2OqNvi">
+                  <ref role="2ViDtZ" to="skxi:sHfrBYFZ_0" resolve="ego" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="2Gpval" id="vta00T" role="3cqZAp">
+            <node concept="2GrKxI" id="vta003" role="2Gsz3X">
+              <property role="TrG5h" value="other" />
+            </node>
+            <node concept="2OqwBi" id="vta00p" role="2GsD0m">
+              <node concept="1YBJjd" id="vta00n" role="2Oq$k0">
+                <ref role="1YBMHb" node="vta001" resolve="visualPredicate" />
+              </node>
+              <node concept="3Tsc0h" id="vta00o" role="2OqNvi">
+                <ref role="3TtcxE" to="skxi:4AdcqOGxOzT" resolve="actorInitializations" />
+              </node>
+            </node>
+            <node concept="3clFbS" id="vta00S" role="2LFqv$">
+              <node concept="3clFbJ" id="vta00R" role="3cqZAp">
+                <node concept="3clFbS" id="vta00Q" role="3clFbx">
+                  <node concept="2MkqsV" id="vta00P" role="3cqZAp">
+                    <node concept="3cpWs3" id="vta00N" role="2MkJ7o">
+                      <node concept="3cpWs3" id="vta00M" role="3uHU7B">
+                        <node concept="3cpWs3" id="vta00L" role="3uHU7B">
+                          <node concept="3cpWs3" id="vta00K" role="3uHU7B">
+                            <node concept="Xl_RD" id="vta00B" role="3uHU7B">
+                              <property role="Xl_RC" value="Actor '" />
+                            </node>
+                            <node concept="2OqwBi" id="vta00E" role="3uHU7w">
+                              <node concept="2GrUjf" id="vta00C" role="2Oq$k0">
+                                <ref role="2Gs0qQ" node="vta002" resolve="actor" />
+                              </node>
+                              <node concept="3TrcHB" id="vta00D" role="2OqNvi">
+                                <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="Xl_RD" id="vta00F" role="3uHU7w">
+                            <property role="Xl_RC" value="' has the same color as actor '" />
+                          </node>
+                        </node>
+                        <node concept="2OqwBi" id="vta00I" role="3uHU7w">
+                          <node concept="2GrUjf" id="vta00G" role="2Oq$k0">
+                            <ref role="2Gs0qQ" node="vta003" resolve="other" />
+                          </node>
+                          <node concept="3TrcHB" id="vta00H" role="2OqNvi">
+                            <ref role="3TsBF5" to="tpck:h0TrG11" resolve="name" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="Xl_RD" id="vta00J" role="3uHU7w">
+                        <property role="Xl_RC" value="': each actor needs its own color" />
+                      </node>
+                    </node>
+                    <node concept="2GrUjf" id="vta00O" role="1urrMF">
+                      <ref role="2Gs0qQ" node="vta002" resolve="actor" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="1Wc70l" id="vta00A" role="3clFbw">
+                  <node concept="3y3z36" id="vta00s" role="3uHU7B">
+                    <node concept="2GrUjf" id="vta00q" role="3uHU7B">
+                      <ref role="2Gs0qQ" node="vta003" resolve="other" />
+                    </node>
+                    <node concept="2GrUjf" id="vta00r" role="3uHU7w">
+                      <ref role="2Gs0qQ" node="vta002" resolve="actor" />
+                    </node>
+                  </node>
+                  <node concept="3clFbC" id="vta00z" role="3uHU7w">
+                    <node concept="2OqwBi" id="vta00v" role="3uHU7B">
+                      <node concept="2GrUjf" id="vta00t" role="2Oq$k0">
+                        <ref role="2Gs0qQ" node="vta003" resolve="other" />
+                      </node>
+                      <node concept="3TrcHB" id="vta00u" role="2OqNvi">
+                        <ref role="3TsBF5" to="skxi:62VqQpzVzFw" resolve="color" />
+                      </node>
+                    </node>
+                    <node concept="2OqwBi" id="vta00y" role="3uHU7w">
+                      <node concept="2GrUjf" id="vta00w" role="2Oq$k0">
+                        <ref role="2Gs0qQ" node="vta002" resolve="actor" />
+                      </node>
+                      <node concept="3TrcHB" id="vta00x" role="2OqNvi">
+                        <ref role="3TsBF5" to="skxi:62VqQpzVzFw" resolve="color" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbJ" id="vta017" role="3cqZAp">
+        <node concept="3clFbS" id="vta016" role="3clFbx">
+          <node concept="2MkqsV" id="vta015" role="3cqZAp">
+            <node concept="Xl_RD" id="vta013" role="2MkJ7o">
+              <property role="Xl_RC" value="An ego actor is required when there are actors" />
+            </node>
+            <node concept="1YBJjd" id="vta014" role="1urrMF">
+              <ref role="1YBMHb" node="vta001" resolve="visualPredicate" />
+            </node>
+          </node>
+        </node>
+        <node concept="1Wc70l" id="vta012" role="3clFbw">
+          <node concept="2OqwBi" id="vta00$" role="3uHU7B">
+            <node concept="2OqwBi" id="vta00Y" role="2Oq$k0">
+              <node concept="1YBJjd" id="vta00W" role="2Oq$k0">
+                <ref role="1YBMHb" node="vta001" resolve="visualPredicate" />
+              </node>
+              <node concept="3Tsc0h" id="vta00X" role="2OqNvi">
+                <ref role="3TtcxE" to="skxi:4AdcqOGxOzT" resolve="actorInitializations" />
+              </node>
+            </node>
+            <node concept="3GX2aA" id="vta00Z" role="2OqNvi" />
+          </node>
+          <node concept="3clFbC" id="vta011" role="3uHU7w">
+            <node concept="37vLTw" id="vta00_" role="3uHU7B">
+              <ref role="3cqZAo" node="vta004" resolve="egoCount" />
+            </node>
+            <node concept="3cmrfG" id="vta010" role="3uHU7w">
+              <property role="3cmrfH" value="0" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="vta001" role="1YuTPh">
+      <property role="TrG5h" value="visualPredicate" />
+      <ref role="1YaFvo" to="skxi:4AdcqOG8k3m" resolve="VisualPredicate" />
     </node>
   </node>
 </model>
