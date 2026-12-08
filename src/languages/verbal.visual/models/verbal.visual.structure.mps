@@ -185,7 +185,7 @@
     <node concept="25R33" id="u99FraKYmX" role="25R1y">
       <property role="3tVfz5" value="543007796602594749" />
       <property role="TrG5h" value="behind" />
-      <property role="1L1pqM" value="behind of" />
+      <property role="1L1pqM" value="behind" />
     </node>
     <node concept="25R33" id="u99FraKYmY" role="25R1y">
       <property role="3tVfz5" value="543007796602594750" />
@@ -205,22 +205,22 @@
     <node concept="25R33" id="u99FraKYn1" role="25R1y">
       <property role="3tVfz5" value="543007796602594753" />
       <property role="TrG5h" value="leftBehind" />
-      <property role="1L1pqM" value="left behind of" />
+      <property role="1L1pqM" value="left behind" />
     </node>
     <node concept="25R33" id="u99FraKYn2" role="25R1y">
       <property role="3tVfz5" value="543007796602594754" />
       <property role="TrG5h" value="leftFront" />
-      <property role="1L1pqM" value="left front of" />
+      <property role="1L1pqM" value="left in front of" />
     </node>
     <node concept="25R33" id="u99FraKYn3" role="25R1y">
       <property role="3tVfz5" value="543007796602594755" />
       <property role="TrG5h" value="rightBehind" />
-      <property role="1L1pqM" value="right behind of" />
+      <property role="1L1pqM" value="right behind" />
     </node>
     <node concept="25R33" id="u99FraKYn4" role="25R1y">
       <property role="3tVfz5" value="543007796602594756" />
       <property role="TrG5h" value="rightFront" />
-      <property role="1L1pqM" value="right front of" />
+      <property role="1L1pqM" value="right in front of" />
     </node>
   </node>
   <node concept="1TIwiD" id="u99FraKYnf">
@@ -307,52 +307,52 @@
     <node concept="25R33" id="8q21Gho8kw5" role="25R1y">
       <property role="3tVfz5" value="7010475411903996522" />
       <property role="TrG5h" value="red" />
-      <property role="1L1pqM" value="Red" />
+      <property role="1L1pqM" value="red" />
     </node>
     <node concept="25R33" id="dZ5ZsKxapxZ" role="25R1y">
       <property role="3tVfz5" value="7554131797232618017" />
       <property role="TrG5h" value="orange" />
-      <property role="1L1pqM" value="Orange" />
+      <property role="1L1pqM" value="orange" />
     </node>
     <node concept="25R33" id="9291UdhcdNa" role="25R1y">
       <property role="3tVfz5" value="7283304119359849497" />
       <property role="TrG5h" value="yellow" />
-      <property role="1L1pqM" value="Yellow" />
+      <property role="1L1pqM" value="yellow" />
     </node>
     <node concept="25R33" id="5gzyhbLqYMf" role="25R1y">
       <property role="3tVfz5" value="7897437459597914943" />
       <property role="TrG5h" value="green" />
-      <property role="1L1pqM" value="Green" />
+      <property role="1L1pqM" value="green" />
     </node>
     <node concept="25R33" id="fgnvVkoucIF" role="25R1y">
       <property role="3tVfz5" value="7054563043357421482" />
       <property role="TrG5h" value="blue" />
-      <property role="1L1pqM" value="Blue" />
+      <property role="1L1pqM" value="blue" />
     </node>
     <node concept="25R33" id="bgsCXWz9lVo" role="25R1y">
       <property role="3tVfz5" value="7895248765814256916" />
       <property role="TrG5h" value="purple" />
-      <property role="1L1pqM" value="Purple" />
+      <property role="1L1pqM" value="purple" />
     </node>
     <node concept="25R33" id="zLLM9c01" role="25R1y">
       <property role="3tVfz5" value="7519504106975999101" />
       <property role="TrG5h" value="pink" />
-      <property role="1L1pqM" value="Pink" />
+      <property role="1L1pqM" value="pink" />
     </node>
     <node concept="25R33" id="zLLM9c02" role="25R1y">
       <property role="3tVfz5" value="7519504106975999102" />
       <property role="TrG5h" value="brown" />
-      <property role="1L1pqM" value="Brown" />
+      <property role="1L1pqM" value="brown" />
     </node>
     <node concept="25R33" id="zLLM9c03" role="25R1y">
       <property role="3tVfz5" value="7519504106975999103" />
       <property role="TrG5h" value="cyan" />
-      <property role="1L1pqM" value="Cyan" />
+      <property role="1L1pqM" value="cyan" />
     </node>
     <node concept="25R33" id="zLLM9c04" role="25R1y">
       <property role="3tVfz5" value="7519504106975999104" />
       <property role="TrG5h" value="gray" />
-      <property role="1L1pqM" value="Gray" />
+      <property role="1L1pqM" value="gray" />
     </node>
   </node>
   <node concept="25R3W" id="62VqQpzVzFq">
@@ -658,17 +658,17 @@
     <node concept="25R33" id="3suDdBPe6sJ" role="25R1y">
       <property role="3tVfz5" value="3971793177416329007" />
       <property role="TrG5h" value="BARRIER" />
-      <property role="1L1pqM" value="Barrier" />
+      <property role="1L1pqM" value="barrier" />
     </node>
     <node concept="25R33" id="3suDdBPe6vF" role="25R1y">
       <property role="3tVfz5" value="3971793177416329195" />
       <property role="TrG5h" value="LANE" />
-      <property role="1L1pqM" value="Lane" />
+      <property role="1L1pqM" value="lane" />
     </node>
     <node concept="25R33" id="3suDdBPe6vG" role="25R1y">
       <property role="3tVfz5" value="3971793177416329196" />
       <property role="TrG5h" value="UNDEFINED" />
-      <property role="1L1pqM" value="Undefined" />
+      <property role="1L1pqM" value="undefined" />
     </node>
   </node>
   <node concept="1TIwiD" id="4AdcqOG8k3m">
@@ -802,42 +802,42 @@
     <node concept="25R33" id="2aIImjHS5IW" role="25R1y">
       <property role="3tVfz5" value="2499138686375975868" />
       <property role="TrG5h" value="default" />
-      <property role="1L1pqM" value="Default" />
+      <property role="1L1pqM" value="default" />
     </node>
     <node concept="25R33" id="2aIImjHS5IX" role="25R1y">
       <property role="3tVfz5" value="2499138686375975869" />
       <property role="TrG5h" value="line" />
-      <property role="1L1pqM" value="Line" />
+      <property role="1L1pqM" value="line" />
     </node>
     <node concept="25R33" id="2aIImjHS5J0" role="25R1y">
       <property role="3tVfz5" value="2499138686375975872" />
       <property role="TrG5h" value="fatDefault" />
-      <property role="1L1pqM" value="Fat Default" />
+      <property role="1L1pqM" value="fat default" />
     </node>
     <node concept="25R33" id="2aIImjHS5J1" role="25R1y">
       <property role="3tVfz5" value="2499138686375975873" />
       <property role="TrG5h" value="leftOpen" />
-      <property role="1L1pqM" value="Left Open" />
+      <property role="1L1pqM" value="left open" />
     </node>
     <node concept="25R33" id="2aIImjHS5J2" role="25R1y">
       <property role="3tVfz5" value="2499138686375975874" />
       <property role="TrG5h" value="rightOpen" />
-      <property role="1L1pqM" value="Right Open" />
+      <property role="1L1pqM" value="right open" />
     </node>
     <node concept="25R33" id="bkEnumDbl01" role="25R1y">
       <property role="3tVfz5" value="2499138686375999001" />
       <property role="TrG5h" value="doubleLine" />
-      <property role="1L1pqM" value="Double Line" />
+      <property role="1L1pqM" value="double line" />
     </node>
     <node concept="25R33" id="4EnumNone01" role="25R1y">
       <property role="3tVfz5" value="2499138686375999002" />
       <property role="TrG5h" value="none" />
-      <property role="1L1pqM" value="None" />
+      <property role="1L1pqM" value="none" />
     </node>
     <node concept="25R33" id="anumUndef01" role="25R1y">
       <property role="3tVfz5" value="2499138686375999003" />
       <property role="TrG5h" value="undefined" />
-      <property role="1L1pqM" value="Undefined" />
+      <property role="1L1pqM" value="undefined" />
     </node>
   </node>
   <node concept="25R3W" id="2CzeTUIL6K4">
@@ -934,12 +934,12 @@
     <node concept="25R33" id="6e8CNCoxPEx" role="25R1y">
       <property role="3tVfz5" value="7172161876502469281" />
       <property role="TrG5h" value="closed" />
-      <property role="1L1pqM" value="Closed" />
+      <property role="1L1pqM" value="closed" />
     </node>
     <node concept="25R33" id="6e8CNCoxPEy" role="25R1y">
       <property role="3tVfz5" value="7172161876502469282" />
       <property role="TrG5h" value="open" />
-      <property role="1L1pqM" value="Open" />
+      <property role="1L1pqM" value="open" />
     </node>
   </node>
 </model>
