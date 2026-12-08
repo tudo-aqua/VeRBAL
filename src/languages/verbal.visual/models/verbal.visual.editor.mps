@@ -464,7 +464,6 @@
         <child id="1180636770616" name="createdType" index="3zrR0E" />
       </concept>
       <concept id="1144146199828" name="jetbrains.mps.lang.smodel.structure.Node_CopyOperation" flags="nn" index="1$rogu" />
-      <concept id="1140133623887" name="jetbrains.mps.lang.smodel.structure.Node_DeleteOperation" flags="nn" index="1PgB_6" />
       <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI" />
       <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2">
         <reference id="1138405853777" name="concept" index="ehGHo" />
@@ -481,6 +480,7 @@
       <concept id="5779574625830813396" name="jetbrains.mps.lang.smodel.structure.EnumerationIdRefExpression" flags="ng" index="1XH99k">
         <reference id="5779574625830813397" name="enumDeclaration" index="1XH99l" />
       </concept>
+      <concept id="1228341669568" name="jetbrains.mps.lang.smodel.structure.Node_DetachOperation" flags="nn" index="3YRAZt" />
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
@@ -2551,7 +2551,7 @@
                 </node>
                 <node concept="2OqwBi" id="4AdcqOHGf5m" role="3clFbG">
                   <node concept="37u81S" id="4AdcqOHGeUi" role="2Oq$k0" />
-                  <node concept="1PgB_6" id="4AdcqOHGflH" role="2OqNvi" />
+                  <node concept="3YRAZt" id="1hKvMR0Lj4W" role="2OqNvi" />
                 </node>
               </node>
             </node>
@@ -2612,7 +2612,7 @@
                 </node>
                 <node concept="2OqwBi" id="4AdcqOHGdTB" role="3clFbG">
                   <node concept="37u81S" id="4AdcqOHGdJz" role="2Oq$k0" />
-                  <node concept="1PgB_6" id="4AdcqOHGeiV" role="2OqNvi" />
+                  <node concept="3YRAZt" id="1hKvMR0LjwN" role="2OqNvi" />
                 </node>
               </node>
             </node>
@@ -2685,7 +2685,7 @@
                 </node>
                 <node concept="2OqwBi" id="4AdcqOIdMv_" role="3clFbG">
                   <node concept="37u81S" id="4AdcqOIdMlx" role="2Oq$k0" />
-                  <node concept="1PgB_6" id="4AdcqOIdN4H" role="2OqNvi" />
+                  <node concept="3YRAZt" id="1hKvMR0LjJM" role="2OqNvi" />
                 </node>
               </node>
             </node>
