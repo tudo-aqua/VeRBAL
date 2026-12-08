@@ -13,6 +13,7 @@
     <import index="i0ns" ref="r:8dad3e06-460c-4837-b0b8-037782a7419e(verbal.kotlin.structure)" />
     <import index="ck9n" ref="r:c88e4970-ebec-4e7e-be0f-92c9003f425c(verbal.kotlin.editor)" />
     <import index="nh3v" ref="r:c2c62534-af28-44e1-9e6f-629cfb78ac12(verbal.kotlin.behavior)" />
+    <import index="tpen" ref="r:00000000-0000-4000-0000-011c895902c3(jetbrains.mps.baseLanguage.editor)" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" implicit="true" />
     <import index="stbt" ref="r:ada9940e-65a4-41db-a757-0a8a98c8d126(verbal.cmftbl.editor)" implicit="true" />
     <import index="eitg" ref="r:bb1ba525-6a31-4007-b8e5-3b394c346fdf(verbal.cmftbl.structure)" implicit="true" />
@@ -53,6 +54,9 @@
         <property id="5944657839012629576" name="presentation" index="2BUmq6" />
       </concept>
       <concept id="1078938745671" name="jetbrains.mps.lang.editor.structure.EditorComponentDeclaration" flags="ig" index="PKFIW" />
+      <concept id="1078939183254" name="jetbrains.mps.lang.editor.structure.CellModel_Component" flags="sg" stub="3162947552742194261" index="PMmxH">
+        <reference id="1078939183255" name="editorComponent" index="PMmxG" />
+      </concept>
       <concept id="1186403694788" name="jetbrains.mps.lang.editor.structure.ColorStyleClassItem" flags="ln" index="VaVBg">
         <property id="1186403713874" name="color" index="Vb096" />
       </concept>
@@ -1032,6 +1036,33 @@
   <node concept="24kQdi" id="53SsGmjzPlU">
     <ref role="1XX52x" to="g69y:53SsGmjc_v8" resolve="DataModel" />
     <node concept="3EZMnI" id="53SsGmjzPlY" role="2wV5jI">
+      <node concept="PMmxH" id="dmV004" role="3EZMnx">
+        <ref role="PMmxG" node="dmV001" resolve="DataModelHeader" />
+      </node>
+      <node concept="3EZMnI" id="53SsGmjzPma" role="3EZMnx">
+        <node concept="l2Vlx" id="53SsGmjzPmb" role="2iSdaV" />
+        <node concept="3F2HdR" id="53SsGmjzPmd" role="3EZMnx">
+          <ref role="1NtTu8" to="g69y:53SsGmjzPlO" resolve="types" />
+          <node concept="l2Vlx" id="53SsGmjzPmf" role="2czzBx" />
+          <node concept="pj6Ft" id="53SsGmjzPmg" role="3F10Kt">
+            <property role="VOm3f" value="true" />
+          </node>
+          <node concept="lj46D" id="53SsGmjzPmh" role="3F10Kt">
+            <property role="VOm3f" value="true" />
+          </node>
+          <node concept="ljvvj" id="560yCVbKMeK" role="3F10Kt">
+            <property role="VOm3f" value="true" />
+          </node>
+        </node>
+      </node>
+      <node concept="2iRkQZ" id="53SsGmjzPm1" role="2iSdaV" />
+    </node>
+  </node>
+  <node concept="PKFIW" id="dmV001">
+    <property role="TrG5h" value="DataModelHeader" />
+    <ref role="1XX52x" to="g69y:53SsGmjc_v8" resolve="DataModel" />
+    <node concept="3EZMnI" id="dmV003" role="2wV5jI">
+      <node concept="2iRkQZ" id="dmV002" role="2iSdaV" />
       <node concept="3F0ifn" id="560yCVdhKVr" role="3EZMnx">
         <property role="3F0ifm" value="This file will not be generated!" />
         <node concept="Vb9p2" id="560yCVdhKVt" role="3F10Kt">
@@ -1058,12 +1089,11 @@
       <node concept="3EZMnI" id="53SsGmjzPm2" role="3EZMnx">
         <node concept="2iRfu4" id="53SsGmjzPm3" role="2iSdaV" />
         <node concept="3F0ifn" id="53SsGmjzPm0" role="3EZMnx">
-          <property role="3F0ifm" value="Data Model" />
-          <ref role="1k5W1q" to="stbt:40CMvqT2o3y" resolve="COperator" />
+          <property role="3F0ifm" value="data model" />
+          <ref role="1k5W1q" to="tpen:hgVS8CF" resolve="KeyWord" />
         </node>
         <node concept="3F0A7n" id="53SsGmjzPm5" role="3EZMnx">
           <ref role="1NtTu8" to="tpck:h0TrG11" resolve="name" />
-          <ref role="1k5W1q" to="ck9n:6_PJV0XyBI" resolve="Type" />
         </node>
       </node>
       <node concept="3F0ifn" id="53SsGmjzPm8" role="3EZMnx" />
@@ -1073,14 +1103,12 @@
         <property role="3vD9g8" value="true" />
         <node concept="3F0ifn" id="560yCVccdDK" role="3v1y6z">
           <property role="3F0ifm" value="STARS Core Interfaces" />
+          <ref role="1k5W1q" to="tpen:hshO_Yc" resolve="Comment" />
         </node>
         <node concept="3EZMnI" id="560yCVcAeIJ" role="3v87hO">
           <node concept="3F2HdR" id="560yCVcAeIN" role="3EZMnx">
             <ref role="1NtTu8" to="g69y:560yCVbKMeH" resolve="starsCoreInterfaces" />
             <node concept="2iRkQZ" id="560yCVcAeIQ" role="2czzBx" />
-            <node concept="VechU" id="560yCVcAeIS" role="3F10Kt">
-              <property role="Vb096" value="fLJRk5_/gray" />
-            </node>
             <node concept="xShMh" id="560yCVcISFF" role="3F10Kt">
               <property role="VOm3f" value="true" />
             </node>
@@ -1089,23 +1117,6 @@
         </node>
       </node>
       <node concept="3F0ifn" id="560yCVccdDE" role="3EZMnx" />
-      <node concept="3EZMnI" id="53SsGmjzPma" role="3EZMnx">
-        <node concept="l2Vlx" id="53SsGmjzPmb" role="2iSdaV" />
-        <node concept="3F2HdR" id="53SsGmjzPmd" role="3EZMnx">
-          <ref role="1NtTu8" to="g69y:53SsGmjzPlO" resolve="types" />
-          <node concept="l2Vlx" id="53SsGmjzPmf" role="2czzBx" />
-          <node concept="pj6Ft" id="53SsGmjzPmg" role="3F10Kt">
-            <property role="VOm3f" value="true" />
-          </node>
-          <node concept="lj46D" id="53SsGmjzPmh" role="3F10Kt">
-            <property role="VOm3f" value="true" />
-          </node>
-          <node concept="ljvvj" id="560yCVbKMeK" role="3F10Kt">
-            <property role="VOm3f" value="true" />
-          </node>
-        </node>
-      </node>
-      <node concept="2iRkQZ" id="53SsGmjzPm1" role="2iSdaV" />
     </node>
   </node>
 </model>
