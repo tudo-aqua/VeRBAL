@@ -1315,7 +1315,7 @@
                     <property role="373rjd" value="true" />
                     <ref role="37wK5l" to="dxuu:~JLabel.&lt;init&gt;(java.lang.String,int)" resolve="JLabel" />
                     <node concept="Xl_RD" id="4OHE7UjSXY0" role="37wK5m">
-                      <property role="Xl_RC" value="Bild auswählen" />
+                      <property role="Xl_RC" value="Select image" />
                     </node>
                     <node concept="10M0yZ" id="4OHE7UjSYZT" role="37wK5m">
                       <ref role="3cqZAo" to="dxuu:~SwingConstants.CENTER" resolve="CENTER" />
@@ -1368,7 +1368,7 @@
                               <node concept="liA8E" id="4OHE7Uk0Q72" role="2OqNvi">
                                 <ref role="37wK5l" to="dxuu:~JFileChooser.setDialogTitle(java.lang.String)" resolve="setDialogTitle" />
                                 <node concept="Xl_RD" id="4OHE7Uk0Qnu" role="37wK5m">
-                                  <property role="Xl_RC" value="Bild auswählen" />
+                                  <property role="Xl_RC" value="Select image" />
                                 </node>
                               </node>
                             </node>

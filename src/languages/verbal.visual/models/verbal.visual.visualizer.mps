@@ -1077,7 +1077,7 @@
               <property role="3oM_SC" value="" />
             </node>
             <node concept="3oM_SD" id="7Qn1cIb0oUb" role="1PaTwD">
-              <property role="3oM_SC" value="Fahrbahn" />
+              <property role="3oM_SC" value="Roadway" />
             </node>
           </node>
         </node>
@@ -1124,7 +1124,7 @@
               <property role="3oM_SC" value="" />
             </node>
             <node concept="3oM_SD" id="7Qn1cIbiGQy" role="1PaTwD">
-              <property role="3oM_SC" value="Mittelstreifen" />
+              <property role="3oM_SC" value="Median strip" />
             </node>
           </node>
         </node>
@@ -5241,7 +5241,7 @@
                     <property role="3oM_SC" value="" />
                   </node>
                   <node concept="3oM_SD" id="5Snzbdrp$n3" role="1PaTwD">
-                    <property role="3oM_SC" value="Leitplanke" />
+                    <property role="3oM_SC" value="Guardrail" />
                   </node>
                 </node>
               </node>
@@ -5525,7 +5525,7 @@
               <node concept="3SKdUt" id="5Snzbdrp$og" role="3cqZAp">
                 <node concept="1PaTwC" id="5Snzbdrp$oh" role="1aUNEU">
                   <node concept="3oM_SD" id="5Snzbdrp$oi" role="1PaTwD">
-                    <property role="3oM_SC" value="Randlinie" />
+                    <property role="3oM_SC" value="Edge line" />
                   </node>
                 </node>
               </node>
@@ -5580,10 +5580,10 @@
                     <property role="3oM_SC" value="" />
                   </node>
                   <node concept="3oM_SD" id="5Snzbdrp$oA" role="1PaTwD">
-                    <property role="3oM_SC" value="Asphalt" />
+                    <property role="3oM_SC" value="Continuous" />
                   </node>
                   <node concept="3oM_SD" id="5Snzbdrp$oB" role="1PaTwD">
-                    <property role="3oM_SC" value="durchgehend" />
+                    <property role="3oM_SC" value="asphalt" />
                   </node>
                 </node>
               </node>
@@ -5647,19 +5647,19 @@
               <node concept="3SKdUt" id="5Snzbdrp$oQ" role="3cqZAp">
                 <node concept="1PaTwC" id="5Snzbdrp$oR" role="1aUNEU">
                   <node concept="3oM_SD" id="5Snzbdrp$oS" role="1PaTwD">
-                    <property role="3oM_SC" value="Gestrichelte" />
+                    <property role="3oM_SC" value="Dashed" />
                   </node>
                   <node concept="3oM_SD" id="5Snzbdrp$oT" role="1PaTwD">
-                    <property role="3oM_SC" value="Linie" />
+                    <property role="3oM_SC" value="line" />
                   </node>
                   <node concept="3oM_SD" id="5Snzbdrp$oU" role="1PaTwD">
-                    <property role="3oM_SC" value="zur" />
+                    <property role="3oM_SC" value="towards" />
                   </node>
                   <node concept="3oM_SD" id="5Snzbdrp$oV" role="1PaTwD">
-                    <property role="3oM_SC" value="Hauptfahrbahn" />
+                    <property role="3oM_SC" value="the" />
                   </node>
                   <node concept="3oM_SD" id="5Snzbdrp$oW" role="1PaTwD">
-                    <property role="3oM_SC" value="hin" />
+                    <property role="3oM_SC" value="main roadway" />
                   </node>
                 </node>
               </node>

@@ -1088,46 +1088,46 @@
         <node concept="3SKdUt" id="2aIImjIc8Pu" role="3cqZAp">
           <node concept="1PaTwC" id="2aIImjIc8Pv" role="1aUNEU">
             <node concept="3oM_SD" id="2aIImjIc92$" role="1PaTwD">
-              <property role="3oM_SC" value="iteriere" />
+              <property role="3oM_SC" value="Iterate" />
             </node>
             <node concept="3oM_SD" id="2aIImjIc92P" role="1PaTwD">
-              <property role="3oM_SC" value="durch" />
+              <property role="3oM_SC" value="over" />
             </node>
             <node concept="3oM_SD" id="2aIImjIc92R" role="1PaTwD">
-              <property role="3oM_SC" value="die" />
+              <property role="3oM_SC" value="the" />
             </node>
             <node concept="3oM_SD" id="2aIImjIc93a" role="1PaTwD">
-              <property role="3oM_SC" value="node-laneMarkings" />
+              <property role="3oM_SC" value="node's" />
             </node>
             <node concept="3oM_SD" id="2aIImjIc93F" role="1PaTwD">
-              <property role="3oM_SC" value="und" />
+              <property role="3oM_SC" value="laneMarkings" />
             </node>
             <node concept="3oM_SD" id="2aIImjIc93G" role="1PaTwD">
-              <property role="3oM_SC" value="lösche" />
+              <property role="3oM_SC" value="and" />
             </node>
             <node concept="3oM_SD" id="2aIImjIc93X" role="1PaTwD">
-              <property role="3oM_SC" value="da" />
+              <property role="3oM_SC" value="remove" />
             </node>
             <node concept="3oM_SD" id="2aIImjIc940" role="1PaTwD">
-              <property role="3oM_SC" value="raus," />
+              <property role="3oM_SC" value="those" />
             </node>
             <node concept="3oM_SD" id="2aIImjIc94j" role="1PaTwD">
-              <property role="3oM_SC" value="falls" />
+              <property role="3oM_SC" value="not" />
             </node>
             <node concept="3oM_SD" id="2aIImjIc94$" role="1PaTwD">
-              <property role="3oM_SC" value="nicht" />
+              <property role="3oM_SC" value="contained" />
             </node>
             <node concept="3oM_SD" id="2aIImjIc94_" role="1PaTwD">
               <property role="3oM_SC" value="in" />
             </node>
             <node concept="3oM_SD" id="2aIImjIc94A" role="1PaTwD">
-              <property role="3oM_SC" value="den" />
+              <property role="3oM_SC" value="the" />
             </node>
             <node concept="3oM_SD" id="2aIImjIc94B" role="1PaTwD">
-              <property role="3oM_SC" value="eigentlichen" />
+              <property role="3oM_SC" value="actual" />
             </node>
             <node concept="3oM_SD" id="2aIImjIc94G" role="1PaTwD">
-              <property role="3oM_SC" value="enthalten." />
+              <property role="3oM_SC" value="ones." />
             </node>
           </node>
         </node>
@@ -1362,16 +1362,16 @@
               <property role="3oM_SC" value="" />
             </node>
             <node concept="3oM_SD" id="2aIImjIcjLa" role="1PaTwD">
-              <property role="3oM_SC" value="gehe" />
+              <property role="3oM_SC" value="Go" />
             </node>
             <node concept="3oM_SD" id="2aIImjIcjTX" role="1PaTwD">
-              <property role="3oM_SC" value="durch" />
+              <property role="3oM_SC" value="through" />
             </node>
             <node concept="3oM_SD" id="2aIImjIcjUe" role="1PaTwD">
-              <property role="3oM_SC" value="die" />
+              <property role="3oM_SC" value="the" />
             </node>
             <node concept="3oM_SD" id="2aIImjIcjUf" role="1PaTwD">
-              <property role="3oM_SC" value="verbliebenen" />
+              <property role="3oM_SC" value="remaining" />
             </node>
             <node concept="3oM_SD" id="2aIImjIcjUK" role="1PaTwD">
               <property role="3oM_SC" value="marking" />
@@ -1380,34 +1380,22 @@
               <property role="3oM_SC" value="names" />
             </node>
             <node concept="3oM_SD" id="2aIImjIcjVi" role="1PaTwD">
-              <property role="3oM_SC" value="durch" />
+              <property role="3oM_SC" value="and" />
             </node>
             <node concept="3oM_SD" id="2aIImjIcjVl" role="1PaTwD">
-              <property role="3oM_SC" value="und" />
+              <property role="3oM_SC" value="add" />
             </node>
             <node concept="3oM_SD" id="2aIImjIcjVm" role="1PaTwD">
-              <property role="3oM_SC" value="füge" />
+              <property role="3oM_SC" value="those" />
             </node>
             <node concept="3oM_SD" id="2aIImjIcjVR" role="1PaTwD">
-              <property role="3oM_SC" value="die" />
+              <property role="3oM_SC" value="not" />
             </node>
             <node concept="3oM_SD" id="2aIImjIcjWa" role="1PaTwD">
-              <property role="3oM_SC" value="hinzu," />
+              <property role="3oM_SC" value="contained" />
             </node>
             <node concept="3oM_SD" id="2aIImjIcjWb" role="1PaTwD">
-              <property role="3oM_SC" value="die" />
-            </node>
-            <node concept="3oM_SD" id="2aIImjIcjWI" role="1PaTwD">
-              <property role="3oM_SC" value="noch" />
-            </node>
-            <node concept="3oM_SD" id="2aIImjIcjWJ" role="1PaTwD">
-              <property role="3oM_SC" value="nicht" />
-            </node>
-            <node concept="3oM_SD" id="2aIImjIcjWK" role="1PaTwD">
-              <property role="3oM_SC" value="enthalten" />
-            </node>
-            <node concept="3oM_SD" id="2aIImjIcjWN" role="1PaTwD">
-              <property role="3oM_SC" value="sind" />
+              <property role="3oM_SC" value="yet" />
             </node>
           </node>
         </node>
