@@ -17,6 +17,7 @@
   <imports>
     <import index="o8zo" ref="r:314576fc-3aee-4386-a0a5-a38348ac317d(jetbrains.mps.scope)" />
     <import index="skxi" ref="r:172e6a12-8f3f-4a5d-be7e-69142a8b91ad(verbal.visual.structure)" />
+    <import index="7r6b" ref="r:37ba2f68-4fe9-447d-a752-83487bd07e0e(verbal.visual.behavior)" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
     <import index="i0ns" ref="r:8dad3e06-460c-4837-b0b8-037782a7419e(verbal.kotlin.structure)" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
@@ -129,6 +130,7 @@
       <concept id="1147467115080" name="jetbrains.mps.lang.constraints.structure.NodePropertyConstraint" flags="ng" index="EnEH3">
         <reference id="1147467295099" name="applicableProperty" index="EomxK" />
         <child id="1212097481299" name="propertyValidator" index="QCWH9" />
+        <child id="1152963095733" name="propertySetter" index="1LXaQT" />
       </concept>
       <concept id="1212096972063" name="jetbrains.mps.lang.constraints.structure.ConstraintFunction_PropertyValidator" flags="in" index="QB0g5" />
       <concept id="5564765827938091039" name="jetbrains.mps.lang.constraints.structure.ConstraintFunction_ReferentSearchScope_Scope" flags="ig" index="3dgokm" />
@@ -145,8 +147,13 @@
       <concept id="1148687176410" name="jetbrains.mps.lang.constraints.structure.NodeReferentConstraint" flags="ng" index="1N5Pfh">
         <reference id="1148687202698" name="applicableLink" index="1N5Vy1" />
         <child id="1148687345559" name="searchScopeFactory" index="1N6uqs" />
+        <child id="1163203787401" name="referentSetHandler" index="3kmjI7" />
       </concept>
       <concept id="1153138554286" name="jetbrains.mps.lang.constraints.structure.ConstraintsFunctionParameter_propertyValue" flags="nn" index="1Wqviy" />
+      <concept id="1147468365020" name="jetbrains.mps.lang.constraints.structure.ConstraintsFunctionParameter_node" flags="nn" index="EsrRn" />
+      <concept id="1152959968041" name="jetbrains.mps.lang.constraints.structure.ConstraintFunction_PropertySetter" flags="in" index="1LLf8_" />
+      <concept id="1163200647017" name="jetbrains.mps.lang.constraints.structure.ConstraintFunctionParameter_referenceNode" flags="nn" index="3kakTB" />
+      <concept id="1163200368514" name="jetbrains.mps.lang.constraints.structure.ConstraintFunction_ReferentSetHandler" flags="in" index="3k9gUc" />
     </language>
     <language id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures">
       <concept id="2524418899405758586" name="jetbrains.mps.baseLanguage.closures.structure.InferredClosureParameterDeclaration" flags="ig" index="gl6BB" />
@@ -210,6 +217,7 @@
       <concept id="5779574625830813396" name="jetbrains.mps.lang.smodel.structure.EnumerationIdRefExpression" flags="ng" index="1XH99k">
         <reference id="5779574625830813397" name="enumDeclaration" index="1XH99l" />
       </concept>
+      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
@@ -766,6 +774,84 @@
   <node concept="1M2fIO" id="7Qn1cIclPWQ">
     <property role="3GE5qa" value="snapshot" />
     <ref role="1M2myG" to="skxi:u99FrayuB7" resolve="Scene" />
+    <node concept="EnEH3" id="lmSet00D" role="1MhHOB">
+      <ref role="EomxK" to="skxi:7uaIrHwPHhx" resolve="startColor" />
+      <node concept="1LLf8_" id="lmSet00C" role="1LXaQT">
+        <node concept="3clFbS" id="lmSet00B" role="2VODD2">
+          <node concept="3clFbF" id="lmSet00A" role="3cqZAp">
+            <node concept="37vLTI" id="lmSet00z" role="3clFbG">
+              <node concept="2OqwBi" id="lmSet00x" role="37vLTJ">
+                <node concept="EsrRn" id="lmSet00v" role="2Oq$k0" />
+                <node concept="3TrcHB" id="lmSet00w" role="2OqNvi">
+                  <ref role="3TsBF5" to="skxi:7uaIrHwPHhx" resolve="startColor" />
+                </node>
+              </node>
+              <node concept="1Wqviy" id="lmSet00y" role="37vLTx" />
+            </node>
+          </node>
+          <node concept="3clFbF" id="lmSet00u" role="3cqZAp">
+            <node concept="2OqwBi" id="lmSet00t" role="3clFbG">
+              <node concept="EsrRn" id="lmSet00r" role="2Oq$k0" />
+              <node concept="2qgKlT" id="lmSet00s" role="2OqNvi">
+                <ref role="37wK5l" to="7r6b:2aIImjIbFkW" resolve="updateLaneMarkings" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="EnEH3" id="lmSet00q" role="1MhHOB">
+      <ref role="EomxK" to="skxi:3suDdBPe6vL" resolve="rightBorder" />
+      <node concept="1LLf8_" id="lmSet00p" role="1LXaQT">
+        <node concept="3clFbS" id="lmSet00o" role="2VODD2">
+          <node concept="3clFbF" id="lmSet00n" role="3cqZAp">
+            <node concept="37vLTI" id="lmSet00m" role="3clFbG">
+              <node concept="2OqwBi" id="lmSet00k" role="37vLTJ">
+                <node concept="EsrRn" id="lmSet00i" role="2Oq$k0" />
+                <node concept="3TrcHB" id="lmSet00j" role="2OqNvi">
+                  <ref role="3TsBF5" to="skxi:3suDdBPe6vL" resolve="rightBorder" />
+                </node>
+              </node>
+              <node concept="1Wqviy" id="lmSet00l" role="37vLTx" />
+            </node>
+          </node>
+          <node concept="3clFbF" id="lmSet00h" role="3cqZAp">
+            <node concept="2OqwBi" id="lmSet00g" role="3clFbG">
+              <node concept="EsrRn" id="lmSet00e" role="2Oq$k0" />
+              <node concept="2qgKlT" id="lmSet00f" role="2OqNvi">
+                <ref role="37wK5l" to="7r6b:2aIImjIbFkW" resolve="updateLaneMarkings" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="EnEH3" id="lmSet00d" role="1MhHOB">
+      <ref role="EomxK" to="skxi:3suDdBPe6vJ" resolve="leftBorder" />
+      <node concept="1LLf8_" id="lmSet00c" role="1LXaQT">
+        <node concept="3clFbS" id="lmSet00b" role="2VODD2">
+          <node concept="3clFbF" id="lmSet00a" role="3cqZAp">
+            <node concept="37vLTI" id="lmSet009" role="3clFbG">
+              <node concept="2OqwBi" id="lmSet007" role="37vLTJ">
+                <node concept="EsrRn" id="lmSet005" role="2Oq$k0" />
+                <node concept="3TrcHB" id="lmSet006" role="2OqNvi">
+                  <ref role="3TsBF5" to="skxi:3suDdBPe6vJ" resolve="leftBorder" />
+                </node>
+              </node>
+              <node concept="1Wqviy" id="lmSet008" role="37vLTx" />
+            </node>
+          </node>
+          <node concept="3clFbF" id="lmSet004" role="3cqZAp">
+            <node concept="2OqwBi" id="lmSet003" role="3clFbG">
+              <node concept="EsrRn" id="lmSet001" role="2Oq$k0" />
+              <node concept="2qgKlT" id="lmSet002" role="2OqNvi">
+                <ref role="37wK5l" to="7r6b:2aIImjIbFkW" resolve="updateLaneMarkings" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="3EP7_v" id="7Qn1cIclPWR" role="1MtirG">
       <node concept="3dgokm" id="7Qn1cIclPWT" role="3EP$qY">
         <node concept="3clFbS" id="7Qn1cIclPWV" role="2VODD2">
@@ -1234,6 +1320,115 @@
               <ref role="37wK5l" to="o8zo:4IP40Bi3eAf" resolve="forNamedElements" />
               <ref role="1Pybhc" to="o8zo:4IP40Bi3e_R" resolve="ListScope" />
               <node concept="10Nm6u" id="2CzeTUJh2BH" role="37wK5m" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1M2fIO" id="lmSet012">
+    <property role="3GE5qa" value="snapshot" />
+    <ref role="1M2myG" to="skxi:u99FraE7OP" resolve="AbstractActorPosition" />
+    <node concept="EnEH3" id="lmSet011" role="1MhHOB">
+      <ref role="EomxK" to="skxi:u99FraKYn9" resolve="type" />
+      <node concept="1LLf8_" id="lmSet010" role="1LXaQT">
+        <node concept="3clFbS" id="lmSet00_" role="2VODD2">
+          <node concept="3clFbF" id="lmSet00$" role="3cqZAp">
+            <node concept="37vLTI" id="lmSet00Z" role="3clFbG">
+              <node concept="2OqwBi" id="lmSet00X" role="37vLTJ">
+                <node concept="EsrRn" id="lmSet00V" role="2Oq$k0" />
+                <node concept="3TrcHB" id="lmSet00W" role="2OqNvi">
+                  <ref role="3TsBF5" to="skxi:u99FraKYn9" resolve="type" />
+                </node>
+              </node>
+              <node concept="1Wqviy" id="lmSet00Y" role="37vLTx" />
+            </node>
+          </node>
+          <node concept="3cpWs8" id="lmSet00L" role="3cqZAp">
+            <node concept="3cpWsn" id="lmSet00F" role="3cpWs9">
+              <property role="TrG5h" value="scene" />
+              <node concept="3Tqbb2" id="lmSet00G" role="1tU5fm">
+                <ref role="ehGHo" to="skxi:u99FrayuB7" resolve="Scene" />
+              </node>
+              <node concept="2OqwBi" id="lmSet00K" role="33vP2m">
+                <node concept="EsrRn" id="lmSet00E" role="2Oq$k0" />
+                <node concept="2Xjw5R" id="lmSet00J" role="2OqNvi">
+                  <node concept="1xMEDy" id="lmSet00I" role="1xVPHs">
+                    <node concept="chp4Y" id="lmSet00H" role="ri$Ld">
+                      <ref role="cht4Q" to="skxi:u99FrayuB7" resolve="Scene" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbJ" id="lmSet00U" role="3cqZAp">
+            <node concept="3clFbS" id="lmSet00Q" role="3clFbx">
+              <node concept="3clFbF" id="lmSet00P" role="3cqZAp">
+                <node concept="2OqwBi" id="lmSet00O" role="3clFbG">
+                  <node concept="37vLTw" id="lmSet00M" role="2Oq$k0">
+                    <ref role="3cqZAo" node="lmSet00F" resolve="scene" />
+                  </node>
+                  <node concept="2qgKlT" id="lmSet00N" role="2OqNvi">
+                    <ref role="37wK5l" to="7r6b:2aIImjIbFkW" resolve="updateLaneMarkings" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3y3z36" id="lmSet00T" role="3clFbw">
+              <node concept="37vLTw" id="lmSet00R" role="3uHU7B">
+                <ref role="3cqZAo" node="lmSet00F" resolve="scene" />
+              </node>
+              <node concept="10Nm6u" id="lmSet00S" role="3uHU7w" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="1M2fIO" id="lmSet01n">
+    <property role="3GE5qa" value="snapshot" />
+    <ref role="1M2myG" to="skxi:1ubPRn5_OQi" resolve="ActorPosition" />
+    <node concept="1N5Pfh" id="lmSet01m" role="1Mr941">
+      <ref role="1N5Vy1" to="skxi:1ubPRn5_OQj" resolve="other" />
+      <node concept="3k9gUc" id="lmSet01l" role="3kmjI7">
+        <node concept="3clFbS" id="lmSet01k" role="2VODD2">
+          <node concept="3cpWs8" id="lmSet01a" role="3cqZAp">
+            <node concept="3cpWsn" id="lmSet014" role="3cpWs9">
+              <property role="TrG5h" value="scene" />
+              <node concept="3Tqbb2" id="lmSet015" role="1tU5fm">
+                <ref role="ehGHo" to="skxi:u99FrayuB7" resolve="Scene" />
+              </node>
+              <node concept="2OqwBi" id="lmSet019" role="33vP2m">
+                <node concept="3kakTB" id="lmSet013" role="2Oq$k0" />
+                <node concept="2Xjw5R" id="lmSet018" role="2OqNvi">
+                  <node concept="1xMEDy" id="lmSet017" role="1xVPHs">
+                    <node concept="chp4Y" id="lmSet016" role="ri$Ld">
+                      <ref role="cht4Q" to="skxi:u99FrayuB7" resolve="Scene" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbJ" id="lmSet01j" role="3cqZAp">
+            <node concept="3clFbS" id="lmSet01f" role="3clFbx">
+              <node concept="3clFbF" id="lmSet01e" role="3cqZAp">
+                <node concept="2OqwBi" id="lmSet01d" role="3clFbG">
+                  <node concept="37vLTw" id="lmSet01b" role="2Oq$k0">
+                    <ref role="3cqZAo" node="lmSet014" resolve="scene" />
+                  </node>
+                  <node concept="2qgKlT" id="lmSet01c" role="2OqNvi">
+                    <ref role="37wK5l" to="7r6b:2aIImjIbFkW" resolve="updateLaneMarkings" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3y3z36" id="lmSet01i" role="3clFbw">
+              <node concept="37vLTw" id="lmSet01g" role="3uHU7B">
+                <ref role="3cqZAo" node="lmSet014" resolve="scene" />
+              </node>
+              <node concept="10Nm6u" id="lmSet01h" role="3uHU7w" />
             </node>
           </node>
         </node>

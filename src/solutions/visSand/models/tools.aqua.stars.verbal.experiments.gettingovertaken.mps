@@ -32,6 +32,7 @@
       </concept>
       <concept id="2499138686375975865" name="verbal.visual.structure.LaneMarking" flags="ng" index="3fjIbt">
         <property id="2499138686375975876" name="type" index="3fjIaw" />
+        <property id="2499138686375975999" name="anchor" index="3fjIlr" />
       </concept>
       <concept id="1696686585461296530" name="verbal.visual.structure.ActorPosition" flags="ng" index="3i79FB">
         <reference id="1696686585461296531" name="other" index="3i79FA" />
@@ -144,9 +145,9 @@
           <ref role="3i79FA" node="1aGVDPGI5ow" />
         </node>
       </node>
-      <node concept="3fjIbt" id="2Bn2vrcDBsx" role="3fjIaU">
-        <property role="TrG5h" value="1/2" />
-        <property role="3fjIaw" value="2aIImjHSbor/undefined" />
+      <node concept="3fjIbt" id="1hKvMR9dzPv" role="3fjIaU">
+        <property role="TrG5h" value="red/orange" />
+        <property role="3fjIlr" value="Utku,|Ego," />
       </node>
     </node>
     <node concept="3d0cXL" id="1aGVDPGI5oH" role="1_F75Q">
@@ -185,6 +186,7 @@
       <node concept="3fjIbt" id="fuz_OwvhpF" role="3fjIaU">
         <property role="TrG5h" value="red/orange" />
         <property role="3fjIaw" value="2aIImjHSbor/undefined" />
+        <property role="3fjIlr" value="Utku,|Ego," />
       </node>
     </node>
     <node concept="3d0cXL" id="1aGVDPGI5oZ" role="1_F75Q">
@@ -210,6 +212,7 @@
       <node concept="3fjIbt" id="fuz_OwvhpG" role="3fjIaU">
         <property role="TrG5h" value="red/orange" />
         <property role="3fjIaw" value="2aIImjHSbor/undefined" />
+        <property role="3fjIlr" value="Utku,|Ego," />
       </node>
     </node>
     <node concept="3KYrAx" id="1aGVDPGI6$o" role="1$fl7T">
@@ -400,6 +403,7 @@
       <node concept="3fjIbt" id="5u15mzuDx8V" role="3fjIaU">
         <property role="TrG5h" value="red/orange" />
         <property role="3fjIaw" value="2aIImjHSbor/undefined" />
+        <property role="3fjIlr" value="Utku,|Ego," />
       </node>
     </node>
     <node concept="3d0cXL" id="fuz_OwvhlJ" role="1_F75Q">
@@ -425,6 +429,7 @@
       <node concept="3fjIbt" id="fuz_Owvhoj" role="3fjIaU">
         <property role="TrG5h" value="red/orange" />
         <property role="3fjIaw" value="2aIImjHSbor/undefined" />
+        <property role="3fjIlr" value="Utku,|Ego," />
       </node>
     </node>
     <node concept="3d0cXL" id="fuz_OwvhlU" role="1_F75Q">
@@ -450,6 +455,7 @@
       <node concept="3fjIbt" id="fuz_OwvhoJ" role="3fjIaU">
         <property role="TrG5h" value="red/orange" />
         <property role="3fjIaw" value="2aIImjHSbor/undefined" />
+        <property role="3fjIlr" value="Utku,|Ego," />
       </node>
     </node>
     <node concept="3KYrAx" id="fuz_Owvhm0" role="1$fl7T">

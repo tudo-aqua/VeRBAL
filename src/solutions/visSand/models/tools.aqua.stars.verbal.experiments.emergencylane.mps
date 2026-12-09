@@ -30,6 +30,7 @@
       </concept>
       <concept id="2499138686375975865" name="verbal.visual.structure.LaneMarking" flags="ng" index="3fjIbt">
         <property id="2499138686375975876" name="type" index="3fjIaw" />
+        <property id="2499138686375975999" name="anchor" index="3fjIlr" />
       </concept>
       <concept id="1696686585461296530" name="verbal.visual.structure.ActorPosition" flags="ng" index="3i79FB">
         <reference id="1696686585461296531" name="other" index="3i79FA" />
@@ -207,9 +208,6 @@
           <ref role="2YAgWb" to="lrpp:7N3uKgoMQvO" resolve="Car" />
         </node>
       </node>
-      <node concept="3fjIbt" id="2x2umMqvhGs" role="3fjIaU">
-        <property role="TrG5h" value="red/orange" />
-      </node>
       <node concept="1iiXCh" id="2x2umMqvhGL" role="2$Ys23">
         <node concept="1ilqVl" id="2x2umMqvhGN" role="1iiXHG">
           <ref role="1ilqUB" to="lrpp:2Bn2vrdfYb8" resolve="touchLeftMarking" />
@@ -243,6 +241,10 @@
             <ref role="2FpCZu" node="2x2umMqvhG0" resolve="Utku" />
           </node>
         </node>
+      </node>
+      <node concept="3fjIbt" id="2x2umMqvhGs" role="3fjIaU">
+        <property role="TrG5h" value="red/orange" />
+        <property role="3fjIlr" value="Ego,Utku,|" />
       </node>
     </node>
     <node concept="37mRI7" id="2x2umMqvi3Z" role="lGtFl">
@@ -474,6 +476,7 @@
       <node concept="3fjIbt" id="6e8CNCocXoT" role="3fjIaU">
         <property role="TrG5h" value="red/orange" />
         <property role="3fjIaw" value="2aIImjHSbor/undefined" />
+        <property role="3fjIlr" value="ego,Utku,|" />
       </node>
     </node>
   </node>

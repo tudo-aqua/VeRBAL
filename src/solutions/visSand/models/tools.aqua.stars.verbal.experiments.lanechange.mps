@@ -32,6 +32,7 @@
       </concept>
       <concept id="2499138686375975865" name="verbal.visual.structure.LaneMarking" flags="ng" index="3fjIbt">
         <property id="2499138686375975876" name="type" index="3fjIaw" />
+        <property id="2499138686375975999" name="anchor" index="3fjIlr" />
       </concept>
       <concept id="1696686585473280871" name="verbal.visual.structure.EmptyActorPosition" flags="ng" index="3hLvKi" />
       <concept id="5299946956324421846" name="verbal.visual.structure.VisualPredicate" flags="ng" index="1_F75V">
@@ -203,6 +204,7 @@
       <node concept="3fjIbt" id="5u15mzxP1NI" role="3fjIaU">
         <property role="TrG5h" value="red/orange" />
         <property role="3fjIaw" value="2aIImjHSbor/undefined" />
+        <property role="3fjIlr" value="|Ego," />
       </node>
     </node>
     <node concept="3d0cXL" id="2Bn2vrdfXtD" role="1_F75Q">
@@ -246,6 +248,7 @@
       <node concept="3fjIbt" id="5u15mzxP1NJ" role="3fjIaU">
         <property role="TrG5h" value="red/orange" />
         <property role="3fjIaw" value="2aIImjHSbor/undefined" />
+        <property role="3fjIlr" value="|Ego," />
       </node>
     </node>
     <node concept="3d0cXL" id="2Bn2vrdfXW8" role="1_F75Q">
@@ -297,6 +300,7 @@
       <node concept="3fjIbt" id="5u15mzxP1Rq" role="3fjIaU">
         <property role="TrG5h" value="red/orange" />
         <property role="3fjIaw" value="2aIImjHSbor/undefined" />
+        <property role="3fjIlr" value="|Ego," />
       </node>
     </node>
     <node concept="3d0cXL" id="2Bn2vrdfYs$" role="1_F75Q">
@@ -345,6 +349,7 @@
       <node concept="3fjIbt" id="5u15mzxP1V5" role="3fjIaU">
         <property role="TrG5h" value="red/orange" />
         <property role="3fjIaw" value="2aIImjHSbor/undefined" />
+        <property role="3fjIlr" value="Ego,|" />
       </node>
     </node>
     <node concept="3d0cXL" id="2Bn2vrdfYDe" role="1_F75Q">
@@ -430,9 +435,6 @@
       </node>
       <node concept="3d8lIe" id="1ABbuAlgLny" role="3diGdp">
         <ref role="4$vCj" node="2Bn2vrdfXfC" resolve="Ego" />
-      </node>
-      <node concept="3fjIbt" id="1ABbuAlgLoU" role="3fjIaU">
-        <property role="TrG5h" value="1/2" />
       </node>
       <node concept="2YyI2p" id="1ABbuAlgLoV" role="2$78S3">
         <property role="TrG5h" value="tick" />

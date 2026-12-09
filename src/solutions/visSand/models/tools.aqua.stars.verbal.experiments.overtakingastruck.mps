@@ -33,6 +33,7 @@
       </concept>
       <concept id="2499138686375975865" name="verbal.visual.structure.LaneMarking" flags="ng" index="3fjIbt">
         <property id="2499138686375975876" name="type" index="3fjIaw" />
+        <property id="2499138686375975999" name="anchor" index="3fjIlr" />
       </concept>
       <concept id="1696686585473280871" name="verbal.visual.structure.EmptyActorPosition" flags="ng" index="3hLvKi" />
       <concept id="1696686585461296530" name="verbal.visual.structure.ActorPosition" flags="ng" index="3i79FB">
@@ -180,6 +181,7 @@
       <node concept="3fjIbt" id="5u15mzxP24o" role="3fjIaU">
         <property role="TrG5h" value="red/orange" />
         <property role="3fjIaw" value="2aIImjHSbor/undefined" />
+        <property role="3fjIlr" value="|Ego,Felix," />
       </node>
     </node>
     <node concept="37mRI7" id="1aGVDPGI6FQ" role="lGtFl">
@@ -615,6 +617,7 @@
       </node>
       <node concept="3fjIbt" id="5u15mzxP265" role="3fjIaU">
         <property role="TrG5h" value="red/orange" />
+        <property role="3fjIlr" value="Ego,|Felix," />
       </node>
     </node>
     <node concept="3d0cXL" id="1aGVDPGI6G2" role="1_F75Q">
@@ -631,6 +634,10 @@
       <node concept="3d8lIe" id="1aGVDPGI6G4" role="3diGdp">
         <ref role="4$vCj" node="1aGVDPGI6FT" resolve="Felix" />
       </node>
+      <node concept="3fjIbt" id="1hKvMR9iEtQ" role="3fjIaU">
+        <property role="TrG5h" value="red/orange" />
+        <property role="3fjIlr" value="Ego,|Felix," />
+      </node>
     </node>
     <node concept="3d0cXL" id="1aGVDPGI6G8" role="1_F75Q">
       <property role="TrG5h" value="Ego changing lane overtaking front" />
@@ -645,6 +652,10 @@
       </node>
       <node concept="3d8lIe" id="1aGVDPGI6Ga" role="3diGdp">
         <ref role="4$vCj" node="1aGVDPGI6FT" resolve="Felix" />
+      </node>
+      <node concept="3fjIbt" id="1hKvMR9iEtR" role="3fjIaU">
+        <property role="TrG5h" value="red/orange" />
+        <property role="3fjIlr" value="Ego,|Felix," />
       </node>
     </node>
     <node concept="3d0cXL" id="1aGVDPGI6Ge" role="1_F75Q">
@@ -720,6 +731,7 @@
       </node>
       <node concept="3fjIbt" id="5u15mzxP266" role="3fjIaU">
         <property role="TrG5h" value="red/orange" />
+        <property role="3fjIlr" value="Ego,|Felix," />
       </node>
     </node>
     <node concept="3KYrAx" id="1aGVDPGI7sr" role="1$fl7T">
@@ -765,10 +777,6 @@
       <node concept="3d8lIe" id="2x2umMqvgQC" role="3diGdp">
         <ref role="4$vCj" node="1aGVDPGI6FT" resolve="Felix" />
       </node>
-      <node concept="3fjIbt" id="2x2umMqvgQH" role="3fjIaU">
-        <property role="TrG5h" value="red/orange" />
-        <property role="3fjIaw" value="2aIImjHSbor/undefined" />
-      </node>
       <node concept="1iiXCh" id="2x2umMqvgSO" role="2$Ys23">
         <node concept="1ilqVl" id="2x2umMqvgSQ" role="1iiXHG">
           <ref role="1ilqUB" to="lrpp:1aGVDPGI7jL" resolve="min50mDistToRightBehind" />
@@ -776,6 +784,11 @@
         <node concept="2FpCWG" id="2x2umMqvgSK" role="1iiXEG">
           <ref role="2FpCZu" node="2x2umMqvgKu" resolve="Ego" />
         </node>
+      </node>
+      <node concept="3fjIbt" id="2x2umMqvgQH" role="3fjIaU">
+        <property role="TrG5h" value="red/orange" />
+        <property role="3fjIaw" value="2aIImjHSbor/undefined" />
+        <property role="3fjIlr" value="Ego,|Felix," />
       </node>
     </node>
     <node concept="3KYrAx" id="2x2umMqvh0D" role="1$fl7T">
@@ -926,6 +939,10 @@
       </node>
       <node concept="3d8lIe" id="fuz_Owvhgy" role="3diGdp">
         <ref role="4$vCj" node="fuz_Owvhgo" resolve="Felix" />
+      </node>
+      <node concept="3fjIbt" id="1hKvMR9iEug" role="3fjIaU">
+        <property role="TrG5h" value="red/orange" />
+        <property role="3fjIlr" value="Ego,|Felix," />
       </node>
     </node>
     <node concept="3d0cXL" id="fuz_OwvhgA" role="1_F75Q">

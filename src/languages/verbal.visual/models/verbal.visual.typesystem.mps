@@ -94,6 +94,9 @@
       <concept id="1197029447546" name="jetbrains.mps.baseLanguage.structure.FieldReferenceOperation" flags="nn" index="2OwXpG">
         <reference id="1197029500499" name="fieldDeclaration" index="2Oxat5" />
       </concept>
+      <concept id="1137021947720" name="jetbrains.mps.baseLanguage.structure.ConceptFunction" flags="in" index="2VMwT0">
+        <child id="1137022507850" name="body" index="2VODD2" />
+      </concept>
     </language>
     <language id="7a5dda62-9140-4668-ab76-d5ed1746f2b2" name="jetbrains.mps.lang.typesystem">
       <concept id="1174642788531" name="jetbrains.mps.lang.typesystem.structure.ConceptReference" flags="ig" index="1YaCAy">
@@ -111,6 +114,7 @@
       <concept id="3937244445246642777" name="jetbrains.mps.lang.typesystem.structure.AbstractReportStatement" flags="ng" index="1urrMJ">
         <child id="3937244445246642781" name="nodeToReport" index="1urrMF" />
         <child id="3937244445246643443" name="messageTarget" index="1urrC5" />
+        <child id="3937244445246643221" name="helginsIntention" index="1urrFz" />
       </concept>
       <concept id="1195213580585" name="jetbrains.mps.lang.typesystem.structure.AbstractCheckingRule" flags="ig" index="18hYwZ">
         <child id="1195213635060" name="body" index="18ibNy" />
@@ -119,6 +123,20 @@
       <concept id="1227096498176" name="jetbrains.mps.lang.typesystem.structure.PropertyMessageTarget" flags="ng" index="2ODE4t">
         <reference id="1227096521710" name="propertyDeclaration" index="2ODJFN" />
       </concept>
+      <concept id="1210784285454" name="jetbrains.mps.lang.typesystem.structure.TypesystemIntention" flags="ng" index="3Cnw8n">
+        <property id="1216127910019" name="applyImmediately" index="ARO6o" />
+        <reference id="1216388525179" name="quickFix" index="QpYPw" />
+      </concept>
+      <concept id="1207055528241" name="jetbrains.mps.lang.typesystem.structure.WarningStatement" flags="nn" index="a7r0C">
+        <child id="1207055552304" name="warningText" index="a7wSD" />
+      </concept>
+      <concept id="1216383337216" name="jetbrains.mps.lang.typesystem.structure.ConceptFunctionParameter_node" flags="nn" index="Q6c8r" />
+      <concept id="1216383287005" name="jetbrains.mps.lang.typesystem.structure.QuickFixExecuteBlock" flags="in" index="Q5ZZ6" />
+      <concept id="1216383170661" name="jetbrains.mps.lang.typesystem.structure.TypesystemQuickFix" flags="ng" index="Q5z_Y">
+        <child id="1216383424566" name="executeBlock" index="Q6x$H" />
+        <child id="1216391046856" name="descriptionBlock" index="QzAvj" />
+      </concept>
+      <concept id="1216390987552" name="jetbrains.mps.lang.typesystem.structure.QuickFixDescriptionBlock" flags="in" index="QznSV" />
     </language>
     <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
       <concept id="1153944233411" name="jetbrains.mps.baseLanguage.collections.structure.ForEachVariableReference" flags="nn" index="2GrUjf">
@@ -163,6 +181,14 @@
       <concept id="1966870290088668512" name="jetbrains.mps.lang.smodel.structure.Enum_MemberLiteral" flags="ng" index="2ViDtV">
         <reference id="1966870290088668516" name="memberDeclaration" index="2ViDtZ" />
       </concept>
+      <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
+        <reference id="1177026940964" name="conceptDeclaration" index="cht4Q" />
+      </concept>
+      <concept id="2396822768958367367" name="jetbrains.mps.lang.smodel.structure.AbstractTypeCastExpression" flags="nn" index="$5XWr">
+        <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
+        <child id="6733348108486823193" name="leftExpression" index="1m5AlR" />
+      </concept>
+      <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI" />
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
@@ -1192,4 +1218,69 @@
       <ref role="1YaFvo" to="skxi:u99FrayuB7" resolve="Scene" />
     </node>
   </node>
+  <node concept="18kY7G" id="lnmTrule">
+    <property role="TrG5h" value="check_Scene_LaneMarkings" />
+    <node concept="3clFbS" id="lnmT00b" role="18ibNy">
+      <node concept="3clFbJ" id="lnmT00a" role="3cqZAp">
+        <node concept="3clFbS" id="lnmT009" role="3clFbx">
+          <node concept="a7r0C" id="lnmT004" role="3cqZAp">
+            <node concept="Xl_RD" id="lnmT002" role="a7wSD">
+              <property role="Xl_RC" value="Lane markings are out of date" />
+            </node>
+            <node concept="3Cnw8n" id="lnmT001" role="1urrFz">
+              <property role="ARO6o" value="true" />
+              <ref role="QpYPw" node="lnmTqf" resolve="fix_UpdateLaneMarkings" />
+            </node>
+            <node concept="1YBJjd" id="lnmT003" role="1urrMF">
+              <ref role="1YBMHb" node="lnmTcr" resolve="scene" />
+            </node>
+          </node>
+        </node>
+        <node concept="3fqX7Q" id="lnmT008" role="3clFbw">
+          <node concept="2OqwBi" id="lnmT007" role="3fr31v">
+            <node concept="1YBJjd" id="lnmT005" role="2Oq$k0">
+              <ref role="1YBMHb" node="lnmTcr" resolve="scene" />
+            </node>
+            <node concept="2qgKlT" id="lnmT006" role="2OqNvi">
+              <ref role="37wK5l" to="7r6b:lnmBmUtd" resolve="laneMarkingsUpToDate" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="lnmTcr" role="1YuTPh">
+      <property role="TrG5h" value="scene" />
+      <ref role="1YaFvo" to="skxi:u99FrayuB7" resolve="Scene" />
+    </node>
+  </node>
+  <node concept="Q5z_Y" id="lnmTqf">
+    <property role="TrG5h" value="fix_UpdateLaneMarkings" />
+    <node concept="Q5ZZ6" id="lnmT00j" role="Q6x$H">
+      <node concept="3clFbS" id="lnmT00i" role="2VODD2">
+        <node concept="3clFbF" id="lnmT00h" role="3cqZAp">
+          <node concept="2OqwBi" id="lnmT00g" role="3clFbG">
+            <node concept="1PxgMI" id="lnmT00e" role="2Oq$k0">
+              <node concept="chp4Y" id="lnmT00c" role="3oSUPX">
+                <ref role="cht4Q" to="skxi:u99FrayuB7" resolve="Scene" />
+              </node>
+              <node concept="Q6c8r" id="lnmT00d" role="1m5AlR" />
+            </node>
+            <node concept="2qgKlT" id="lnmT00f" role="2OqNvi">
+              <ref role="37wK5l" to="7r6b:2aIImjIbFkW" resolve="updateLaneMarkings" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="QznSV" id="lnmT00n" role="QzAvj">
+      <node concept="3clFbS" id="lnmT00m" role="2VODD2">
+        <node concept="3clFbF" id="lnmT00l" role="3cqZAp">
+          <node concept="Xl_RD" id="lnmT00k" role="3clFbG">
+            <property role="Xl_RC" value="Update lane markings" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
+

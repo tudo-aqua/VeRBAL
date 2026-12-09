@@ -790,6 +790,11 @@
       <property role="TrG5h" value="type" />
       <ref role="AX2Wp" node="2aIImjHS5IV" resolve="LaneMarkingType" />
     </node>
+    <node concept="1TJgyi" id="lnmAnchr01" role="1TKVEl">
+      <property role="IQ2nx" value="2499138686375975999" />
+      <property role="TrG5h" value="anchor" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+    </node>
     <node concept="PrWs8" id="2aIImjHS5J6" role="PzmwI">
       <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
     </node>

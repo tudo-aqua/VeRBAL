@@ -167,7 +167,9 @@
         <child id="1219418656006" name="styleItem" index="3F10Kt" />
       </concept>
       <concept id="1073389882823" name="jetbrains.mps.lang.editor.structure.CellModel_RefNode" flags="sg" stub="730538219795960754" index="3F1sOY" />
-      <concept id="1073390211982" name="jetbrains.mps.lang.editor.structure.CellModel_RefNodeList" flags="sg" stub="2794558372793454595" index="3F2HdR" />
+      <concept id="1073390211982" name="jetbrains.mps.lang.editor.structure.CellModel_RefNodeList" flags="sg" stub="2794558372793454595" index="3F2HdR">
+        <reference id="1173177718857" name="elementActionMap" index="APP_o" />
+      </concept>
       <concept id="1176474535556" name="jetbrains.mps.lang.editor.structure.QueryFunction_JComponent" flags="in" index="3Fmcul" />
       <concept id="1088612959204" name="jetbrains.mps.lang.editor.structure.CellModel_Alternation" flags="sg" stub="8104358048506729361" index="1QoScp">
         <property id="1088613081987" name="vertical" index="1QpmdY" />
@@ -178,6 +180,15 @@
       <concept id="2722384699544370949" name="jetbrains.mps.lang.editor.structure.SubstituteMenuPart_Placeholder" flags="ng" index="3VyMlK" />
       <concept id="1166049232041" name="jetbrains.mps.lang.editor.structure.AbstractComponent" flags="ng" index="1XWOmA">
         <reference id="1166049300910" name="conceptDeclaration" index="1XX52x" />
+      </concept>
+      <concept id="1139535439104" name="jetbrains.mps.lang.editor.structure.CellActionMap_ExecuteFunction" flags="in" index="1hAIg9" />
+      <concept id="1139535280617" name="jetbrains.mps.lang.editor.structure.CellActionMapItem" flags="lg" index="1hA7zw">
+        <child id="1139535280620" name="executeFunction" index="1hA7z_" />
+        <property id="1139535298778" name="actionId" index="1hAc7j" />
+      </concept>
+      <concept id="1139535219966" name="jetbrains.mps.lang.editor.structure.CellActionMapDeclaration" flags="ig" index="1h_SRR">
+        <child id="1139535219969" name="item" index="1h_SK8" />
+        <reference id="1139535219968" name="applicableConcept" index="1h_SK9" />
       </concept>
     </language>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -1968,7 +1979,23 @@
         </node>
         <node concept="3F2HdR" id="2aIImjHS6bH" role="3EZMnx">
           <ref role="1NtTu8" to="skxi:2aIImjHS5Ju" resolve="laneMarkings" />
+          <ref role="APP_o" node="lmRoMap" resolve="LaneMarking_ManagedListActions" />
           <node concept="2iRkQZ" id="2aIImjHS6bJ" role="2czzBx" />
+          <node concept="pkWqt" id="lmRo00k" role="pqm2j">
+            <node concept="3clFbS" id="lmRo00j" role="2VODD2">
+              <node concept="3clFbF" id="lmRo00i" role="3cqZAp">
+                <node concept="2OqwBi" id="lmRo00h" role="3clFbG">
+                  <node concept="2OqwBi" id="lmRo00f" role="2Oq$k0">
+                    <node concept="pncrf" id="lmRo00d" role="2Oq$k0" />
+                    <node concept="3Tsc0h" id="lmRo00e" role="2OqNvi">
+                      <ref role="3TtcxE" to="skxi:2aIImjHS5Ju" resolve="laneMarkings" />
+                    </node>
+                  </node>
+                  <node concept="3GX2aA" id="lmRo00g" role="2OqNvi" />
+                </node>
+              </node>
+            </node>
+          </node>
         </node>
         <node concept="3EZMnI" id="1lorREmNIh0" role="3EZMnx">
           <node concept="VPM3Z" id="1lorREmNIh1" role="3F10Kt" />
@@ -3414,6 +3441,35 @@
         </node>
       </node>
       <node concept="2iRfu4" id="1aGVDPFfQqu" role="2iSdaV" />
+    </node>
+  </node>
+  <node concept="1h_SRR" id="lmRoMap">
+    <property role="3GE5qa" value="environment" />
+    <property role="TrG5h" value="LaneMarking_ManagedListActions" />
+    <ref role="1h_SK9" to="skxi:2aIImjHS5IT" resolve="LaneMarking" />
+    <node concept="1hA7zw" id="lmRo003" role="1h_SK8">
+      <property role="1hAc7j" value="g_hAxAO/delete_action_id" />
+      <node concept="1hAIg9" id="lmRo002" role="1hA7z_">
+        <node concept="3clFbS" id="lmRo001" role="2VODD2" />
+      </node>
+    </node>
+    <node concept="1hA7zw" id="lmRo006" role="1h_SK8">
+      <property role="1hAc7j" value="7P1WhNABvta/backspace_action_id" />
+      <node concept="1hAIg9" id="lmRo005" role="1hA7z_">
+        <node concept="3clFbS" id="lmRo004" role="2VODD2" />
+      </node>
+    </node>
+    <node concept="1hA7zw" id="lmRo009" role="1h_SK8">
+      <property role="1hAc7j" value="13S4mXuSN7V/insert_action_id" />
+      <node concept="1hAIg9" id="lmRo008" role="1hA7z_">
+        <node concept="3clFbS" id="lmRo007" role="2VODD2" />
+      </node>
+    </node>
+    <node concept="1hA7zw" id="lmRo00c" role="1h_SK8">
+      <property role="1hAc7j" value="13S4mXuSN7W/insert_before_action_id" />
+      <node concept="1hAIg9" id="lmRo00b" role="1hA7z_">
+        <node concept="3clFbS" id="lmRo00a" role="2VODD2" />
+      </node>
     </node>
   </node>
 </model>
