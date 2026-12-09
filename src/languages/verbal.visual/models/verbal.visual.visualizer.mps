@@ -826,47 +826,12 @@
           </node>
         </node>
         <node concept="3clFbH" id="u99Freu5va" role="3cqZAp" />
-        <node concept="3cpWs8" id="pimpBrd01" role="3cqZAp">
-          <node concept="3cpWsn" id="pimpBrd02" role="3cpWs9">
-            <property role="TrG5h" value="leftBorderType" />
-            <node concept="3uibUv" id="pimpBrd03" role="1tU5fm">
-              <ref role="3uigEE" node="5Snzbdr9t2D" resolve="RoadBorder" />
-            </node>
-            <node concept="1rXfSq" id="pimpBrd04" role="33vP2m">
-              <ref role="37wK5l" node="3suDdBPHZgH" resolve="convertRoadBorder" />
-              <node concept="37vLTw" id="pimpBrd05" role="37wK5m">
-                <ref role="3cqZAo" node="3suDdBPHMnb" resolve="leftBorder" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="pimpBrd06" role="3cqZAp">
-          <node concept="3cpWsn" id="pimpBrd07" role="3cpWs9">
-            <property role="TrG5h" value="rightBorderType" />
-            <node concept="3uibUv" id="pimpBrd08" role="1tU5fm">
-              <ref role="3uigEE" node="5Snzbdr9t2D" resolve="RoadBorder" />
-            </node>
-            <node concept="1rXfSq" id="pimpBrd09" role="33vP2m">
-              <ref role="37wK5l" node="3suDdBPHZgH" resolve="convertRoadBorder" />
-              <node concept="37vLTw" id="pimpBrd10" role="37wK5m">
-                <ref role="3cqZAo" node="3suDdBPHOeQ" resolve="rightBorder" />
-              </node>
-            </node>
-          </node>
-        </node>
         <node concept="3cpWs8" id="pimpBrd11" role="3cqZAp">
           <node concept="3cpWsn" id="pimpBrd12" role="3cpWs9">
             <property role="TrG5h" value="baseMargin" />
             <node concept="10Oyi0" id="pimpBrd13" role="1tU5fm" />
-            <node concept="3cpWs3" id="pimpBrd14" role="33vP2m">
-              <node concept="10M0yZ" id="pimpBrd15" role="3uHU7w">
-                <ref role="1PxDUh" node="u99FrbyQMw" resolve="SceneVisualizer" />
-                <ref role="3cqZAo" node="7Qn1cIaYwff" resolve="BARRIER_HEIGHT" />
-              </node>
-              <node concept="10M0yZ" id="pimpBrd16" role="3uHU7B">
-                <ref role="1PxDUh" node="u99FrbyQMw" resolve="SceneVisualizer" />
-                <ref role="3cqZAo" node="7Qn1cIaYtaU" resolve="SHOULDER_HEIGHT" />
-              </node>
+            <node concept="1rXfSq" id="imgC01F" role="33vP2m">
+              <ref role="37wK5l" node="imgCbase" resolve="getBaseMargin" />
             </node>
           </node>
         </node>
@@ -874,56 +839,10 @@
           <node concept="3cpWsn" id="pimpBrd18" role="3cpWs9">
             <property role="TrG5h" value="topMargin" />
             <node concept="10Oyi0" id="pimpBrd19" role="1tU5fm" />
-            <node concept="3K4zz7" id="pimpBrd20" role="33vP2m">
-              <node concept="3cpWs3" id="pimpBrd21" role="3K4E3e">
-                <node concept="37vLTw" id="pimpBrd22" role="3uHU7w">
-                  <ref role="3cqZAo" node="pimpBrd12" resolve="baseMargin" />
-                </node>
-                <node concept="10M0yZ" id="pimpBrd23" role="3uHU7B">
-                  <ref role="1PxDUh" node="u99FrbyQMw" resolve="SceneVisualizer" />
-                  <ref role="3cqZAo" node="u99FrdT3kR" resolve="LANE_HEIGHT" />
-                </node>
-              </node>
-              <node concept="37vLTw" id="pimpBrd24" role="3K4GZi">
-                <ref role="3cqZAo" node="pimpBrd12" resolve="baseMargin" />
-              </node>
-              <node concept="3clFbC" id="pimpBrd25" role="3K4Cdx">
-                <node concept="37vLTw" id="pimpBrd26" role="3uHU7B">
-                  <ref role="3cqZAo" node="pimpBrd02" resolve="leftBorderType" />
-                </node>
-                <node concept="Rm8GO" id="pimpBrd27" role="3uHU7w">
-                  <ref role="1Px2BO" node="5Snzbdr9t2D" resolve="RoadBorder" />
-                  <ref role="Rm8GQ" node="5Snzbdr9t6r" resolve="ADDITIONAL_LANE" />
-                </node>
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3cpWs8" id="pimpBrd28" role="3cqZAp">
-          <node concept="3cpWsn" id="pimpBrd29" role="3cpWs9">
-            <property role="TrG5h" value="bottomMargin" />
-            <node concept="10Oyi0" id="pimpBrd30" role="1tU5fm" />
-            <node concept="3K4zz7" id="pimpBrd31" role="33vP2m">
-              <node concept="3cpWs3" id="pimpBrd32" role="3K4E3e">
-                <node concept="37vLTw" id="pimpBrd33" role="3uHU7w">
-                  <ref role="3cqZAo" node="pimpBrd12" resolve="baseMargin" />
-                </node>
-                <node concept="10M0yZ" id="pimpBrd34" role="3uHU7B">
-                  <ref role="1PxDUh" node="u99FrbyQMw" resolve="SceneVisualizer" />
-                  <ref role="3cqZAo" node="u99FrdT3kR" resolve="LANE_HEIGHT" />
-                </node>
-              </node>
-              <node concept="37vLTw" id="pimpBrd35" role="3K4GZi">
-                <ref role="3cqZAo" node="pimpBrd12" resolve="baseMargin" />
-              </node>
-              <node concept="3clFbC" id="pimpBrd36" role="3K4Cdx">
-                <node concept="37vLTw" id="pimpBrd37" role="3uHU7B">
-                  <ref role="3cqZAo" node="pimpBrd07" resolve="rightBorderType" />
-                </node>
-                <node concept="Rm8GO" id="pimpBrd38" role="3uHU7w">
-                  <ref role="1Px2BO" node="5Snzbdr9t2D" resolve="RoadBorder" />
-                  <ref role="Rm8GQ" node="5Snzbdr9t6r" resolve="ADDITIONAL_LANE" />
-                </node>
+            <node concept="1rXfSq" id="imgC01H" role="33vP2m">
+              <ref role="37wK5l" node="imgCtop" resolve="getTopMargin" />
+              <node concept="37vLTw" id="imgC01G" role="37wK5m">
+                <ref role="3cqZAo" node="3suDdBPHMnb" resolve="leftBorder" />
               </node>
             </node>
           </node>
@@ -932,31 +851,10 @@
           <node concept="3cpWsn" id="7Qn1cIaZupd" role="3cpWs9">
             <property role="TrG5h" value="roadHeight" />
             <node concept="10Oyi0" id="7Qn1cIaZup8" role="1tU5fm" />
-            <node concept="3cpWs3" id="7Qn1cIaZB47" role="33vP2m">
-              <node concept="17qRlL" id="7Qn1cIaZEsv" role="3uHU7w">
-                <node concept="1eOMI4" id="7Qn1cIaZBva" role="3uHU7B">
-                  <node concept="3cpWsd" id="7Qn1cIaZEb1" role="1eOMHV">
-                    <node concept="3cmrfG" id="7Qn1cIaZEg4" role="3uHU7w">
-                      <property role="3cmrfH" value="1" />
-                    </node>
-                    <node concept="37vLTw" id="7Qn1cIb9IDA" role="3uHU7B">
-                      <ref role="3cqZAo" node="u99FrdSYJl" resolve="height" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="10M0yZ" id="7Qn1cIb9KHS" role="3uHU7w">
-                  <ref role="1PxDUh" node="u99FrbyQMw" resolve="SceneVisualizer" />
-                  <ref role="3cqZAo" node="u99FrdT59w" resolve="LANE_DIVIDER_HEIGHT" />
-                </node>
-              </node>
-              <node concept="17qRlL" id="7Qn1cIaZzxV" role="3uHU7B">
-                <node concept="37vLTw" id="7Qn1cIb9Fw6" role="3uHU7B">
-                  <ref role="3cqZAo" node="u99FrdSYJl" resolve="height" />
-                </node>
-                <node concept="10M0yZ" id="7Qn1cIb9HSt" role="3uHU7w">
-                  <ref role="1PxDUh" node="u99FrbyQMw" resolve="SceneVisualizer" />
-                  <ref role="3cqZAo" node="u99FrdT3kR" resolve="LANE_HEIGHT" />
-                </node>
+            <node concept="1rXfSq" id="imgC01J" role="33vP2m">
+              <ref role="37wK5l" node="imgCroad" resolve="getRoadHeight" />
+              <node concept="37vLTw" id="imgC01I" role="37wK5m">
+                <ref role="3cqZAo" node="u99FrdSYJl" resolve="height" />
               </node>
             </node>
           </node>
@@ -965,13 +863,21 @@
           <node concept="3cpWsn" id="7Qn1cIb9O0D" role="3cpWs9">
             <property role="TrG5h" value="canvasWidth" />
             <node concept="10Oyi0" id="7Qn1cIb9O0$" role="1tU5fm" />
-            <node concept="17qRlL" id="7Qn1cIb9T52" role="33vP2m">
-              <node concept="37vLTw" id="7Qn1cIb9RT_" role="3uHU7B">
-                <ref role="3cqZAo" node="u99FrdSWSv" resolve="width" />
+            <node concept="2OqwBi" id="imgC01P" role="33vP2m">
+              <node concept="1rXfSq" id="imgC01N" role="2Oq$k0">
+                <ref role="37wK5l" node="imgSz001" resolve="getImageSize" />
+                <node concept="37vLTw" id="imgC01K" role="37wK5m">
+                  <ref role="3cqZAo" node="7Qn1cIdFpiM" resolve="matrix" />
+                </node>
+                <node concept="37vLTw" id="imgC01L" role="37wK5m">
+                  <ref role="3cqZAo" node="3suDdBPHMnb" resolve="leftBorder" />
+                </node>
+                <node concept="37vLTw" id="imgC01M" role="37wK5m">
+                  <ref role="3cqZAo" node="3suDdBPHOeQ" resolve="rightBorder" />
+                </node>
               </node>
-              <node concept="10M0yZ" id="7Qn1cIb9UDB" role="3uHU7w">
-                <ref role="1PxDUh" node="u99FrbyQMw" resolve="SceneVisualizer" />
-                <ref role="3cqZAo" node="u99FrdTheE" resolve="SLOT_WIDTH" />
+              <node concept="2OwXpG" id="imgC01O" role="2OqNvi">
+                <ref role="2Oxat5" to="z60i:~Dimension.width" resolve="width" />
               </node>
             </node>
           </node>
@@ -980,17 +886,21 @@
           <node concept="3cpWsn" id="7Qn1cIba7ps" role="3cpWs9">
             <property role="TrG5h" value="canvasHeight" />
             <node concept="10Oyi0" id="7Qn1cIba7pn" role="1tU5fm" />
-            <node concept="3cpWs3" id="pimpBrd40" role="33vP2m">
-              <node concept="3cpWs3" id="pimpBrd41" role="3uHU7B">
-                <node concept="37vLTw" id="pimpBrd42" role="3uHU7B">
-                  <ref role="3cqZAo" node="7Qn1cIaZupd" resolve="roadHeight" />
+            <node concept="2OqwBi" id="imgC01V" role="33vP2m">
+              <node concept="1rXfSq" id="imgC01T" role="2Oq$k0">
+                <ref role="37wK5l" node="imgSz001" resolve="getImageSize" />
+                <node concept="37vLTw" id="imgC01Q" role="37wK5m">
+                  <ref role="3cqZAo" node="7Qn1cIdFpiM" resolve="matrix" />
                 </node>
-                <node concept="37vLTw" id="pimpBrd43" role="3uHU7w">
-                  <ref role="3cqZAo" node="pimpBrd18" resolve="topMargin" />
+                <node concept="37vLTw" id="imgC01R" role="37wK5m">
+                  <ref role="3cqZAo" node="3suDdBPHMnb" resolve="leftBorder" />
+                </node>
+                <node concept="37vLTw" id="imgC01S" role="37wK5m">
+                  <ref role="3cqZAo" node="3suDdBPHOeQ" resolve="rightBorder" />
                 </node>
               </node>
-              <node concept="37vLTw" id="pimpBrd44" role="3uHU7w">
-                <ref role="3cqZAo" node="pimpBrd29" resolve="bottomMargin" />
+              <node concept="2OwXpG" id="imgC01U" role="2OqNvi">
+                <ref role="2Oxat5" to="z60i:~Dimension.height" resolve="height" />
               </node>
             </node>
           </node>
@@ -1475,6 +1385,303 @@
         <node concept="3Tqbb2" id="aMarkSnap02" role="1tU5fm">
           <ref role="ehGHo" to="skxi:u99FrayuB7" resolve="Scene" />
         </node>
+      </node>
+    </node>
+    <node concept="2YIFZL" id="imgSz001" role="jymVt">
+      <property role="TrG5h" value="getImageSize" />
+      <node concept="3clFbS" id="imgSz002" role="3clF47">
+        <node concept="3cpWs8" id="imgC01d" role="3cqZAp">
+          <node concept="3cpWsn" id="imgC01e" role="3cpWs9">
+            <property role="TrG5h" value="width" />
+            <node concept="10Oyi0" id="imgC01f" role="1tU5fm" />
+            <node concept="2OqwBi" id="imgC01g" role="33vP2m">
+              <node concept="37vLTw" id="imgC01h" role="2Oq$k0">
+                <ref role="3cqZAo" node="imgSz03W" resolve="matrix" />
+              </node>
+              <node concept="1Rwk04" id="imgC01i" role="2OqNvi" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="imgC01j" role="3cqZAp">
+          <node concept="3cpWsn" id="imgC01k" role="3cpWs9">
+            <property role="TrG5h" value="height" />
+            <node concept="10Oyi0" id="imgC01l" role="1tU5fm" />
+            <node concept="2OqwBi" id="imgC01m" role="33vP2m">
+              <node concept="AH0OO" id="imgC01n" role="2Oq$k0">
+                <node concept="3cmrfG" id="imgC01o" role="AHEQo">
+                  <property role="3cmrfH" value="0" />
+                </node>
+                <node concept="37vLTw" id="imgC01p" role="AHHXb">
+                  <ref role="3cqZAo" node="imgSz03W" resolve="matrix" />
+                </node>
+              </node>
+              <node concept="1Rwk04" id="imgC01q" role="2OqNvi" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="imgC01E" role="3cqZAp">
+          <node concept="2ShNRf" id="imgC01D" role="3cqZAk">
+            <node concept="1pGfFk" id="imgC01C" role="2ShVmc">
+              <ref role="37wK5l" to="z60i:~Dimension.&lt;init&gt;(int,int)" resolve="Dimension" />
+              <node concept="17qRlL" id="imgC01r" role="37wK5m">
+                <node concept="37vLTw" id="imgC01s" role="3uHU7B">
+                  <ref role="3cqZAo" node="imgC01e" resolve="width" />
+                </node>
+                <node concept="10M0yZ" id="imgC01t" role="3uHU7w">
+                  <ref role="1PxDUh" node="u99FrbyQMw" resolve="SceneVisualizer" />
+                  <ref role="3cqZAo" node="u99FrdTheE" resolve="SLOT_WIDTH" />
+                </node>
+              </node>
+              <node concept="3cpWs3" id="imgC01B" role="37wK5m">
+                <node concept="3cpWs3" id="imgC01y" role="3uHU7B">
+                  <node concept="1rXfSq" id="imgC01v" role="3uHU7B">
+                    <ref role="37wK5l" node="imgCroad" resolve="getRoadHeight" />
+                    <node concept="37vLTw" id="imgC01u" role="37wK5m">
+                      <ref role="3cqZAo" node="imgC01k" resolve="height" />
+                    </node>
+                  </node>
+                  <node concept="1rXfSq" id="imgC01x" role="3uHU7w">
+                    <ref role="37wK5l" node="imgCtop" resolve="getTopMargin" />
+                    <node concept="37vLTw" id="imgC01w" role="37wK5m">
+                      <ref role="3cqZAo" node="imgSz03$" resolve="leftBorder" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="1rXfSq" id="imgC01A" role="3uHU7w">
+                  <ref role="37wK5l" node="imgCbot" resolve="getBottomMargin" />
+                  <node concept="37vLTw" id="imgC01z" role="37wK5m">
+                    <ref role="3cqZAo" node="imgSz040" resolve="rightBorder" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="imgSz03U" role="1B3o_S" />
+      <node concept="3uibUv" id="imgSz03V" role="3clF45">
+        <ref role="3uigEE" to="z60i:~Dimension" resolve="Dimension" />
+      </node>
+      <node concept="37vLTG" id="imgSz03W" role="3clF46">
+        <property role="TrG5h" value="matrix" />
+        <node concept="10Q1$e" id="imgSz03X" role="1tU5fm">
+          <node concept="10Q1$e" id="imgSz03Y" role="10Q1$1">
+            <node concept="3uibUv" id="imgSz03Z" role="10Q1$1">
+              <ref role="3uigEE" node="1ubPRn7DwEX" resolve="AbstractActorNode" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="37vLTG" id="imgSz03$" role="3clF46">
+        <property role="TrG5h" value="leftBorder" />
+        <node concept="2ZThk1" id="imgSz03_" role="1tU5fm">
+          <ref role="2ZWj4r" to="skxi:3suDdBPe6sI" resolve="RoadBorder" />
+        </node>
+      </node>
+      <node concept="37vLTG" id="imgSz040" role="3clF46">
+        <property role="TrG5h" value="rightBorder" />
+        <node concept="2ZThk1" id="imgSz041" role="1tU5fm">
+          <ref role="2ZWj4r" to="skxi:3suDdBPe6sI" resolve="RoadBorder" />
+        </node>
+      </node>
+    </node>
+    <node concept="2YIFZL" id="imgCbase" role="jymVt">
+      <property role="TrG5h" value="getBaseMargin" />
+      <node concept="3clFbS" id="imgC006" role="3clF47">
+        <node concept="3cpWs6" id="imgC005" role="3cqZAp">
+          <node concept="3cpWs3" id="imgC001" role="3cqZAk">
+            <node concept="10M0yZ" id="imgC002" role="3uHU7w">
+              <ref role="1PxDUh" node="u99FrbyQMw" resolve="SceneVisualizer" />
+              <ref role="3cqZAo" node="7Qn1cIaYwff" resolve="BARRIER_HEIGHT" />
+            </node>
+            <node concept="10M0yZ" id="imgC003" role="3uHU7B">
+              <ref role="1PxDUh" node="u99FrbyQMw" resolve="SceneVisualizer" />
+              <ref role="3cqZAo" node="7Qn1cIaYtaU" resolve="SHOULDER_HEIGHT" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="imgC007" role="1B3o_S" />
+      <node concept="10Oyi0" id="imgC004" role="3clF45" />
+    </node>
+    <node concept="2YIFZL" id="imgCtop" role="jymVt">
+      <property role="TrG5h" value="getTopMargin" />
+      <node concept="3clFbS" id="imgC00x" role="3clF47">
+        <node concept="3cpWs8" id="imgC00a" role="3cqZAp">
+          <node concept="3cpWsn" id="imgC00b" role="3cpWs9">
+            <property role="TrG5h" value="leftBorderType" />
+            <node concept="3uibUv" id="imgC00c" role="1tU5fm">
+              <ref role="3uigEE" node="5Snzbdr9t2D" resolve="RoadBorder" />
+            </node>
+            <node concept="1rXfSq" id="imgC00d" role="33vP2m">
+              <ref role="37wK5l" node="3suDdBPHZgH" resolve="convertRoadBorder" />
+              <node concept="37vLTw" id="imgC00e" role="37wK5m">
+                <ref role="3cqZAo" node="imgCpL" resolve="leftBorder" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="imgC00i" role="3cqZAp">
+          <node concept="3cpWsn" id="imgC00f" role="3cpWs9">
+            <property role="TrG5h" value="baseMargin" />
+            <node concept="10Oyi0" id="imgC00g" role="1tU5fm" />
+            <node concept="1rXfSq" id="imgC00h" role="33vP2m">
+              <ref role="37wK5l" node="imgCbase" resolve="getBaseMargin" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="imgC00j" role="3cqZAp">
+          <node concept="3cpWsn" id="imgC00k" role="3cpWs9">
+            <property role="TrG5h" value="topMargin" />
+            <node concept="10Oyi0" id="imgC00l" role="1tU5fm" />
+            <node concept="3K4zz7" id="imgC00m" role="33vP2m">
+              <node concept="3cpWs3" id="imgC00n" role="3K4E3e">
+                <node concept="37vLTw" id="imgC00o" role="3uHU7w">
+                  <ref role="3cqZAo" node="imgC00f" resolve="baseMargin" />
+                </node>
+                <node concept="10M0yZ" id="imgC00p" role="3uHU7B">
+                  <ref role="1PxDUh" node="u99FrbyQMw" resolve="SceneVisualizer" />
+                  <ref role="3cqZAo" node="u99FrdT3kR" resolve="LANE_HEIGHT" />
+                </node>
+              </node>
+              <node concept="37vLTw" id="imgC00q" role="3K4GZi">
+                <ref role="3cqZAo" node="imgC00f" resolve="baseMargin" />
+              </node>
+              <node concept="3clFbC" id="imgC00r" role="3K4Cdx">
+                <node concept="37vLTw" id="imgC00s" role="3uHU7B">
+                  <ref role="3cqZAo" node="imgC00b" resolve="leftBorderType" />
+                </node>
+                <node concept="Rm8GO" id="imgC00t" role="3uHU7w">
+                  <ref role="1Px2BO" node="5Snzbdr9t2D" resolve="RoadBorder" />
+                  <ref role="Rm8GQ" node="5Snzbdr9t6r" resolve="ADDITIONAL_LANE" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="imgC00w" role="3cqZAp">
+          <node concept="37vLTw" id="imgC00v" role="3cqZAk">
+            <ref role="3cqZAo" node="imgC00k" resolve="topMargin" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="imgC00y" role="1B3o_S" />
+      <node concept="10Oyi0" id="imgC00u" role="3clF45" />
+      <node concept="37vLTG" id="imgCpL" role="3clF46">
+        <property role="TrG5h" value="leftBorder" />
+        <node concept="2ZThk1" id="imgC009" role="1tU5fm">
+          <ref role="2ZWj4r" to="skxi:3suDdBPe6sI" resolve="RoadBorder" />
+        </node>
+      </node>
+    </node>
+    <node concept="2YIFZL" id="imgCbot" role="jymVt">
+      <property role="TrG5h" value="getBottomMargin" />
+      <node concept="3clFbS" id="imgC00Y" role="3clF47">
+        <node concept="3cpWs8" id="imgC00B" role="3cqZAp">
+          <node concept="3cpWsn" id="imgC00C" role="3cpWs9">
+            <property role="TrG5h" value="rightBorderType" />
+            <node concept="3uibUv" id="imgC00D" role="1tU5fm">
+              <ref role="3uigEE" node="5Snzbdr9t2D" resolve="RoadBorder" />
+            </node>
+            <node concept="1rXfSq" id="imgC00E" role="33vP2m">
+              <ref role="37wK5l" node="3suDdBPHZgH" resolve="convertRoadBorder" />
+              <node concept="37vLTw" id="imgC00F" role="37wK5m">
+                <ref role="3cqZAo" node="imgCpR" resolve="rightBorder" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="imgC00J" role="3cqZAp">
+          <node concept="3cpWsn" id="imgC00G" role="3cpWs9">
+            <property role="TrG5h" value="baseMargin" />
+            <node concept="10Oyi0" id="imgC00H" role="1tU5fm" />
+            <node concept="1rXfSq" id="imgC00I" role="33vP2m">
+              <ref role="37wK5l" node="imgCbase" resolve="getBaseMargin" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="imgC00K" role="3cqZAp">
+          <node concept="3cpWsn" id="imgC00L" role="3cpWs9">
+            <property role="TrG5h" value="bottomMargin" />
+            <node concept="10Oyi0" id="imgC00M" role="1tU5fm" />
+            <node concept="3K4zz7" id="imgC00N" role="33vP2m">
+              <node concept="3cpWs3" id="imgC00O" role="3K4E3e">
+                <node concept="37vLTw" id="imgC00P" role="3uHU7w">
+                  <ref role="3cqZAo" node="imgC00G" resolve="baseMargin" />
+                </node>
+                <node concept="10M0yZ" id="imgC00Q" role="3uHU7B">
+                  <ref role="1PxDUh" node="u99FrbyQMw" resolve="SceneVisualizer" />
+                  <ref role="3cqZAo" node="u99FrdT3kR" resolve="LANE_HEIGHT" />
+                </node>
+              </node>
+              <node concept="37vLTw" id="imgC00R" role="3K4GZi">
+                <ref role="3cqZAo" node="imgC00G" resolve="baseMargin" />
+              </node>
+              <node concept="3clFbC" id="imgC00S" role="3K4Cdx">
+                <node concept="37vLTw" id="imgC00T" role="3uHU7B">
+                  <ref role="3cqZAo" node="imgC00C" resolve="rightBorderType" />
+                </node>
+                <node concept="Rm8GO" id="imgC00U" role="3uHU7w">
+                  <ref role="1Px2BO" node="5Snzbdr9t2D" resolve="RoadBorder" />
+                  <ref role="Rm8GQ" node="5Snzbdr9t6r" resolve="ADDITIONAL_LANE" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs6" id="imgC00X" role="3cqZAp">
+          <node concept="37vLTw" id="imgC00W" role="3cqZAk">
+            <ref role="3cqZAo" node="imgC00L" resolve="bottomMargin" />
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="imgC00Z" role="1B3o_S" />
+      <node concept="10Oyi0" id="imgC00V" role="3clF45" />
+      <node concept="37vLTG" id="imgCpR" role="3clF46">
+        <property role="TrG5h" value="rightBorder" />
+        <node concept="2ZThk1" id="imgC00A" role="1tU5fm">
+          <ref role="2ZWj4r" to="skxi:3suDdBPe6sI" resolve="RoadBorder" />
+        </node>
+      </node>
+    </node>
+    <node concept="2YIFZL" id="imgCroad" role="jymVt">
+      <property role="TrG5h" value="getRoadHeight" />
+      <node concept="3clFbS" id="imgC01b" role="3clF47">
+        <node concept="3cpWs6" id="imgC01a" role="3cqZAp">
+          <node concept="3cpWs3" id="imgC00_" role="3cqZAk">
+            <node concept="17qRlL" id="imgC010" role="3uHU7w">
+              <node concept="1eOMI4" id="imgC011" role="3uHU7B">
+                <node concept="3cpWsd" id="imgC012" role="1eOMHV">
+                  <node concept="3cmrfG" id="imgC013" role="3uHU7w">
+                    <property role="3cmrfH" value="1" />
+                  </node>
+                  <node concept="37vLTw" id="imgC014" role="3uHU7B">
+                    <ref role="3cqZAo" node="imgCpN" resolve="height" />
+                  </node>
+                </node>
+              </node>
+              <node concept="10M0yZ" id="imgC015" role="3uHU7w">
+                <ref role="1PxDUh" node="u99FrbyQMw" resolve="SceneVisualizer" />
+                <ref role="3cqZAo" node="u99FrdT59w" resolve="LANE_DIVIDER_HEIGHT" />
+              </node>
+            </node>
+            <node concept="17qRlL" id="imgC016" role="3uHU7B">
+              <node concept="37vLTw" id="imgC017" role="3uHU7B">
+                <ref role="3cqZAo" node="imgCpN" resolve="height" />
+              </node>
+              <node concept="10M0yZ" id="imgC018" role="3uHU7w">
+                <ref role="1PxDUh" node="u99FrbyQMw" resolve="SceneVisualizer" />
+                <ref role="3cqZAo" node="u99FrdT3kR" resolve="LANE_HEIGHT" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="imgC01c" role="1B3o_S" />
+      <node concept="10Oyi0" id="imgC019" role="3clF45" />
+      <node concept="37vLTG" id="imgCpN" role="3clF46">
+        <property role="TrG5h" value="lanes" />
+        <node concept="10Oyi0" id="imgC00$" role="1tU5fm" />
       </node>
     </node>
     <node concept="2tJIrI" id="svD00p" role="jymVt" />

@@ -2321,7 +2321,7 @@
                 </node>
                 <node concept="2OqwBi" id="4AdcqOHjsa0" role="2gOmqy">
                   <node concept="2YIFZM" id="4AdcqOHjrCW" role="2Oq$k0">
-                    <ref role="37wK5l" to="8vqu:7Qn1cIdFoJg" resolve="getImage" />
+                    <ref role="37wK5l" to="8vqu:imgSz001" resolve="getImageSize" />
                     <ref role="1Pybhc" to="8vqu:u99FrbyQMw" resolve="SceneVisualizer" />
                     <node concept="2OqwBi" id="4AdcqOHjrCX" role="37wK5m">
                       <node concept="2ShNRf" id="4AdcqOHjrCY" role="2Oq$k0">
@@ -2347,26 +2347,14 @@
                         <ref role="3TsBF5" to="skxi:3suDdBPe6vL" resolve="rightBorder" />
                       </node>
                     </node>
-                    <node concept="2OqwBi" id="aSolvArg40" role="37wK5m">
-                      <node concept="2OqwBi" id="aSolvArg41" role="2Oq$k0">
-                        <node concept="37u81S" id="aSolvArg42" role="2Oq$k0" />
-                        <node concept="2qgKlT" id="aSolvArg43" role="2OqNvi">
-                          <ref role="37wK5l" to="7r6b:2aIImjHTuCu" resolve="getActorGraph" />
-                        </node>
-                      </node>
-                      <node concept="2OwXpG" id="aSolvArg44" role="2OqNvi">
-                        <ref role="2Oxat5" to="8vqu:aSolvE01" resolve="solvable" />
-                      </node>
-                    </node>
-                    <node concept="37u81S" id="aMarkArg12" role="37wK5m" />
                   </node>
-                  <node concept="liA8E" id="4AdcqOHjtBT" role="2OqNvi">
-                    <ref role="37wK5l" to="jan3:~BufferedImage.getWidth()" resolve="getWidth" />
+                  <node concept="2OwXpG" id="imgSzE001" role="2OqNvi">
+                    <ref role="2Oxat5" to="z60i:~Dimension.width" resolve="width" />
                   </node>
                 </node>
                 <node concept="2OqwBi" id="4AdcqOHjujh" role="2gOmqF">
                   <node concept="2YIFZM" id="4AdcqOHjtGV" role="2Oq$k0">
-                    <ref role="37wK5l" to="8vqu:7Qn1cIdFoJg" resolve="getImage" />
+                    <ref role="37wK5l" to="8vqu:imgSz001" resolve="getImageSize" />
                     <ref role="1Pybhc" to="8vqu:u99FrbyQMw" resolve="SceneVisualizer" />
                     <node concept="2OqwBi" id="4AdcqOHjtGW" role="37wK5m">
                       <node concept="2ShNRf" id="4AdcqOHjtGX" role="2Oq$k0">
@@ -2392,21 +2380,9 @@
                         <ref role="3TsBF5" to="skxi:3suDdBPe6vL" resolve="rightBorder" />
                       </node>
                     </node>
-                    <node concept="2OqwBi" id="aSolvArg50" role="37wK5m">
-                      <node concept="2OqwBi" id="aSolvArg51" role="2Oq$k0">
-                        <node concept="37u81S" id="aSolvArg52" role="2Oq$k0" />
-                        <node concept="2qgKlT" id="aSolvArg53" role="2OqNvi">
-                          <ref role="37wK5l" to="7r6b:2aIImjHTuCu" resolve="getActorGraph" />
-                        </node>
-                      </node>
-                      <node concept="2OwXpG" id="aSolvArg54" role="2OqNvi">
-                        <ref role="2Oxat5" to="8vqu:aSolvE01" resolve="solvable" />
-                      </node>
-                    </node>
-                    <node concept="37u81S" id="aMarkArg13" role="37wK5m" />
                   </node>
-                  <node concept="liA8E" id="4AdcqOHjvws" role="2OqNvi">
-                    <ref role="37wK5l" to="jan3:~BufferedImage.getHeight()" resolve="getHeight" />
+                  <node concept="2OwXpG" id="imgSzE002" role="2OqNvi">
+                    <ref role="2Oxat5" to="z60i:~Dimension.height" resolve="height" />
                   </node>
                 </node>
               </node>
