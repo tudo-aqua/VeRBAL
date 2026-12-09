@@ -8,6 +8,8 @@
   <imports>
     <import index="skxi" ref="r:172e6a12-8f3f-4a5d-be7e-69142a8b91ad(verbal.visual.structure)" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
+    <import index="7r6b" ref="r:37ba2f68-4fe9-447d-a752-83487bd07e0e(verbal.visual.behavior)" />
+    <import index="8vqu" ref="r:3bedb337-a0a3-42d3-86d9-a19b47fa69c9(verbal.visual.visualizer)" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" />
   </imports>
   <registry>
@@ -89,6 +91,9 @@
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
       </concept>
       <concept id="1202948039474" name="jetbrains.mps.baseLanguage.structure.InstanceMethodCallOperation" flags="nn" index="liA8E" />
+      <concept id="1197029447546" name="jetbrains.mps.baseLanguage.structure.FieldReferenceOperation" flags="nn" index="2OwXpG">
+        <reference id="1197029500499" name="fieldDeclaration" index="2Oxat5" />
+      </concept>
     </language>
     <language id="7a5dda62-9140-4668-ab76-d5ed1746f2b2" name="jetbrains.mps.lang.typesystem">
       <concept id="1174642788531" name="jetbrains.mps.lang.typesystem.structure.ConceptReference" flags="ig" index="1YaCAy">
@@ -139,6 +144,7 @@
       <concept id="1176501494711" name="jetbrains.mps.baseLanguage.collections.structure.IsNotEmptyOperation" flags="nn" index="3GX2aA" />
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
+      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
       <concept id="1138056282393" name="jetbrains.mps.lang.smodel.structure.SLinkListAccess" flags="nn" index="3Tsc0h">
         <reference id="1138056546658" name="link" index="3TtcxE" />
       </concept>
@@ -1150,5 +1156,40 @@
       <ref role="1YaFvo" to="skxi:4AdcqOG8k3m" resolve="VisualPredicate" />
     </node>
   </node>
+  <node concept="18kY7G" id="vtsS01">
+    <property role="TrG5h" value="check_Scene_ActorPositions" />
+    <node concept="3clFbS" id="vtsS02" role="18ibNy">
+      <node concept="3clFbJ" id="vtsS03" role="3cqZAp">
+        <node concept="3clFbS" id="vtsS04" role="3clFbx">
+          <node concept="2MkqsV" id="vtsS05" role="3cqZAp">
+            <node concept="Xl_RD" id="vtsS06" role="2MkJ7o">
+              <property role="Xl_RC" value="Actor positions are not solvable: at least two actors end up in the same cell" />
+            </node>
+            <node concept="1YBJjd" id="vtsS07" role="1urrMF">
+              <ref role="1YBMHb" node="vtsS0e" resolve="scene" />
+            </node>
+          </node>
+        </node>
+        <node concept="3fqX7Q" id="vtsS08" role="3clFbw">
+          <node concept="2OqwBi" id="vtsS09" role="3fr31v">
+            <node concept="2OqwBi" id="vtsS0a" role="2Oq$k0">
+              <node concept="1YBJjd" id="vtsS0b" role="2Oq$k0">
+                <ref role="1YBMHb" node="vtsS0e" resolve="scene" />
+              </node>
+              <node concept="2qgKlT" id="vtsS0c" role="2OqNvi">
+                <ref role="37wK5l" to="7r6b:2aIImjHTuCu" resolve="getActorGraph" />
+              </node>
+            </node>
+            <node concept="2OwXpG" id="vtsS0d" role="2OqNvi">
+              <ref role="2Oxat5" to="8vqu:aSolvE01" resolve="solvable" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="vtsS0e" role="1YuTPh">
+      <property role="TrG5h" value="scene" />
+      <ref role="1YaFvo" to="skxi:u99FrayuB7" resolve="Scene" />
+    </node>
+  </node>
 </model>
-

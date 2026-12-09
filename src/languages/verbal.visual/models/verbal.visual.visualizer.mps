@@ -261,12 +261,6 @@
         <property id="8970989240999019144" name="text" index="1dT_AB" />
       </concept>
     </language>
-    <language id="760a0a8c-eabb-4521-8bfd-65db761a9ba3" name="jetbrains.mps.baseLanguage.logging">
-      <concept id="6332851714983831325" name="jetbrains.mps.baseLanguage.logging.structure.MsgStatement" flags="ng" index="2xdQw9">
-        <property id="6332851714983843871" name="severity" index="2xdLsb" />
-        <child id="5721587534047265374" name="message" index="9lYJi" />
-      </concept>
-    </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
       <concept id="4705942098322467729" name="jetbrains.mps.lang.smodel.structure.EnumMemberReference" flags="ng" index="21nZrQ">
         <reference id="4705942098322467736" name="decl" index="21nZrZ" />
@@ -1124,7 +1118,10 @@
               <property role="3oM_SC" value="" />
             </node>
             <node concept="3oM_SD" id="7Qn1cIbiGQy" role="1PaTwD">
-              <property role="3oM_SC" value="Median strip" />
+              <property role="3oM_SC" value="Median" />
+            </node>
+            <node concept="3oM_SD" id="1hKvMR7IZUA" role="1PaTwD">
+              <property role="3oM_SC" value="strip" />
             </node>
           </node>
         </node>
@@ -5525,7 +5522,10 @@
               <node concept="3SKdUt" id="5Snzbdrp$og" role="3cqZAp">
                 <node concept="1PaTwC" id="5Snzbdrp$oh" role="1aUNEU">
                   <node concept="3oM_SD" id="5Snzbdrp$oi" role="1PaTwD">
-                    <property role="3oM_SC" value="Edge line" />
+                    <property role="3oM_SC" value="Edge" />
+                  </node>
+                  <node concept="3oM_SD" id="1hKvMR7IZU$" role="1PaTwD">
+                    <property role="3oM_SC" value="line" />
                   </node>
                 </node>
               </node>
@@ -5659,7 +5659,10 @@
                     <property role="3oM_SC" value="the" />
                   </node>
                   <node concept="3oM_SD" id="5Snzbdrp$oW" role="1PaTwD">
-                    <property role="3oM_SC" value="main roadway" />
+                    <property role="3oM_SC" value="main" />
+                  </node>
+                  <node concept="3oM_SD" id="1hKvMR7IZU_" role="1PaTwD">
+                    <property role="3oM_SC" value="roadway" />
                   </node>
                 </node>
               </node>
@@ -7216,21 +7219,6 @@
               <ref role="37wK5l" node="u99FrcGRYX" resolve="solve" />
             </node>
             <node concept="37vLTw" id="aSolvE13" role="37vLTJ">
-              <ref role="3cqZAo" node="aSolvE01" resolve="solvable" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbJ" id="aCollideD01" role="3cqZAp">
-          <node concept="3clFbS" id="aCollideD02" role="3clFbx">
-            <node concept="2xdQw9" id="aCollideD03" role="3cqZAp">
-              <property role="2xdLsb" value="gZ5fh_4/error" />
-              <node concept="Xl_RD" id="aCollideD04" role="9lYJi">
-                <property role="Xl_RC" value="Actor positions in scene not solvable: at least two actors ended up in the same cell." />
-              </node>
-            </node>
-          </node>
-          <node concept="3fqX7Q" id="aCollideD05" role="3clFbw">
-            <node concept="37vLTw" id="aCollideD06" role="3fr31v">
               <ref role="3cqZAo" node="aSolvE01" resolve="solvable" />
             </node>
           </node>
