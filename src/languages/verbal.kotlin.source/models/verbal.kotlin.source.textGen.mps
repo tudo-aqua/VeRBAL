@@ -103,8 +103,8 @@
         <child id="1237305790512" name="value" index="lb14g" />
       </concept>
       <concept id="1237305491868" name="jetbrains.mps.lang.textGen.structure.CollectionAppendPart" flags="ng" index="l9S2W">
-        <property id="1237306003719" name="separator" index="lbpSsS" />
-        <property id="1237983969951" name="withSeparator" index="Ccz6dM" />
+        <property id="1237306003719" name="separator" index="lbP0B" />
+        <property id="1237983969951" name="withSeparator" index="XA4eZ" />
         <child id="1237305945551" name="list" index="lbANJ" />
       </concept>
       <concept id="1237305557638" name="jetbrains.mps.lang.textGen.structure.ConstantStringAppendPart" flags="ng" index="la8eA">
@@ -564,8 +564,8 @@
       <node concept="3clFbS" id="5ueG7N6C4Ud" role="2VODD2">
         <node concept="lc7rE" id="5ueG7N6C4UA" role="3cqZAp">
           <node concept="l9S2W" id="5eGqi9EwLuE" role="lcghm">
-            <property role="lbpSsS" value=" " />
-            <property role="Ccz6dM" value="true" />
+            <property role="lbP0B" value=" " />
+            <property role="XA4eZ" value="true" />
             <node concept="2OqwBi" id="5eGqi9EwLBw" role="lbANJ">
               <node concept="117lpO" id="5eGqi9EwLv6" role="2Oq$k0" />
               <node concept="3Tsc0h" id="5eGqi9EwLQD" role="2OqNvi">

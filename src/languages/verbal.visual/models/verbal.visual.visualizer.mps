@@ -1656,7 +1656,7 @@
                     <property role="3cmrfH" value="1" />
                   </node>
                   <node concept="37vLTw" id="imgC014" role="3uHU7B">
-                    <ref role="3cqZAo" node="imgCpN" resolve="height" />
+                    <ref role="3cqZAo" node="imgCpN" resolve="lanes" />
                   </node>
                 </node>
               </node>
@@ -1667,7 +1667,7 @@
             </node>
             <node concept="17qRlL" id="imgC016" role="3uHU7B">
               <node concept="37vLTw" id="imgC017" role="3uHU7B">
-                <ref role="3cqZAo" node="imgCpN" resolve="height" />
+                <ref role="3cqZAo" node="imgCpN" resolve="lanes" />
               </node>
               <node concept="10M0yZ" id="imgC018" role="3uHU7w">
                 <ref role="1PxDUh" node="u99FrbyQMw" resolve="SceneVisualizer" />
