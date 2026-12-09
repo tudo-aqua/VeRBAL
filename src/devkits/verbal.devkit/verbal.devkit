@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dev-kit name="verbal.devkit" uuid="c9be09b3-15a9-40e1-9b84-12452496462c">
+  <exported-language name="768330db-b21e-4570-9afc-257269acce67(verbal.visual)" />
+  <exported-language name="6eca1865-4149-4511-8fd3-38dbc88d137c(verbal.kotlin)" />
+  <exported-language name="8ca79d43-eb45-4791-bdd4-0d6130ff895b(de.itemis.mps.editor.diagram.layout)" />
+</dev-kit>

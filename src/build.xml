@@ -123,6 +123,7 @@
     <copy todir="${build.layout}/plugins">
       <fileset dir="${mps_home}/plugins">
         <exclude name="mps-samples/**" />
+        <exclude name="mps-devkit/**" />
       </fileset>
     </copy>
     <copy todir="${build.layout}/plugins">
@@ -556,6 +557,19 @@
       </fileset>
       <zipfileset file="${basedir}/languages/verbal.kotlin/verbal.kotlin.mpl" prefix="module" />
       <zipfileset dir="${build.tmp}/customProcessors/copyModels/languages-verbal.kotlin-models" prefix="module/models" />
+    </jar>
+    <mkdir dir="${build.tmp}/default/verbal.devkit.jar" />
+    <mkdir dir="${build.tmp}/default/verbal.devkit.jar/META-INF" />
+    <echoxml file="${build.tmp}/default/verbal.devkit.jar/META-INF/module.xml">
+      <module namespace="verbal.devkit" type="devkit" uuid="c9be09b3-15a9-40e1-9b84-12452496462c">
+        <dependencies />
+        <uses />
+        <sources jar="." descriptor="verbal.devkit" />
+      </module>
+    </echoxml>
+    <jar destfile="${build.layout}/plugins/VeRBAL/languages/VeRBAL/verbal.devkit.jar" duplicate="preserve">
+      <zipfileset file="${basedir}/devkits/verbal.devkit/verbal.devkit" prefix="module" />
+      <fileset dir="${build.tmp}/default/verbal.devkit.jar" />
     </jar>
     <mkdir dir="${build.tmp}/default/verbal.util.jar" />
     <mkdir dir="${build.tmp}/default/verbal.util.jar/META-INF" />
@@ -1269,6 +1283,7 @@
       </chunk>
       <chunk>
         <module file="${basedir}/languages/verbal/verbal.mpl" />
+        <module file="${basedir}/devkits/verbal.devkit/verbal.devkit" />
         <module file="${basedir}/languages/verbal.generator.tex/verbal.generator.tex.mpl" />
         <module file="${basedir}/languages/verbal.visual/verbal.visual.mpl" />
       </chunk>

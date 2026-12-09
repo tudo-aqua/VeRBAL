@@ -2,6 +2,7 @@
 <project version="4">
   <component name="MPSProject">
     <projectModules>
+      <modulePath path="$PROJECT_DIR$/devkits/verbal.devkit/verbal.devkit" folder="" />
       <modulePath path="$PROJECT_DIR$/languages/verbal.cmftbl/verbal.cmftbl.mpl" folder="" />
       <modulePath path="$PROJECT_DIR$/languages/verbal.generator.tex/verbal.generator.tex.mpl" folder="" />
       <modulePath path="$PROJECT_DIR$/languages/verbal.kotlin.source/verbal.kotlin.source.mpl" folder="" />

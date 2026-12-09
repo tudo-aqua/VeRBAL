@@ -167,6 +167,12 @@
       </concept>
     </language>
     <language id="0cf935df-4699-4e9c-a132-fa109541cba3" name="jetbrains.mps.build.mps">
+      <concept id="322010710375794190" name="jetbrains.mps.build.mps.structure.BuildMps_DevKit" flags="ng" index="3LEwk6">
+        <child id="322010710375832962" name="exports" index="3LEDUa" />
+      </concept>
+      <concept id="322010710375832938" name="jetbrains.mps.build.mps.structure.BuildMps_DevKitExportLanguage" flags="ng" index="3LEDTy">
+        <reference id="322010710375832947" name="language" index="3LEDTV" />
+      </concept>
       <concept id="6818892319992984815" name="jetbrains.mps.build.mps.structure.BuildMps_TipsPackage" flags="ng" index="20sUq0">
         <reference id="7323166234190549907" name="tips" index="21GgXK" />
       </concept>
@@ -620,6 +626,9 @@
           <node concept="3LWZYq" id="bxFiles01x0" role="2HvfZ1">
             <property role="3LWZYl" value="mps-samples/**" />
           </node>
+          <node concept="3LWZYq" id="vbxFiles01x1" role="2HvfZ1">
+            <property role="3LWZYl" value="mps-devkit/**" />
+          </node>
           <node concept="398BVA" id="fbxFiles01p" role="2HvfZ0">
             <ref role="398BVh" node="1hKvMRdv3EL" resolve="mps_home" />
             <node concept="2Ry0Ak" id="vbxP729429" role="iGT6I">
@@ -1048,6 +1057,30 @@
               <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
             </node>
           </node>
+        </node>
+      </node>
+      <node concept="3LEwk6" id="vbxDevKit0" role="2G$12L">
+        <property role="TrG5h" value="verbal.devkit" />
+        <property role="3LESm3" value="c9be09b3-15a9-40e1-9b84-12452496462c" />
+        <node concept="55IIr" id="vbxDevKitP" role="3LF7KH">
+          <node concept="2Ry0Ak" id="vbxDevKitA" role="iGT6I">
+            <property role="2Ry0Am" value="devkits" />
+            <node concept="2Ry0Ak" id="vbxDevKitB" role="2Ry0An">
+              <property role="2Ry0Am" value="verbal.devkit" />
+              <node concept="2Ry0Ak" id="vbxDevKitC" role="2Ry0An">
+                <property role="2Ry0Am" value="verbal.devkit" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3LEDTy" id="vbxDevKitE1" role="3LEDUa">
+          <ref role="3LEDTV" node="1hKvMRdv3FP" resolve="verbal.visual" />
+        </node>
+        <node concept="3LEDTy" id="vbxDevKitE2" role="3LEDUa">
+          <ref role="3LEDTV" node="1hKvMRdv3G2" resolve="verbal.kotlin" />
+        </node>
+        <node concept="3LEDTy" id="vbxDevKitE3" role="3LEDUa">
+          <ref role="3LEDTV" to="90a9:56Tfdun3uan" resolve="de.itemis.mps.editor.diagram.layout" />
         </node>
       </node>
       <node concept="1E1JtD" id="1hKvMRdv3Gf" role="2G$12L">

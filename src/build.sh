@@ -77,8 +77,8 @@ ant() {
     -Dmps_home="$MPS_HOME" "$@"
 }
 
-ant -f build.xml build
-ant -f buildDistribution.xml build
+ant -f build.xml clean build
+ant -f buildDistribution.xml clean build
 
 echo
 echo "Done. Distributions:"
