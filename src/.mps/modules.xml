@@ -10,6 +10,7 @@
       <modulePath path="$PROJECT_DIR$/languages/verbal.util/verbal.util.mpl" folder="" />
       <modulePath path="$PROJECT_DIR$/languages/verbal.visual/verbal.visual.mpl" folder="" />
       <modulePath path="$PROJECT_DIR$/languages/verbal/verbal.mpl" folder="" />
+      <modulePath path="$PROJECT_DIR$/solutions/VeRBAL.build/VeRBAL.build.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/sandbox/sandbox.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/visSand/visualSandbox.msd" folder="" />
     </projectModules>

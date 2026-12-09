@@ -29,3 +29,6 @@ src/lib/tools.aqua.verbal.extensions/*
 !src/lib/tools.aqua.verbal.extensions/icons.jar
 
 src/cell-screenshots
+
+# Standalone build output
+src/build/

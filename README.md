@@ -34,6 +34,27 @@ The libraries are referenced via relative paths and should be picked up automati
 - _Settings → Project Libraries_ contains `mps-extensions` pointing to `$PROJECT_DIR$/lib/de.itemis.mps.extensions`.
 - `verbal.visual` → _Module Properties_ → _Java_ lists `icons.jar` under _Libraries_.
 
+## 📦 Standalone IDE
+
+VeRBAL can be built as a standalone IDE based on MPS, with its own branding and a bundled Java runtime, for Windows, Linux and macOS (Intel and Apple Silicon). The build is defined in the `VeRBAL.build` solution; the generated Ant scripts are `src/build.xml` and `src/buildDistribution.xml`.
+
+1. Complete the setup above and make all VeRBAL languages in MPS.
+2. If you changed `VeRBAL.build`: right-click it and select _Rebuild Solution_ to regenerate the Ant scripts.
+3. Run the build script:
+
+   ```bash
+   src/build.sh
+   ```
+
+On the first run, the script downloads the large build dependencies and verifies their checksums. They are not part of the repository:
+
+| Path                    | Contents                                                     | Size     |
+| ----------------------- | ------------------------------------------------------------ | -------- |
+| `src/lib/mps-generic/`  | Platform-independent MPS 2025.1.1 distribution               | ~1.1 GB  |
+| `src/lib/jbr/`          | JetBrains Runtime 21 for each target platform                 | ~1.7 GB  |
+
+The distributions (~900 MB each) are written to `src/build/artifacts/VeRBALDistribution/`. To start the macOS build, unzip it and open `VeRBAL 1.0.app`. The app is not signed, so on first launch macOS may require _right-click → Open_.
+
 ## 🧪 Examples and Experiments
 
 The `visualSandbox` solution contains example models.
@@ -42,12 +63,16 @@ The monitors generated from these models are tested in [stars-verbal-experiments
 
 ## 📁 Repository Structure
 
-| Path       | Contents                                       |
-| ---------- | ---------------------------------------------- |
-| `src/`     | MPS project (languages, solutions)             |
-| `src/lib/` | Project libraries (MPSExtensions, `icons.jar`) |
-| `docs/`    | Logo                                           |
+| Path                           | Contents                                                         |
+| ------------------------------ | ---------------------------------------------------------------- |
+| `src/`                         | MPS project (languages, solutions)                               |
+| `src/lib/`                     | Project libraries (MPSExtensions, `icons.jar`), build downloads  |
+| `src/solutions/VeRBAL.build/`  | Build definition of the standalone IDE                           |
+| `src/icons/`                   | Branding of the standalone IDE (splash, icons)                   |
+| `src/build/`                   | Build output (not versioned)                                     |
+| `docs/`                        | Logo                                                             |
 
 ## 🔗 Dependencies
 
 - [mbeddr MPSExtensions](https://github.com/jetbrains/mps-extensions) v2025.1
+- For the standalone build (downloaded by `src/build.sh`): [MPS 2025.1.1](https://download.jetbrains.com/mps/2025.1/MPS-2025.1.1.zip) (platform-independent) and [JetBrains Runtime](https://github.com/JetBrains/JetBrainsRuntime) 21.0.8
