@@ -1282,5 +1282,69 @@
       </node>
     </node>
   </node>
+  <node concept="18kY7G" id="ctxTrule">
+    <property role="TrG5h" value="check_Scene_Context" />
+    <node concept="3clFbS" id="ctxT00c" role="18ibNy">
+      <node concept="3clFbJ" id="ctxT00b" role="3cqZAp">
+        <node concept="3clFbS" id="ctxT00a" role="3clFbx">
+          <node concept="a7r0C" id="ctxT004" role="3cqZAp">
+            <node concept="Xl_RD" id="ctxT002" role="a7wSD">
+              <property role="Xl_RC" value="Scene context is out of date" />
+            </node>
+            <node concept="3Cnw8n" id="ctxT001" role="1urrFz">
+              <property role="ARO6o" value="true" />
+              <ref role="QpYPw" node="ctxTqf" resolve="fix_UpdateSceneContext" />
+            </node>
+            <node concept="1YBJjd" id="ctxT003" role="1urrMF">
+              <ref role="1YBMHb" node="ctxTcr" resolve="scene" />
+            </node>
+          </node>
+        </node>
+        <node concept="3fqX7Q" id="ctxT008" role="3clFbw">
+          <node concept="2OqwBi" id="ctxT007" role="3fr31v">
+            <node concept="1YBJjd" id="ctxT005" role="2Oq$k0">
+              <ref role="1YBMHb" node="ctxTcr" resolve="scene" />
+            </node>
+            <node concept="2qgKlT" id="ctxT006" role="2OqNvi">
+              <ref role="37wK5l" to="7r6b:ctxMutd" resolve="contextUpToDate" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="ctxTcr" role="1YuTPh">
+      <property role="TrG5h" value="scene" />
+      <ref role="1YaFvo" to="skxi:u99FrayuB7" resolve="Scene" />
+    </node>
+  </node>
+  <node concept="Q5z_Y" id="ctxTqf">
+    <property role="TrG5h" value="fix_UpdateSceneContext" />
+    <node concept="Q5ZZ6" id="ctxT00k" role="Q6x$H">
+      <node concept="3clFbS" id="ctxT00j" role="2VODD2">
+        <node concept="3clFbF" id="ctxT00i" role="3cqZAp">
+          <node concept="2OqwBi" id="ctxT00h" role="3clFbG">
+            <node concept="1PxgMI" id="ctxT00f" role="2Oq$k0">
+              <node concept="chp4Y" id="ctxT00d" role="3oSUPX">
+                <ref role="cht4Q" to="skxi:u99FrayuB7" resolve="Scene" />
+              </node>
+              <node concept="Q6c8r" id="ctxT00e" role="1m5AlR" />
+            </node>
+            <node concept="2qgKlT" id="ctxT00g" role="2OqNvi">
+              <ref role="37wK5l" to="7r6b:ctxMupd" resolve="updateContext" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="QznSV" id="ctxT00o" role="QzAvj">
+      <node concept="3clFbS" id="ctxT00n" role="2VODD2">
+        <node concept="3clFbF" id="ctxT00m" role="3cqZAp">
+          <node concept="Xl_RD" id="ctxT00l" role="3clFbG">
+            <property role="Xl_RC" value="Update scene context" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 

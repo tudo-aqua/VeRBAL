@@ -106,6 +106,14 @@
       </concept>
       <concept id="2469507443648658522" name="verbal.kotlin.structure.KBooleanType" flags="ng" index="2YAgYP" />
       <concept id="2469507443648658448" name="verbal.kotlin.structure.KIntegerType" flags="ng" index="2YAgZZ" />
+      <concept id="2469507443651761202" name="verbal.kotlin.structure.BinaryExpression" flags="ng" index="2ZjEvt">
+        <child id="2469507443651761322" name="right" index="2ZjEt5" />
+        <child id="2469507443651761294" name="left" index="2ZjEtx" />
+      </concept>
+      <concept id="2469507443652136021" name="verbal.kotlin.structure.LessThanExpression" flags="ng" index="2ZlfYU" />
+      <concept id="2469507443654652983" name="verbal.kotlin.structure.IntegerLiteral" flags="ng" index="2ZsCvo">
+        <property id="2469507443654653038" name="value" index="2ZsCu1" />
+      </concept>
       <concept id="5834539510162151372" name="verbal.kotlin.structure.EnumerationDefinition" flags="ng" index="33Myk9">
         <child id="5834539510162151378" name="members" index="33Mykn" />
       </concept>
@@ -305,6 +313,11 @@
       <property role="3ll66" value="62VqQpzVzFm/green" />
       <ref role="37OOkq" node="1aGVDPGI6CP" resolve="Truck" />
     </node>
+    <node concept="3ll6C" id="1hKvMRb1iD4" role="1_2B_k">
+      <property role="3ll66" value="62VqQpzVzFj/white" />
+      <property role="TrG5h" value="Tester" />
+      <ref role="37OOkq" node="7N3uKgoMQvO" resolve="Car" />
+    </node>
     <node concept="3d0cXL" id="1hKvMR6kDuE" role="1_F75Q">
       <property role="TrG5h" value="Start" />
       <property role="329GcQ" value="3suDdBPe6vG/UNDEFINED" />
@@ -339,6 +352,12 @@
           <ref role="2FpCZu" node="1hKvMR6kDuL" resolve="Utku" />
         </node>
       </node>
+      <node concept="2YyI2p" id="1hKvMRb1iDb" role="2$78S3">
+        <property role="TrG5h" value="Tester" />
+        <node concept="2YAgXb" id="1hKvMRb1iDc" role="2YDC02">
+          <ref role="2YAgWb" node="7N3uKgoMQvO" resolve="Car" />
+        </node>
+      </node>
     </node>
     <node concept="37mRI7" id="1hKvMR6kDuG" role="lGtFl">
       <node concept="37mRIm" id="1hKvMR6kDuH" role="37mRID">
@@ -356,7 +375,7 @@
         <node concept="gqqVs" id="1hKvMR6kDxs" role="37mO4d">
           <property role="gqqTZ" value="322.0" />
           <property role="gqqTW" value="23.0" />
-          <property role="gqqTX" value="166.0" />
+          <property role="gqqTX" value="212.0" />
           <property role="gqqTy" value="279.0" />
           <property role="TgtnS" value="1.0;0.0;0.0;1.0;0.0;0.0" />
         </node>
@@ -493,6 +512,34 @@
           </node>
         </node>
       </node>
+      <node concept="37mRIm" id="1hKvMRb1iD3" role="37mRID">
+        <property role="37mO49" value="1472816912806521367" />
+        <node concept="gqqVs" id="1hKvMRb1iD2" role="37mO4d">
+          <property role="gqqTZ" value="919.0" />
+          <property role="gqqTW" value="66.0" />
+          <property role="gqqTX" value="244.0" />
+          <property role="gqqTy" value="239.0" />
+          <property role="TgtnS" value="1.0;0.0;0.0;1.0;0.0;0.0" />
+        </node>
+      </node>
+      <node concept="37mRIm" id="1hKvMRb1iPu" role="37mRID">
+        <property role="37mO49" value="1472816912806522204" />
+        <node concept="2VclpC" id="1hKvMRb1iPt" role="37mO4d">
+          <node concept="3ul5H1" id="1hKvMRb1iPv" role="3ul5Gx">
+            <property role="3ul5GH" value="label" />
+            <node concept="3wpmZ1" id="1hKvMRb1iPw" role="3ul5Gz">
+              <node concept="2VclrF" id="1hKvMRb1iPx" role="3wpmZR">
+                <property role="2Vclpx" value="881.0" />
+                <property role="2Vclpz" value="175.0" />
+              </node>
+              <node concept="2VclrF" id="1hKvMRb1iPy" role="3wpmZP">
+                <property role="2Vclpx" value="0.0" />
+                <property role="2Vclpz" value="0.0" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
     <node concept="3d0cXL" id="1hKvMR6kDvJ" role="1_F75Q">
       <property role="TrG5h" value="TSP" />
@@ -544,6 +591,12 @@
       <node concept="3fjIbt" id="1hKvMRasrWL" role="3fjIaU">
         <property role="TrG5h" value="purple/pink" />
         <property role="3fjIlr" value="Utku,|Stefan," />
+      </node>
+      <node concept="2YyI2p" id="1hKvMRb1iD9" role="2$78S3">
+        <property role="TrG5h" value="Tester" />
+        <node concept="2YAgXb" id="1hKvMRb1iDa" role="2YDC02">
+          <ref role="2YAgWb" node="7N3uKgoMQvO" resolve="Car" />
+        </node>
       </node>
     </node>
     <node concept="3KYrAx" id="1hKvMR6kDyT" role="1$fl7T">
@@ -598,10 +651,80 @@
         <property role="TrG5h" value="red/orange" />
         <property role="3fjIlr" value="Utku,|" />
       </node>
+      <node concept="2YyI2p" id="1hKvMRb1iD5" role="2$78S3">
+        <property role="TrG5h" value="Tester" />
+        <node concept="2YAgXb" id="1hKvMRb1iD6" role="2YDC02">
+          <ref role="2YAgWb" node="7N3uKgoMQvO" resolve="Car" />
+        </node>
+      </node>
     </node>
     <node concept="3KYrAx" id="1hKvMR7Xu3j" role="1$fl7T">
       <ref role="3KYrAw" node="1hKvMR6kDvJ" resolve="TSP" />
       <ref role="3KYrAB" node="1hKvMR7XtZy" resolve="TSP Copy" />
+    </node>
+    <node concept="3d0cXL" id="1hKvMRb1iCn" role="1_F75Q">
+      <property role="TrG5h" value="TSP Copy Copy" />
+      <property role="329GcQ" value="3suDdBPe6vG/UNDEFINED" />
+      <property role="329GcC" value="3suDdBPe6vG/UNDEFINED" />
+      <node concept="2YyI2p" id="1hKvMRb1iCo" role="2$78S3">
+        <property role="TrG5h" value="tick" />
+        <node concept="2YAgXb" id="1hKvMRb1iCp" role="2YDC02">
+          <ref role="2YAgWb" node="7N3uKgoMQtF" resolve="Tick" />
+        </node>
+      </node>
+      <node concept="2YyI2p" id="1hKvMRb1iCq" role="2$78S3">
+        <property role="TrG5h" value="Utku" />
+        <node concept="2YAgXb" id="1hKvMRb1iCr" role="2YDC02">
+          <ref role="2YAgWb" node="7N3uKgoMQvO" resolve="Car" />
+        </node>
+      </node>
+      <node concept="2YyI2p" id="1hKvMRb1iCs" role="2$78S3">
+        <property role="TrG5h" value="Stefan" />
+        <node concept="2YAgXb" id="1hKvMRb1iCt" role="2YDC02">
+          <ref role="2YAgWb" node="7N3uKgoMQvO" resolve="Car" />
+        </node>
+      </node>
+      <node concept="1iiXCh" id="1hKvMRb1iCu" role="2$Ys23">
+        <node concept="1ilqVl" id="1hKvMRb1iCv" role="1iiXHG">
+          <ref role="1ilqUB" node="fuz_OwvftX" resolve="indicatorOff" />
+        </node>
+        <node concept="2FpCWG" id="1hKvMRb1iCw" role="1iiXEG">
+          <ref role="2FpCZu" node="1hKvMRb1iCq" resolve="Utku" />
+        </node>
+      </node>
+      <node concept="2ZlfYU" id="1hKvMRb1iQr" role="2$Ys23">
+        <node concept="2ZsCvo" id="1hKvMRb1iQ$" role="2ZjEt5">
+          <property role="2ZsCu1" value="30" />
+        </node>
+        <node concept="1iiXCh" id="1hKvMRb1iQ2" role="2ZjEtx">
+          <node concept="1ilqVl" id="1hKvMRb1iQ4" role="1iiXHG">
+            <ref role="1ilqUB" node="1aGVDPGI7FJ" resolve="effVelocityInKmPH" />
+          </node>
+          <node concept="2FpCWG" id="1hKvMRb1iEK" role="1iiXEG">
+            <ref role="2FpCZu" node="1hKvMRb1iD7" resolve="Tester" />
+          </node>
+        </node>
+      </node>
+      <node concept="3d8lIe" id="1hKvMRb1iCx" role="3diGdp">
+        <ref role="4$vCj" node="1hKvMR6kDuC" resolve="Utku" />
+        <node concept="3hLvKi" id="1hKvMRb1iCy" role="3diGdK">
+          <property role="3diGdZ" value="u99FraKYmZ/leftOf" />
+        </node>
+      </node>
+      <node concept="3fjIbt" id="1hKvMRb1iCz" role="3fjIaU">
+        <property role="TrG5h" value="red/orange" />
+        <property role="3fjIlr" value="Utku,|" />
+      </node>
+      <node concept="2YyI2p" id="1hKvMRb1iD7" role="2$78S3">
+        <property role="TrG5h" value="Tester" />
+        <node concept="2YAgXb" id="1hKvMRb1iD8" role="2YDC02">
+          <ref role="2YAgWb" node="7N3uKgoMQvO" resolve="Car" />
+        </node>
+      </node>
+    </node>
+    <node concept="3KYrAx" id="1hKvMRb1iPs" role="1$fl7T">
+      <ref role="3KYrAw" node="1hKvMR7XtZy" resolve="TSP Copy" />
+      <ref role="3KYrAB" node="1hKvMRb1iCn" resolve="TSP Copy Copy" />
     </node>
   </node>
   <node concept="1_F75V" id="1hKvMR6QXs9">
