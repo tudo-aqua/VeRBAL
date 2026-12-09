@@ -2246,6 +2246,9 @@
             <node concept="3EZMnI" id="4AdcqOG8sIP" role="2wV5jI">
               <node concept="3EZMnI" id="5YATh4x9vrm" role="3EZMnx">
                 <node concept="2iRfu4" id="5YATh4x9vrn" role="2iSdaV" />
+                <node concept="37jFXN" id="cntrCon01" role="3F10Kt">
+                  <property role="37lx6p" value="hZ7kQ4a/CENTER" />
+                </node>
                 <node concept="3F2HdR" id="5YATh4vJvlZ" role="3EZMnx">
                   <ref role="1NtTu8" to="skxi:1Q1$JATu59U" resolve="constraints" />
                   <node concept="2iRkQZ" id="5YATh4xpSfA" role="2czzBx" />
@@ -2276,6 +2279,9 @@
                 </node>
               </node>
               <node concept="G$OnD" id="4AdcqOGptQH" role="3EZMnx">
+                <node concept="37jFXN" id="cntrShp01" role="3F10Kt">
+                  <property role="37lx6p" value="hZ7kQ4a/CENTER" />
+                </node>
                 <node concept="2xQOud" id="4AdcqOGptZK" role="G$OdO">
                   <ref role="2xQOue" node="pimpShD01" resolve="SnapshotImageShape" />
                   <node concept="2YIFZM" id="4AdcqOGpu4s" role="1xbcaF">
