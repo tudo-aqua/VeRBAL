@@ -1,0 +1,20 @@
+VeRBAL: Vehicle Requirements Specification and Behavior Analysis Language
+Copyright 2025-2026 TU Dortmund University, Automated Quality Assurance (AQUA)
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The TU Dortmund and AQUA logos (docs/, src/icons/, splash screen) are
+trademarks of TU Dortmund University and are not covered by the Apache
+License. The branding graphics use outlines of the Inter typeface
+(SIL Open Font License 1.1).
+
+The standalone VeRBAL IDE distributions include third-party software:
+
+- JetBrains MPS 2025.1.1, Apache License 2.0.
+  License: license/mps_license.txt; libraries bundled with MPS:
+  license/third-party-libraries.html and the other files in license/.
+- MPSExtensions 2025.1 (https://github.com/JetBrains/MPS-extensions),
+  Apache License 2.0. License: license/mps-extensions_license.txt.
+- JetBrains Runtime 21 (https://github.com/JetBrains/JetBrainsRuntime),
+  GNU General Public License v2 with the Classpath Exception.
+  Licenses and notices: jbr/legal/ (macOS: Contents/jbr/Contents/Home/legal/).

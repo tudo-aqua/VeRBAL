@@ -11,12 +11,24 @@
   <extensions defaultExtensionNs="com.intellij">
     <notificationGroup id="VeRBAL" displayType="BALLOON"/>
     <postStartupActivity implementation="tools.aqua.verbal.ide.ToolWindowSetup"/>
+    <postStartupActivity implementation="tools.aqua.verbal.ide.NewModelMenuSetup"/>
     <postStartupActivity implementation="tools.aqua.verbal.ide.ExamplesNotifier"/>
     <toolWindow id="VeRBAL" anchor="right" icon="/icons/verbalToolWindow.svg"
                 factoryClass="tools.aqua.verbal.ide.VerbalToolWindowFactory"/>
   </extensions>
 
+  <extensions defaultExtensionNs="com.intellij">
+    <!-- New Project dialog: "VeRBAL" group with the VeRBAL project template, listed first -->
+    <mps.projectGroupTemplateEP implementation="tools.aqua.verbal.ide.VerbalProjectsGroup" order="first"/>
+  </extensions>
+
+  <applicationListeners>
+    <listener class="tools.aqua.verbal.ide.NewProjectDialogCleanup" topic="com.intellij.ide.AppLifecycleListener"/>
+  </applicationListeners>
+
   <actions>
+    <!-- added to the solution's New menu by NewModelMenuSetup (the MPS group is created at runtime) -->
+    <action id="VeRBAL.NewModel" class="tools.aqua.verbal.ide.NewVerbalModelAction"/>
     <group id="VeRBAL.HelpGroup">
       <separator/>
       <action id="VeRBAL.ShowPane" class="tools.aqua.verbal.ide.ShowVerbalPaneAction"

@@ -61,6 +61,19 @@
     <copy todir="${build.layout}/license">
       <fileset dir="${artifacts.mpsStandalone}/license" />
     </copy>
+    <mkdir dir="${build.layout}/license" />
+    <copy todir="${build.layout}/license">
+      <fileset file="${basedir}/../LICENSE" />
+      <globmapper from="*" to="verbal_license.txt" />
+    </copy>
+    <copy todir="${build.layout}/license">
+      <fileset file="${basedir}/../NOTICE" />
+      <globmapper from="*" to="verbal_NOTICE.txt" />
+    </copy>
+    <copy todir="${build.layout}/license">
+      <fileset file="${basedir}/../LICENSE" />
+      <globmapper from="*" to="mps-extensions_license.txt" />
+    </copy>
     <copy file="${artifacts.mpsStandalone}/LICENSE.txt" todir="${build.layout}" />
     <mkdir dir="${build.layout}/bin" />
     <copy todir="${build.layout}/bin">
@@ -128,6 +141,13 @@
       <fileset dir="${mps_home}/plugins">
         <exclude name="mps-samples/**" />
         <exclude name="mps-devkit/**" />
+        <exclude name="terminal/**" />
+        <exclude name="vcs-svn/**" />
+        <exclude name="vcs-github/**" />
+        <exclude name="settingsSync/**" />
+        <exclude name="tasks/**" />
+        <exclude name="sh/**" />
+        <exclude name="mps-context-actions/**" />
       </fileset>
     </copy>
     <copy todir="${build.layout}/plugins">
@@ -136,6 +156,10 @@
         <exclude name="sbom.json" />
         <exclude name="stubs.jar" />
         <exclude name="de.itemis.mps.extensions.build/**" />
+        <exclude name="com.dslfoundry.langvis/**" />
+        <exclude name="de.q60.shadowmodels/**" />
+        <exclude name="de.q60.shadowmodels.examples/**" />
+        <exclude name="org.modelix.model.api/**" />
       </fileset>
     </copy>
     <mkdir dir="${build.layout}/plugins/mps-trove" />
@@ -161,10 +185,6 @@
     <mkdir dir="${build.layout}/plugins/mps-build" />
     <copy todir="${build.layout}/plugins/mps-build">
       <fileset dir="${artifacts.mpsBuild}/mps-build" />
-    </copy>
-    <mkdir dir="${build.layout}/plugins/vcs-svn" />
-    <copy todir="${build.layout}/plugins/vcs-svn">
-      <fileset dir="${artifacts.mpsVcs}/vcs-svn" />
     </copy>
     <mkdir dir="${build.layout}/plugins/vcs-git" />
     <copy todir="${build.layout}/plugins/vcs-git">

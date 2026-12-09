@@ -26,14 +26,19 @@
   <target name="assemble" depends="fetchDependencies">
     <mkdir dir="${build.layout}" />
     <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.tar.gz" />
-    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.tar.gz/bin" />
-    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.tar.gz/bin">
+    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.tar.gz/VeRBAL ${version}" />
+    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.tar.gz/VeRBAL ${version}/bin" />
+    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.tar.gz/VeRBAL ${version}/bin">
+      <fileset file="${basedir}/icons/verbal.svg" />
+      <globmapper from="*" to="verbal.svg" />
+    </copy>
+    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.tar.gz/VeRBAL ${version}/bin">
       <fileset file="${basedir}/solutions/VeRBAL.build/source_gen/VeRBAL/build/verbal.vmoptions" />
       <filterchain>
         <fixcrlf eol="lf" eof="remove" />
       </filterchain>
     </copy>
-    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.tar.gz/bin">
+    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.tar.gz/VeRBAL ${version}/bin">
       <fileset file="${basedir}/solutions/VeRBAL.build/source_gen/VeRBAL/build/verbal64.vmoptions" />
       <filterchain>
         <fixcrlf eol="lf" eof="remove" />
@@ -46,7 +51,7 @@
         <fixcrlf eol="lf" eof="remove" />
       </filterchain>
     </copy>
-    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.tar.gz">
+    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.tar.gz/VeRBAL ${version}">
       <fileset file="${basedir}/solutions/VeRBAL.build/source_gen/VeRBAL/build/product-info-linux-amd64.json" />
       <filterchain>
         <tokenfilter>
@@ -63,24 +68,25 @@
       <globmapper from="*" to="product-info.json" />
     </copy>
     <tar destfile="${build.layout}/VeRBAL-${version}.tar.gz" compression="gzip" longfile="gnu">
-      <fileset dir="${artifacts.VeRBAL}" />
-      <tarfileset dir="${basedir}/lib/jbr/linux-x64/jbr_jcef-21.0.8-linux-x64-b895.146" prefix="jbr" filemode="755" />
-      <tarfileset file="${mps_home}/lib/jna/amd64/libjnidispatch.so" prefix="lib/jna" />
-      <tarfileset file="${mps_home}/lib/pty4j/x86-64/libpty.so" prefix="lib/pty4j/linux/x86-64" />
-      <tarfileset dir="${mps_home}/bin/linux" prefix="bin" filemode="755" />
-      <tarfileset dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.tar.gz_f755" filemode="755" prefix="bin" />
+      <tarfileset dir="${artifacts.VeRBAL}" prefix="VeRBAL ${version}" />
+      <tarfileset dir="${basedir}/lib/jbr/linux-x64/jbr_jcef-21.0.8-linux-x64-b895.146" prefix="VeRBAL ${version}/jbr" filemode="755" />
+      <tarfileset file="${mps_home}/lib/jna/amd64/libjnidispatch.so" prefix="VeRBAL ${version}/lib/jna" />
+      <tarfileset file="${mps_home}/lib/pty4j/x86-64/libpty.so" prefix="VeRBAL ${version}/lib/pty4j/linux/x86-64" />
+      <tarfileset dir="${mps_home}/bin/linux" prefix="VeRBAL ${version}/bin" filemode="755" />
+      <tarfileset dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.tar.gz_f755" filemode="755" prefix="VeRBAL ${version}/bin" />
       <tarfileset dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.tar.gz" />
     </tar>
     <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.win.zip" />
-    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.win.zip/bin" />
-    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.win.zip/bin">
+    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.win.zip/VeRBAL ${version}" />
+    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.win.zip/VeRBAL ${version}/bin" />
+    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.win.zip/VeRBAL ${version}/bin">
       <fileset file="${basedir}/solutions/VeRBAL.build/source_gen/VeRBAL/build/verbal.vmoptions" />
       <filterchain>
         <fixcrlf eol="crlf" />
       </filterchain>
       <globmapper from="*" to="verbal.exe.vmoptions" />
     </copy>
-    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.win.zip/bin">
+    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.win.zip/VeRBAL ${version}/bin">
       <fileset file="${basedir}/solutions/VeRBAL.build/source_gen/VeRBAL/build/verbal64.vmoptions" />
       <filterchain>
         <fixcrlf eol="crlf" />
@@ -94,7 +100,7 @@
         <fixcrlf eol="crlf" />
       </filterchain>
     </copy>
-    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.win.zip">
+    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.win.zip/VeRBAL ${version}">
       <fileset file="${basedir}/solutions/VeRBAL.build/source_gen/VeRBAL/build/product-info-windows-amd64.json" />
       <filterchain>
         <tokenfilter>
@@ -111,33 +117,33 @@
       <globmapper from="*" to="product-info.json" />
     </copy>
     <zip destfile="${build.layout}/VeRBAL-${version}.win.zip">
-      <fileset dir="${artifacts.VeRBAL}" />
-      <zipfileset dir="${basedir}/lib/jbr/windows-x64/jbr_jcef-21.0.8-windows-x64-b895.146" prefix="jbr" />
-      <zipfileset dir="${mps_home}/bin/win" prefix="bin">
+      <zipfileset dir="${artifacts.VeRBAL}" prefix="VeRBAL ${version}" />
+      <zipfileset dir="${basedir}/lib/jbr/windows-x64/jbr_jcef-21.0.8-windows-x64-b895.146" prefix="VeRBAL ${version}/jbr" />
+      <zipfileset dir="${mps_home}/bin/win" prefix="VeRBAL ${version}/bin">
         <exclude name="**/*.exe" />
         <exclude name="**/*.bat" />
       </zipfileset>
-      <zipfileset dir="${mps_home}/bin/win" prefix="bin" filemode="755">
+      <zipfileset dir="${mps_home}/bin/win" prefix="VeRBAL ${version}/bin" filemode="755">
         <include name="**/*.exe" />
         <include name="**/append.bat" />
       </zipfileset>
-      <zipfileset file="${mps_home}/lib/jna/amd64/jnidispatch.dll" prefix="lib/jna" />
-      <zipfileset file="${mps_home}/lib/pty4j/x86-64/cyglaunch.exe" prefix="lib/pty4j/win/x86-64" />
-      <zipfileset file="${mps_home}/lib/pty4j/x86-64/win-helper.dll" prefix="lib/pty4j/win/x86-64" />
-      <zipfileset file="${mps_home}/lib/pty4j/x86-64/winpty-agent.exe" prefix="lib/pty4j/win/x86-64" />
-      <zipfileset file="${mps_home}/lib/pty4j/x86-64/winpty.dll" prefix="lib/pty4j/win/x86-64" />
-      <zipfileset dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.win.zip_f755" filemode="755" prefix="bin" />
+      <zipfileset file="${mps_home}/lib/jna/amd64/jnidispatch.dll" prefix="VeRBAL ${version}/lib/jna" />
+      <zipfileset file="${mps_home}/lib/pty4j/x86-64/cyglaunch.exe" prefix="VeRBAL ${version}/lib/pty4j/win/x86-64" />
+      <zipfileset file="${mps_home}/lib/pty4j/x86-64/win-helper.dll" prefix="VeRBAL ${version}/lib/pty4j/win/x86-64" />
+      <zipfileset file="${mps_home}/lib/pty4j/x86-64/winpty-agent.exe" prefix="VeRBAL ${version}/lib/pty4j/win/x86-64" />
+      <zipfileset file="${mps_home}/lib/pty4j/x86-64/winpty.dll" prefix="VeRBAL ${version}/lib/pty4j/win/x86-64" />
+      <zipfileset dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.win.zip_f755" filemode="755" prefix="VeRBAL ${version}/bin" />
       <fileset dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.win.zip" />
     </zip>
     <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip" />
-    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip/VeRBAL ${version}.app" />
-    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip/VeRBAL ${version}.app/Contents" />
-    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip/VeRBAL ${version}.app/Contents/Resources" />
-    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip/VeRBAL ${version}.app/Contents/Resources">
+    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip/VeRBAL.app" />
+    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip/VeRBAL.app/Contents" />
+    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip/VeRBAL.app/Contents/Resources" />
+    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip/VeRBAL.app/Contents/Resources">
       <fileset file="${basedir}/icons/verbal.icns" />
       <globmapper from="*" to="verbal.icns" />
     </copy>
-    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip/VeRBAL ${version}.app/Contents/Resources">
+    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip/VeRBAL.app/Contents/Resources">
       <fileset file="${basedir}/solutions/VeRBAL.build/source_gen/VeRBAL/build/product-info-macos-amd64.json" />
       <filterchain>
         <tokenfilter>
@@ -158,7 +164,7 @@
       <fileset file="${mps_home}/bin/mac/Contents/MacOS/mps-x64" />
       <globmapper from="*" to="verbal" />
     </copy>
-    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip/VeRBAL ${version}.app/Contents">
+    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip/VeRBAL.app/Contents">
       <fileset file="${basedir}/solutions/VeRBAL.build/source_gen/VeRBAL/build/Info.plist.xml" />
       <filterchain>
         <tokenfilter>
@@ -174,8 +180,8 @@
       </filterchain>
       <globmapper from="*" to="Info.plist" />
     </copy>
-    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip/VeRBAL ${version}.app/Contents/bin" />
-    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip/VeRBAL ${version}.app/Contents/bin">
+    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip/VeRBAL.app/Contents/bin" />
+    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip/VeRBAL.app/Contents/bin">
       <fileset file="${basedir}/solutions/VeRBAL.build/source_gen/VeRBAL/build/verbal64.vmoptions" />
       <filterchain>
         <fixcrlf eol="lf" eof="remove" />
@@ -183,31 +189,31 @@
       <regexpmapper from="verbal64.vmoptions" to="verbal.vmoptions" />
     </copy>
     <zip destfile="${build.layout}/VeRBAL-${version}.macos.zip">
-      <zipfileset dir="${artifacts.VeRBAL}" prefix="VeRBAL ${version}.app/Contents">
+      <zipfileset dir="${artifacts.VeRBAL}" prefix="VeRBAL.app/Contents">
         <exclude name="build.txt" />
       </zipfileset>
-      <zipfileset dir="${basedir}/lib/jbr/osx-x64/jbr_jcef-21.0.8-osx-x64-b895.146" prefix="VeRBAL ${version}.app/Contents/jbr" filemode="755" />
-      <zipfileset file="${artifacts.VeRBAL}/build.txt" prefix="VeRBAL ${version}.app/Contents/Resources" />
-      <zipfileset file="${mps_home}/bin/mac/libnst64.dylib" prefix="VeRBAL ${version}.app/Contents/bin" />
-      <zipfileset file="${mps_home}/bin/mac/libmacscreenmenu64.dylib" prefix="VeRBAL ${version}.app/Contents/bin" />
-      <zipfileset file="${mps_home}/bin/mac/amd64/restarter" prefix="VeRBAL ${version}.app/Contents/bin" filemode="755" />
-      <zipfileset file="${mps_home}/bin/mac/fsnotifier" prefix="VeRBAL ${version}.app/Contents/bin" filemode="755" />
-      <zipfileset file="${mps_home}/bin/mac/printenv" prefix="VeRBAL ${version}.app/Contents/bin" filemode="755" />
-      <zipfileset file="${mps_home}/lib/jna/amd64/libjnidispatch.jnilib" prefix="VeRBAL ${version}.app/Contents/lib/jna" />
-      <zipfileset file="${mps_home}/lib/pty4j/x86-64/libpty.dylib" prefix="VeRBAL ${version}.app/Contents/lib/pty4j/darwin" />
-      <zipfileset dir="${mps_home}/plugins/laf-macos" prefix="VeRBAL ${version}.app/Contents/plugins/laf-macos" />
-      <zipfileset dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip_f755" filemode="755" prefix="VeRBAL ${version}.app/Contents/MacOS" />
+      <zipfileset dir="${basedir}/lib/jbr/osx-x64/jbr_jcef-21.0.8-osx-x64-b895.146" prefix="VeRBAL.app/Contents/jbr" filemode="755" />
+      <zipfileset file="${artifacts.VeRBAL}/build.txt" prefix="VeRBAL.app/Contents/Resources" />
+      <zipfileset file="${mps_home}/bin/mac/libnst64.dylib" prefix="VeRBAL.app/Contents/bin" />
+      <zipfileset file="${mps_home}/bin/mac/libmacscreenmenu64.dylib" prefix="VeRBAL.app/Contents/bin" />
+      <zipfileset file="${mps_home}/bin/mac/amd64/restarter" prefix="VeRBAL.app/Contents/bin" filemode="755" />
+      <zipfileset file="${mps_home}/bin/mac/fsnotifier" prefix="VeRBAL.app/Contents/bin" filemode="755" />
+      <zipfileset file="${mps_home}/bin/mac/printenv" prefix="VeRBAL.app/Contents/bin" filemode="755" />
+      <zipfileset file="${mps_home}/lib/jna/amd64/libjnidispatch.jnilib" prefix="VeRBAL.app/Contents/lib/jna" />
+      <zipfileset file="${mps_home}/lib/pty4j/x86-64/libpty.dylib" prefix="VeRBAL.app/Contents/lib/pty4j/darwin" />
+      <zipfileset dir="${mps_home}/plugins/laf-macos" prefix="VeRBAL.app/Contents/plugins/laf-macos" />
+      <zipfileset dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip_f755" filemode="755" prefix="VeRBAL.app/Contents/MacOS" />
       <fileset dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_.macos.zip" />
     </zip>
     <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip" />
-    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip/VeRBAL ${version}.app" />
-    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip/VeRBAL ${version}.app/Contents" />
-    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip/VeRBAL ${version}.app/Contents/Resources" />
-    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip/VeRBAL ${version}.app/Contents/Resources">
+    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip/VeRBAL.app" />
+    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip/VeRBAL.app/Contents" />
+    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip/VeRBAL.app/Contents/Resources" />
+    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip/VeRBAL.app/Contents/Resources">
       <fileset file="${basedir}/icons/verbal.icns" />
       <globmapper from="*" to="verbal.icns" />
     </copy>
-    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip/VeRBAL ${version}.app/Contents/Resources">
+    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip/VeRBAL.app/Contents/Resources">
       <fileset file="${basedir}/solutions/VeRBAL.build/source_gen/VeRBAL/build/product-info-macos-aarch64.json" />
       <filterchain>
         <tokenfilter>
@@ -228,7 +234,7 @@
       <fileset file="${mps_home}/bin/mac/Contents/MacOS/mps-aarch64" />
       <globmapper from="*" to="verbal" />
     </copy>
-    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip/VeRBAL ${version}.app/Contents">
+    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip/VeRBAL.app/Contents">
       <fileset file="${basedir}/solutions/VeRBAL.build/source_gen/VeRBAL/build/Info.plist.xml" />
       <filterchain>
         <tokenfilter>
@@ -244,8 +250,8 @@
       </filterchain>
       <globmapper from="*" to="Info.plist" />
     </copy>
-    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip/VeRBAL ${version}.app/Contents/bin" />
-    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip/VeRBAL ${version}.app/Contents/bin">
+    <mkdir dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip/VeRBAL.app/Contents/bin" />
+    <copy todir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip/VeRBAL.app/Contents/bin">
       <fileset file="${basedir}/solutions/VeRBAL.build/source_gen/VeRBAL/build/verbal64.vmoptions" />
       <filterchain>
         <fixcrlf eol="lf" eof="remove" />
@@ -253,20 +259,20 @@
       <regexpmapper from="verbal64.vmoptions" to="verbal.vmoptions" />
     </copy>
     <zip destfile="${build.layout}/VeRBAL-${version}-macos-aarch64.zip">
-      <zipfileset dir="${artifacts.VeRBAL}" prefix="VeRBAL ${version}.app/Contents">
+      <zipfileset dir="${artifacts.VeRBAL}" prefix="VeRBAL.app/Contents">
         <exclude name="build.txt" />
       </zipfileset>
-      <zipfileset dir="${basedir}/lib/jbr/osx-aarch64/jbr_jcef-21.0.8-osx-aarch64-b895.146" prefix="VeRBAL ${version}.app/Contents/jbr" filemode="755" />
-      <zipfileset file="${artifacts.VeRBAL}/build.txt" prefix="VeRBAL ${version}.app/Contents/Resources" />
-      <zipfileset file="${mps_home}/bin/mac/libnst64.dylib" prefix="VeRBAL ${version}.app/Contents/bin" />
-      <zipfileset file="${mps_home}/bin/mac/libmacscreenmenu64.dylib" prefix="VeRBAL ${version}.app/Contents/bin" />
-      <zipfileset file="${mps_home}/bin/mac/aarch64/restarter" prefix="VeRBAL ${version}.app/Contents/bin" filemode="755" />
-      <zipfileset file="${mps_home}/bin/mac/fsnotifier" prefix="VeRBAL ${version}.app/Contents/bin" filemode="755" />
-      <zipfileset file="${mps_home}/bin/mac/printenv" prefix="VeRBAL ${version}.app/Contents/bin" filemode="755" />
-      <zipfileset file="${mps_home}/lib/jna/aarch64/libjnidispatch.jnilib" prefix="VeRBAL ${version}.app/Contents/lib/jna" />
-      <zipfileset file="${mps_home}/lib/pty4j/x86-64/libpty.dylib" prefix="VeRBAL ${version}.app/Contents/lib/pty4j/darwin" />
-      <zipfileset dir="${mps_home}/plugins/laf-macos" prefix="VeRBAL ${version}.app/Contents/plugins/laf-macos" />
-      <zipfileset dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip_f755" filemode="755" prefix="VeRBAL ${version}.app/Contents/MacOS" />
+      <zipfileset dir="${basedir}/lib/jbr/osx-aarch64/jbr_jcef-21.0.8-osx-aarch64-b895.146" prefix="VeRBAL.app/Contents/jbr" filemode="755" />
+      <zipfileset file="${artifacts.VeRBAL}/build.txt" prefix="VeRBAL.app/Contents/Resources" />
+      <zipfileset file="${mps_home}/bin/mac/libnst64.dylib" prefix="VeRBAL.app/Contents/bin" />
+      <zipfileset file="${mps_home}/bin/mac/libmacscreenmenu64.dylib" prefix="VeRBAL.app/Contents/bin" />
+      <zipfileset file="${mps_home}/bin/mac/aarch64/restarter" prefix="VeRBAL.app/Contents/bin" filemode="755" />
+      <zipfileset file="${mps_home}/bin/mac/fsnotifier" prefix="VeRBAL.app/Contents/bin" filemode="755" />
+      <zipfileset file="${mps_home}/bin/mac/printenv" prefix="VeRBAL.app/Contents/bin" filemode="755" />
+      <zipfileset file="${mps_home}/lib/jna/aarch64/libjnidispatch.jnilib" prefix="VeRBAL.app/Contents/lib/jna" />
+      <zipfileset file="${mps_home}/lib/pty4j/x86-64/libpty.dylib" prefix="VeRBAL.app/Contents/lib/pty4j/darwin" />
+      <zipfileset dir="${mps_home}/plugins/laf-macos" prefix="VeRBAL.app/Contents/plugins/laf-macos" />
+      <zipfileset dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip_f755" filemode="755" prefix="VeRBAL.app/Contents/MacOS" />
       <fileset dir="${build.tmp}/default/VeRBAL-_dl__lbrace_version_rbrace_-macos-aarch64.zip" />
     </zip>
     <echo file="${build.layout}/build.properties">VeRBALDistribution.version=${version}${line.separator}VeRBAL.date=${VeRBAL.date}${line.separator}VeRBAL.build.number=${VeRBAL.build.number}${line.separator}mpsBootstrapCore.version.major=${mpsBootstrapCore.version.major}${line.separator}mpsBootstrapCore.version.minor=${mpsBootstrapCore.version.minor}${line.separator}mpsBootstrapCore.version.bugfixNr=${mpsBootstrapCore.version.bugfixNr}${line.separator}mpsBootstrapCore.version.eap=${mpsBootstrapCore.version.eap}${line.separator}mpsBootstrapCore.version=${mpsBootstrapCore.version}${line.separator}de.itemis.mps.extensions.version=${de.itemis.mps.extensions.version}${line.separator}mps.build.number=${mps.build.number}${line.separator}mps.date=${mps.date}${line.separator}mps.build.vcs.number=${mps.build.vcs.number}${line.separator}mps.teamcity.buildConfName=${mps.teamcity.buildConfName}${line.separator}mps.idea.platform.build.number=${mps.idea.platform.build.number}${line.separator}mps.mps.build.counter=${mps.mps.build.counter}${line.separator}mps.runtimeBuild=${mps.runtimeBuild}</echo>

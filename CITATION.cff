@@ -1,0 +1,135 @@
+cff-version: 1.2.0
+message: "If you use VeRBAL, please cite the paper below."
+title: "VeRBAL: Vehicle Requirements Specification and Behavior Analysis Language"
+type: software
+version: "1.0"
+license: Apache-2.0
+repository-code: "https://github.com/tudo-aqua/VeRBAL"
+url: "https://aqua.cs.tu-dortmund.de/research/projects/verbal/"
+abstract: >-
+  VeRBAL is a visual domain-specific language built with JetBrains MPS for
+  specifying driving requirements. Requirements are modeled as sequences of
+  scenes with sequence and timing constraints over a textual domain data model,
+  and a generator translates these models into temporal logic monitors.
+keywords:
+  - Visual Domain-Specific Language
+  - Traffic Rule Formalization
+  - Monitoring
+  - Automated Driving
+  - Temporal Logic
+  - JetBrains MPS
+authors:
+  - given-names: Nick
+    family-names: Pawlinorz
+    affiliation: TU Dortmund University
+    orcid: "https://orcid.org/0009-0003-6614-1252"
+  - given-names: Dominik
+    family-names: Schmid
+    affiliation: TU Dortmund University
+    orcid: "https://orcid.org/0000-0002-7866-7927"
+  - given-names: Till
+    family-names: Schallau
+    affiliation: TU Dortmund University
+    orcid: "https://orcid.org/0000-0002-1769-3486"
+  - given-names: Stefan
+    family-names: Naujokat
+    affiliation: TU Dortmund University
+    orcid: "https://orcid.org/0000-0002-6265-6641"
+preferred-citation:
+  type: conference-paper
+  title: "From Traffic Rules to Executable Monitors: A Visual DSL for Specifying Driving Requirements"
+  status: in-press
+  year: 2027
+  conference:
+    name: "International Conference on Model-Based Software and Systems Engineering (MODELSWARD 2027)"
+  publisher:
+    name: SciTePress
+  authors:
+    - given-names: Nick
+      family-names: Pawlinorz
+      affiliation: TU Dortmund University
+      orcid: "https://orcid.org/0009-0003-6614-1252"
+    - given-names: Dominik
+      family-names: Schmid
+      affiliation: TU Dortmund University
+      orcid: "https://orcid.org/0000-0002-7866-7927"
+    - given-names: Till
+      family-names: Schallau
+      affiliation: TU Dortmund University
+      orcid: "https://orcid.org/0000-0002-1769-3486"
+    - given-names: Robin
+      family-names: Philipp
+      affiliation: Volkswagen AG
+    - given-names: Stefan
+      family-names: Naujokat
+      affiliation: TU Dortmund University
+      orcid: "https://orcid.org/0000-0002-6265-6641"
+    - given-names: Falk
+      family-names: Howar
+      affiliation: "TU Dortmund University, Fraunhofer ISST"
+      orcid: "https://orcid.org/0000-0002-9524-4459"
+references:
+  - type: data
+    title: "Data from: From Traffic Rules to Executable Monitors: A Visual DSL for Specifying Driving Requirements"
+    doi: "10.5281/zenodo.23078635"
+    url: "https://zenodo.org/records/23078635"
+    repository-code: "https://github.com/tudo-aqua/stars-verbal-experiments"
+    publisher:
+      name: Zenodo
+    date-published: "2026-10-01"
+    license: Apache-2.0
+    authors:
+      - given-names: Dominik
+        family-names: Schmid
+        affiliation: TU Dortmund University
+        orcid: "https://orcid.org/0000-0002-7866-7927"
+      - given-names: Nick
+        family-names: Pawlinorz
+        affiliation: TU Dortmund University
+        orcid: "https://orcid.org/0009-0003-6614-1252"
+      - given-names: Till
+        family-names: Schallau
+        affiliation: TU Dortmund University
+        orcid: "https://orcid.org/0000-0002-1769-3486"
+  - type: software
+    title: "JetBrains MPS"
+    version: "2025.1"
+    url: "https://www.jetbrains.com/mps/"
+    repository-code: "https://github.com/JetBrains/MPS"
+    license: Apache-2.0
+    authors:
+      - name: JetBrains
+  - type: software
+    title: "MPS-extensions"
+    version: "2025.1"
+    repository-code: "https://github.com/JetBrains/MPS-extensions"
+    license: Apache-2.0
+    authors:
+      - name: "MPS-extensions contributors"
+  - type: conference-paper
+    title: "STARS: A Tool for Measuring Scenario Coverage When Testing Autonomous Robotic Systems"
+    year: 2024
+    doi: "10.1007/978-3-031-56776-6_6"
+    collection-title: "Dependable Computing – EDCC 2024 Workshops"
+    publisher:
+      name: Springer Nature Switzerland
+    pages: "62-70"
+    isbn: "9783031567766"
+    repository-code: "https://github.com/tudo-aqua/stars"
+    authors:
+      - given-names: Till
+        family-names: Schallau
+        affiliation: TU Dortmund University
+        orcid: "https://orcid.org/0000-0002-1769-3486"
+      - given-names: Dominik
+        family-names: Mäckel
+        affiliation: TU Dortmund University
+        orcid: "https://orcid.org/0000-0002-7866-7927"
+      - given-names: Stefan
+        family-names: Naujokat
+        affiliation: TU Dortmund University
+        orcid: "https://orcid.org/0000-0002-6265-6641"
+      - given-names: Falk
+        family-names: Howar
+        affiliation: "TU Dortmund University, Fraunhofer ISST"
+        orcid: "https://orcid.org/0000-0002-9524-4459"

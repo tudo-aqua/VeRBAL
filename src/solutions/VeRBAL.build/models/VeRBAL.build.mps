@@ -533,6 +533,67 @@
       <node concept="3_I8Xc" id="1hKvMRdv3HA" role="39821P">
         <ref role="3_I8Xa" to="ffeo:1aRUp2KiMC$" resolve="license" />
       </node>
+      <node concept="398223" id="vbxLicF" role="39821P">
+        <node concept="3_J27D" id="vbxLicFn" role="Nbhlr">
+          <node concept="3Mxwew" id="vbxLicFt" role="3MwsjC">
+            <property role="3MwjfP" value="license" />
+          </node>
+        </node>
+        <node concept="28jJK3" id="vbxLicVc" role="39821P">
+          <node concept="2$gBol" id="vbxLicVm" role="28jJR8">
+            <property role="2$htvj" value="*" />
+            <node concept="NbPM2" id="vbxLicVn" role="2$htvi">
+              <node concept="3Mxwew" id="vbxLicVt" role="3MwsjC">
+                <property role="3MwjfP" value="verbal_license.txt" />
+              </node>
+            </node>
+          </node>
+          <node concept="55IIr" id="vbxLicVp" role="28jJRO">
+            <node concept="2Ry0Ak" id="vbxLicVa" role="iGT6I">
+              <property role="2Ry0Am" value=".." />
+              <node concept="2Ry0Ak" id="vbxLicVb" role="2Ry0An">
+                <property role="2Ry0Am" value="LICENSE" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="28jJK3" id="vbxLicNc" role="39821P">
+          <node concept="2$gBol" id="vbxLicNm" role="28jJR8">
+            <property role="2$htvj" value="*" />
+            <node concept="NbPM2" id="vbxLicNn" role="2$htvi">
+              <node concept="3Mxwew" id="vbxLicNt" role="3MwsjC">
+                <property role="3MwjfP" value="verbal_NOTICE.txt" />
+              </node>
+            </node>
+          </node>
+          <node concept="55IIr" id="vbxLicNp" role="28jJRO">
+            <node concept="2Ry0Ak" id="vbxLicNa" role="iGT6I">
+              <property role="2Ry0Am" value=".." />
+              <node concept="2Ry0Ak" id="vbxLicNb" role="2Ry0An">
+                <property role="2Ry0Am" value="NOTICE" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="28jJK3" id="vbxLicXc" role="39821P">
+          <node concept="2$gBol" id="vbxLicXm" role="28jJR8">
+            <property role="2$htvj" value="*" />
+            <node concept="NbPM2" id="vbxLicXn" role="2$htvi">
+              <node concept="3Mxwew" id="vbxLicXt" role="3MwsjC">
+                <property role="3MwjfP" value="mps-extensions_license.txt" />
+              </node>
+            </node>
+          </node>
+          <node concept="55IIr" id="vbxLicXp" role="28jJRO">
+            <node concept="2Ry0Ak" id="vbxLicXa" role="iGT6I">
+              <property role="2Ry0Am" value=".." />
+              <node concept="2Ry0Ak" id="vbxLicXb" role="2Ry0An">
+                <property role="2Ry0Am" value="LICENSE" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
       <node concept="3_I8Xc" id="1hKvMRdv3HB" role="39821P">
         <ref role="3_I8Xa" to="ffeo:5HYJdC4wsjv" />
       </node>
@@ -662,6 +723,27 @@
           <node concept="3LWZYq" id="vbxFiles01x1" role="2HvfZ1">
             <property role="3LWZYl" value="mps-devkit/**" />
           </node>
+          <node concept="3LWZYq" id="vbxSlimM0" role="2HvfZ1">
+            <property role="3LWZYl" value="terminal/**" />
+          </node>
+          <node concept="3LWZYq" id="vbxSlimM1" role="2HvfZ1">
+            <property role="3LWZYl" value="vcs-svn/**" />
+          </node>
+          <node concept="3LWZYq" id="vbxSlimM2" role="2HvfZ1">
+            <property role="3LWZYl" value="vcs-github/**" />
+          </node>
+          <node concept="3LWZYq" id="vbxSlimM3" role="2HvfZ1">
+            <property role="3LWZYl" value="settingsSync/**" />
+          </node>
+          <node concept="3LWZYq" id="vbxSlimM4" role="2HvfZ1">
+            <property role="3LWZYl" value="tasks/**" />
+          </node>
+          <node concept="3LWZYq" id="vbxSlimM5" role="2HvfZ1">
+            <property role="3LWZYl" value="sh/**" />
+          </node>
+          <node concept="3LWZYq" id="vbxSlimM6" role="2HvfZ1">
+            <property role="3LWZYl" value="mps-context-actions/**" />
+          </node>
           <node concept="398BVA" id="fbxFiles01p" role="2HvfZ0">
             <ref role="398BVh" node="1hKvMRdv3EL" resolve="mps_home" />
             <node concept="2Ry0Ak" id="vbxP729429" role="iGT6I">
@@ -681,6 +763,18 @@
           </node>
           <node concept="3LWZYq" id="bxFiles02x3" role="2HvfZ1">
             <property role="3LWZYl" value="de.itemis.mps.extensions.build/**" />
+          </node>
+          <node concept="3LWZYq" id="vbxSlimE0" role="2HvfZ1">
+            <property role="3LWZYl" value="com.dslfoundry.langvis/**" />
+          </node>
+          <node concept="3LWZYq" id="vbxSlimE1" role="2HvfZ1">
+            <property role="3LWZYl" value="de.q60.shadowmodels/**" />
+          </node>
+          <node concept="3LWZYq" id="vbxSlimE2" role="2HvfZ1">
+            <property role="3LWZYl" value="de.q60.shadowmodels.examples/**" />
+          </node>
+          <node concept="3LWZYq" id="vbxSlimE3" role="2HvfZ1">
+            <property role="3LWZYl" value="org.modelix.model.api/**" />
           </node>
           <node concept="398BVA" id="fbxFiles02p" role="2HvfZ0">
             <ref role="398BVh" node="vbxMacro01" resolve="extensions_home" />
@@ -703,9 +797,6 @@
         </node>
         <node concept="3_I8Xc" id="vbxImpM05" role="39821P">
           <ref role="3_I8Xa" to="ffeo:6b4RkXS7XdG" resolve="mps-build" />
-        </node>
-        <node concept="3_I8Xc" id="1hKvMRdv3I1" role="39821P">
-          <ref role="3_I8Xa" to="ffeo:3nGzrDEfcNJ" resolve="vcs-svn" />
         </node>
         <node concept="3_I8Xc" id="1hKvMRdv3I2" role="39821P">
           <ref role="3_I8Xa" to="ffeo:I6XuqH2zYV" resolve="vcs-git" />
@@ -1512,24 +1603,34 @@
     <node concept="1l3spV" id="1hKvMRdv3Ka" role="1l3spN">
       <node concept="1tmT9g" id="1hKvMRdv3LD" role="39821P">
         <property role="AB_bT" value="1HQQX4XU8$A/gzip" />
-        <node concept="398223" id="vbxJbrLf" role="39821P">
-          <node concept="3_J27D" id="vbxJbrLn" role="Nbhlr">
-            <node concept="3Mxwew" id="vbxJbrLw" role="3MwsjC">
-              <property role="3MwjfP" value="jbr" />
+        <node concept="398223" id="vbxTopL" role="39821P">
+          <node concept="3_J27D" id="vbxTopLn" role="Nbhlr">
+            <node concept="3Mxwew" id="vbxTopLa" role="3MwsjC">
+              <property role="3MwjfP" value="VeRBAL " />
+            </node>
+            <node concept="3Mxwey" id="vbxTopLb" role="3MwsjC">
+              <ref role="3Mxwex" node="1hKvMRdv3Kc" resolve="version" />
             </node>
           </node>
-          <node concept="yKbIv" id="vbxJbrLx" role="39821P">
-            <property role="yKbIr" value="755" />
-            <node concept="2HvfSZ" id="vbxJbrLc" role="39821P">
-              <node concept="55IIr" id="vbxJbrLs" role="2HvfZ0">
-                <node concept="2Ry0Ak" id="vbxJbrLp0" role="iGT6I">
-                  <property role="2Ry0Am" value="lib" />
-                  <node concept="2Ry0Ak" id="vbxJbrLp1" role="2Ry0An">
-                    <property role="2Ry0Am" value="jbr" />
-                    <node concept="2Ry0Ak" id="vbxJbrLp2" role="2Ry0An">
-                      <property role="2Ry0Am" value="linux-x64" />
-                      <node concept="2Ry0Ak" id="vbxJbrLp3" role="2Ry0An">
-                        <property role="2Ry0Am" value="jbr_jcef-21.0.8-linux-x64-b895.146" />
+          <node concept="398223" id="vbxJbrLf" role="39821P">
+            <node concept="3_J27D" id="vbxJbrLn" role="Nbhlr">
+              <node concept="3Mxwew" id="vbxJbrLw" role="3MwsjC">
+                <property role="3MwjfP" value="jbr" />
+              </node>
+            </node>
+            <node concept="yKbIv" id="vbxJbrLx" role="39821P">
+              <property role="yKbIr" value="755" />
+              <node concept="2HvfSZ" id="vbxJbrLc" role="39821P">
+                <node concept="55IIr" id="vbxJbrLs" role="2HvfZ0">
+                  <node concept="2Ry0Ak" id="vbxJbrLp0" role="iGT6I">
+                    <property role="2Ry0Am" value="lib" />
+                    <node concept="2Ry0Ak" id="vbxJbrLp1" role="2Ry0An">
+                      <property role="2Ry0Am" value="jbr" />
+                      <node concept="2Ry0Ak" id="vbxJbrLp2" role="2Ry0An">
+                        <property role="2Ry0Am" value="linux-x64" />
+                        <node concept="2Ry0Ak" id="vbxJbrLp3" role="2Ry0An">
+                          <property role="2Ry0Am" value="jbr_jcef-21.0.8-linux-x64-b895.146" />
+                        </node>
                       </node>
                     </node>
                   </node>
@@ -1537,123 +1638,197 @@
               </node>
             </node>
           </node>
-        </node>
-        <node concept="3ygNvl" id="1hKvMRdv3LE" role="39821P">
-          <ref role="3ygNvj" node="1hKvMRdv3Hp" />
-        </node>
-        <node concept="398223" id="1hKvMRdv3LF" role="39821P">
-          <node concept="398223" id="1hKvMRdv3LG" role="39821P">
-            <node concept="28jJK3" id="1hKvMRdv3LH" role="39821P">
-              <node concept="398BVA" id="1hKvMRdv3Lk" role="28jJRO">
-                <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
-                <node concept="2Ry0Ak" id="1hKvMRdv3Ll" role="iGT6I">
-                  <property role="2Ry0Am" value="lib" />
-                  <node concept="2Ry0Ak" id="1hKvMRdv3Lm" role="2Ry0An">
-                    <property role="2Ry0Am" value="jna" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3Ln" role="2Ry0An">
-                      <property role="2Ry0Am" value="amd64" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3Lo" role="2Ry0An">
-                        <property role="2Ry0Am" value="libjnidispatch.so" />
+          <node concept="3ygNvl" id="1hKvMRdv3LE" role="39821P">
+            <ref role="3ygNvj" node="1hKvMRdv3Hp" />
+          </node>
+          <node concept="398223" id="1hKvMRdv3LF" role="39821P">
+            <node concept="398223" id="1hKvMRdv3LG" role="39821P">
+              <node concept="28jJK3" id="1hKvMRdv3LH" role="39821P">
+                <node concept="398BVA" id="1hKvMRdv3Lk" role="28jJRO">
+                  <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
+                  <node concept="2Ry0Ak" id="1hKvMRdv3Ll" role="iGT6I">
+                    <property role="2Ry0Am" value="lib" />
+                    <node concept="2Ry0Ak" id="1hKvMRdv3Lm" role="2Ry0An">
+                      <property role="2Ry0Am" value="jna" />
+                      <node concept="2Ry0Ak" id="1hKvMRdv3Ln" role="2Ry0An">
+                        <property role="2Ry0Am" value="amd64" />
+                        <node concept="2Ry0Ak" id="1hKvMRdv3Lo" role="2Ry0An">
+                          <property role="2Ry0Am" value="libjnidispatch.so" />
+                        </node>
                       </node>
                     </node>
                   </node>
                 </node>
               </node>
+              <node concept="3_J27D" id="1hKvMRdv3LI" role="Nbhlr">
+                <node concept="3Mxwew" id="1hKvMRdv3LJ" role="3MwsjC">
+                  <property role="3MwjfP" value="jna" />
+                </node>
+              </node>
             </node>
-            <node concept="3_J27D" id="1hKvMRdv3LI" role="Nbhlr">
-              <node concept="3Mxwew" id="1hKvMRdv3LJ" role="3MwsjC">
-                <property role="3MwjfP" value="jna" />
+            <node concept="398223" id="1hKvMRdv3LK" role="39821P">
+              <node concept="398223" id="1hKvMRdv3LL" role="39821P">
+                <node concept="3_J27D" id="1hKvMRdv3LM" role="Nbhlr">
+                  <node concept="3Mxwew" id="1hKvMRdv3LN" role="3MwsjC">
+                    <property role="3MwjfP" value="linux" />
+                  </node>
+                </node>
+                <node concept="398223" id="1hKvMRdv3LO" role="39821P">
+                  <node concept="28jJK3" id="1hKvMRdv3LP" role="39821P">
+                    <node concept="398BVA" id="1hKvMRdv3Lu" role="28jJRO">
+                      <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
+                      <node concept="2Ry0Ak" id="1hKvMRdv3Lv" role="iGT6I">
+                        <property role="2Ry0Am" value="lib" />
+                        <node concept="2Ry0Ak" id="1hKvMRdv3Lw" role="2Ry0An">
+                          <property role="2Ry0Am" value="pty4j" />
+                          <node concept="2Ry0Ak" id="1hKvMRdv3Lx" role="2Ry0An">
+                            <property role="2Ry0Am" value="x86-64" />
+                            <node concept="2Ry0Ak" id="1hKvMRdv3Ly" role="2Ry0An">
+                              <property role="2Ry0Am" value="libpty.so" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3_J27D" id="1hKvMRdv3LQ" role="Nbhlr">
+                    <node concept="3Mxwew" id="1hKvMRdv3LR" role="3MwsjC">
+                      <property role="3MwjfP" value="x86-64" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3_J27D" id="1hKvMRdv3LS" role="Nbhlr">
+                <node concept="3Mxwew" id="1hKvMRdv3LT" role="3MwsjC">
+                  <property role="3MwjfP" value="pty4j" />
+                </node>
+              </node>
+            </node>
+            <node concept="3_J27D" id="1hKvMRdv3LU" role="Nbhlr">
+              <node concept="3Mxwew" id="1hKvMRdv3LV" role="3MwsjC">
+                <property role="3MwjfP" value="lib" />
               </node>
             </node>
           </node>
-          <node concept="398223" id="1hKvMRdv3LK" role="39821P">
-            <node concept="398223" id="1hKvMRdv3LL" role="39821P">
-              <node concept="3_J27D" id="1hKvMRdv3LM" role="Nbhlr">
-                <node concept="3Mxwew" id="1hKvMRdv3LN" role="3MwsjC">
-                  <property role="3MwjfP" value="linux" />
+          <node concept="398223" id="1hKvMRdv3LW" role="39821P">
+            <node concept="3_J27D" id="1hKvMRdv3LX" role="Nbhlr">
+              <node concept="3Mxwew" id="1hKvMRdv3LY" role="3MwsjC">
+                <property role="3MwjfP" value="bin" />
+              </node>
+            </node>
+            <node concept="28jJK3" id="vbxLnxIc" role="39821P">
+              <node concept="2$gBol" id="vbxLnxId" role="28jJR8">
+                <property role="2$htvj" value="*" />
+                <node concept="NbPM2" id="vbxLnxIe" role="2$htvi">
+                  <node concept="3Mxwew" id="vbxLnxIf" role="3MwsjC">
+                    <property role="3MwjfP" value="verbal.svg" />
+                  </node>
                 </node>
               </node>
-              <node concept="398223" id="1hKvMRdv3LO" role="39821P">
-                <node concept="28jJK3" id="1hKvMRdv3LP" role="39821P">
-                  <node concept="398BVA" id="1hKvMRdv3Lu" role="28jJRO">
-                    <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3Lv" role="iGT6I">
-                      <property role="2Ry0Am" value="lib" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3Lw" role="2Ry0An">
-                        <property role="2Ry0Am" value="pty4j" />
-                        <node concept="2Ry0Ak" id="1hKvMRdv3Lx" role="2Ry0An">
-                          <property role="2Ry0Am" value="x86-64" />
-                          <node concept="2Ry0Ak" id="1hKvMRdv3Ly" role="2Ry0An">
-                            <property role="2Ry0Am" value="libpty.so" />
+              <node concept="55IIr" id="vbxLnxIg" role="28jJRO">
+                <node concept="2Ry0Ak" id="vbxLnxIh" role="iGT6I">
+                  <property role="2Ry0Am" value="icons" />
+                  <node concept="2Ry0Ak" id="vbxLnxIi" role="2Ry0An">
+                    <property role="2Ry0Am" value="verbal.svg" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="28u9K_" id="1hKvMRdv3LZ" role="39821P">
+              <property role="28hIV_" value="Linux executable files and fsnotifier" />
+            </node>
+            <node concept="yKbIv" id="1hKvMRdv3M0" role="39821P">
+              <property role="yKbIr" value="755" />
+              <node concept="2HvfSZ" id="1hKvMRdv3M1" role="39821P">
+                <node concept="398BVA" id="1hKvMRdv3LA" role="2HvfZ0">
+                  <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
+                  <node concept="2Ry0Ak" id="1hKvMRdv3LB" role="iGT6I">
+                    <property role="2Ry0Am" value="bin" />
+                    <node concept="2Ry0Ak" id="1hKvMRdv3LC" role="2Ry0An">
+                      <property role="2Ry0Am" value="linux" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="28u9K_" id="1hKvMRdv3M2" role="39821P">
+              <property role="28hIV_" value="Startup options for 32 and 64 bit systems" />
+            </node>
+            <node concept="28jJK3" id="1hKvMRdv3M3" role="39821P">
+              <node concept="3co7Ac" id="1hKvMRdv3M4" role="28jJR8">
+                <property role="3co7Am" value="3D3G23Q8WAL/lf" />
+                <property role="3cpA_W" value="true" />
+              </node>
+              <node concept="55IIr" id="1hKvMRdv3M5" role="28jJRO">
+                <node concept="2Ry0Ak" id="1hKvMRdv3Kp" role="iGT6I">
+                  <property role="2Ry0Am" value="solutions" />
+                  <node concept="2Ry0Ak" id="1hKvMRdv3Kq" role="2Ry0An">
+                    <property role="2Ry0Am" value="VeRBAL.build" />
+                    <node concept="2Ry0Ak" id="1hKvMRdv3Kr" role="2Ry0An">
+                      <property role="2Ry0Am" value="source_gen" />
+                      <node concept="2Ry0Ak" id="1hKvMRdv3Ks" role="2Ry0An">
+                        <property role="2Ry0Am" value="VeRBAL" />
+                        <node concept="2Ry0Ak" id="1hKvMRdv3Kt" role="2Ry0An">
+                          <property role="2Ry0Am" value="build" />
+                          <node concept="2Ry0Ak" id="1hKvMRdv3Ku" role="2Ry0An">
+                            <property role="2Ry0Am" value="verbal.vmoptions" />
                           </node>
                         </node>
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="3_J27D" id="1hKvMRdv3LQ" role="Nbhlr">
-                  <node concept="3Mxwew" id="1hKvMRdv3LR" role="3MwsjC">
-                    <property role="3MwjfP" value="x86-64" />
+              </node>
+            </node>
+            <node concept="28jJK3" id="1hKvMRdv3M6" role="39821P">
+              <node concept="3co7Ac" id="1hKvMRdv3M7" role="28jJR8">
+                <property role="3co7Am" value="3D3G23Q8WAL/lf" />
+                <property role="3cpA_W" value="true" />
+              </node>
+              <node concept="55IIr" id="1hKvMRdv3M8" role="28jJRO">
+                <node concept="2Ry0Ak" id="1hKvMRdv3Kv" role="iGT6I">
+                  <property role="2Ry0Am" value="solutions" />
+                  <node concept="2Ry0Ak" id="1hKvMRdv3Kw" role="2Ry0An">
+                    <property role="2Ry0Am" value="VeRBAL.build" />
+                    <node concept="2Ry0Ak" id="1hKvMRdv3Kx" role="2Ry0An">
+                      <property role="2Ry0Am" value="source_gen" />
+                      <node concept="2Ry0Ak" id="1hKvMRdv3Ky" role="2Ry0An">
+                        <property role="2Ry0Am" value="VeRBAL" />
+                        <node concept="2Ry0Ak" id="1hKvMRdv3Kz" role="2Ry0An">
+                          <property role="2Ry0Am" value="build" />
+                          <node concept="2Ry0Ak" id="1hKvMRdv3K$" role="2Ry0An">
+                            <property role="2Ry0Am" value="verbal64.vmoptions" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
                   </node>
                 </node>
               </node>
             </node>
-            <node concept="3_J27D" id="1hKvMRdv3LS" role="Nbhlr">
-              <node concept="3Mxwew" id="1hKvMRdv3LT" role="3MwsjC">
-                <property role="3MwjfP" value="pty4j" />
+            <node concept="28u9K_" id="1hKvMRdv3M9" role="39821P">
+              <property role="28hIV_" value="Linux startup script" />
+            </node>
+            <node concept="28jJK3" id="1hKvMRdv3Ma" role="39821P">
+              <property role="28jJZ5" value="755" />
+              <node concept="3co7Ac" id="1hKvMRdv3Mb" role="28jJR8">
+                <property role="3co7Am" value="3D3G23Q8WAL/lf" />
+                <property role="3cpA_W" value="true" />
               </node>
-            </node>
-          </node>
-          <node concept="3_J27D" id="1hKvMRdv3LU" role="Nbhlr">
-            <node concept="3Mxwew" id="1hKvMRdv3LV" role="3MwsjC">
-              <property role="3MwjfP" value="lib" />
-            </node>
-          </node>
-        </node>
-        <node concept="398223" id="1hKvMRdv3LW" role="39821P">
-          <node concept="3_J27D" id="1hKvMRdv3LX" role="Nbhlr">
-            <node concept="3Mxwew" id="1hKvMRdv3LY" role="3MwsjC">
-              <property role="3MwjfP" value="bin" />
-            </node>
-          </node>
-          <node concept="28u9K_" id="1hKvMRdv3LZ" role="39821P">
-            <property role="28hIV_" value="Linux executable files and fsnotifier" />
-          </node>
-          <node concept="yKbIv" id="1hKvMRdv3M0" role="39821P">
-            <property role="yKbIr" value="755" />
-            <node concept="2HvfSZ" id="1hKvMRdv3M1" role="39821P">
-              <node concept="398BVA" id="1hKvMRdv3LA" role="2HvfZ0">
-                <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
-                <node concept="2Ry0Ak" id="1hKvMRdv3LB" role="iGT6I">
-                  <property role="2Ry0Am" value="bin" />
-                  <node concept="2Ry0Ak" id="1hKvMRdv3LC" role="2Ry0An">
-                    <property role="2Ry0Am" value="linux" />
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="28u9K_" id="1hKvMRdv3M2" role="39821P">
-            <property role="28hIV_" value="Startup options for 32 and 64 bit systems" />
-          </node>
-          <node concept="28jJK3" id="1hKvMRdv3M3" role="39821P">
-            <node concept="3co7Ac" id="1hKvMRdv3M4" role="28jJR8">
-              <property role="3co7Am" value="3D3G23Q8WAL/lf" />
-              <property role="3cpA_W" value="true" />
-            </node>
-            <node concept="55IIr" id="1hKvMRdv3M5" role="28jJRO">
-              <node concept="2Ry0Ak" id="1hKvMRdv3Kp" role="iGT6I">
-                <property role="2Ry0Am" value="solutions" />
-                <node concept="2Ry0Ak" id="1hKvMRdv3Kq" role="2Ry0An">
-                  <property role="2Ry0Am" value="VeRBAL.build" />
-                  <node concept="2Ry0Ak" id="1hKvMRdv3Kr" role="2Ry0An">
-                    <property role="2Ry0Am" value="source_gen" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3Ks" role="2Ry0An">
-                      <property role="2Ry0Am" value="VeRBAL" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3Kt" role="2Ry0An">
-                        <property role="2Ry0Am" value="build" />
-                        <node concept="2Ry0Ak" id="1hKvMRdv3Ku" role="2Ry0An">
-                          <property role="2Ry0Am" value="verbal.vmoptions" />
+              <node concept="55IIr" id="1hKvMRdv3Mc" role="28jJRO">
+                <node concept="2Ry0Ak" id="1hKvMRdv3KX" role="iGT6I">
+                  <property role="2Ry0Am" value="solutions" />
+                  <node concept="2Ry0Ak" id="1hKvMRdv3KY" role="2Ry0An">
+                    <property role="2Ry0Am" value="VeRBAL.build" />
+                    <node concept="2Ry0Ak" id="1hKvMRdv3KZ" role="2Ry0An">
+                      <property role="2Ry0Am" value="source_gen" />
+                      <node concept="2Ry0Ak" id="1hKvMRdv3L0" role="2Ry0An">
+                        <property role="2Ry0Am" value="VeRBAL" />
+                        <node concept="2Ry0Ak" id="1hKvMRdv3L1" role="2Ry0An">
+                          <property role="2Ry0Am" value="build" />
+                          <node concept="2Ry0Ak" id="1hKvMRdv3L2" role="2Ry0An">
+                            <property role="2Ry0Am" value="verbal.sh" />
+                          </node>
                         </node>
                       </node>
                     </node>
@@ -1662,116 +1837,60 @@
               </node>
             </node>
           </node>
-          <node concept="28jJK3" id="1hKvMRdv3M6" role="39821P">
-            <node concept="3co7Ac" id="1hKvMRdv3M7" role="28jJR8">
-              <property role="3co7Am" value="3D3G23Q8WAL/lf" />
-              <property role="3cpA_W" value="true" />
-            </node>
-            <node concept="55IIr" id="1hKvMRdv3M8" role="28jJRO">
-              <node concept="2Ry0Ak" id="1hKvMRdv3Kv" role="iGT6I">
-                <property role="2Ry0Am" value="solutions" />
-                <node concept="2Ry0Ak" id="1hKvMRdv3Kw" role="2Ry0An">
-                  <property role="2Ry0Am" value="VeRBAL.build" />
-                  <node concept="2Ry0Ak" id="1hKvMRdv3Kx" role="2Ry0An">
-                    <property role="2Ry0Am" value="source_gen" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3Ky" role="2Ry0An">
-                      <property role="2Ry0Am" value="VeRBAL" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3Kz" role="2Ry0An">
-                        <property role="2Ry0Am" value="build" />
-                        <node concept="2Ry0Ak" id="1hKvMRdv3K$" role="2Ry0An">
-                          <property role="2Ry0Am" value="verbal64.vmoptions" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
+          <node concept="28jJK3" id="1hKvMRdv3Md" role="39821P">
+            <node concept="2$gBol" id="1hKvMRdv3Me" role="28jJR8">
+              <property role="2$htvj" value="*" />
+              <node concept="NbPM2" id="1hKvMRdv3Mf" role="2$htvi">
+                <node concept="3Mxwew" id="1hKvMRdv3Mg" role="3MwsjC">
+                  <property role="3MwjfP" value="product-info.json" />
                 </node>
               </node>
             </node>
-          </node>
-          <node concept="28u9K_" id="1hKvMRdv3M9" role="39821P">
-            <property role="28hIV_" value="Linux startup script" />
-          </node>
-          <node concept="28jJK3" id="1hKvMRdv3Ma" role="39821P">
-            <property role="28jJZ5" value="755" />
-            <node concept="3co7Ac" id="1hKvMRdv3Mb" role="28jJR8">
-              <property role="3co7Am" value="3D3G23Q8WAL/lf" />
-              <property role="3cpA_W" value="true" />
-            </node>
-            <node concept="55IIr" id="1hKvMRdv3Mc" role="28jJRO">
-              <node concept="2Ry0Ak" id="1hKvMRdv3KX" role="iGT6I">
-                <property role="2Ry0Am" value="solutions" />
-                <node concept="2Ry0Ak" id="1hKvMRdv3KY" role="2Ry0An">
-                  <property role="2Ry0Am" value="VeRBAL.build" />
-                  <node concept="2Ry0Ak" id="1hKvMRdv3KZ" role="2Ry0An">
-                    <property role="2Ry0Am" value="source_gen" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3L0" role="2Ry0An">
-                      <property role="2Ry0Am" value="VeRBAL" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3L1" role="2Ry0An">
-                        <property role="2Ry0Am" value="build" />
-                        <node concept="2Ry0Ak" id="1hKvMRdv3L2" role="2Ry0An">
-                          <property role="2Ry0Am" value="verbal.sh" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
+            <node concept="1688n2" id="1hKvMRdv3Mh" role="28jJR8">
+              <property role="1688n3" value="\$version\$" />
+              <property role="1688n6" value="g" />
+              <node concept="NbPM2" id="1hKvMRdv3Mi" role="1688n0">
+                <node concept="3Mxwey" id="1hKvMRdv3Mj" role="3MwsjC">
+                  <ref role="3Mxwex" node="1hKvMRdv3Kc" resolve="version" />
                 </node>
               </node>
             </node>
-          </node>
-        </node>
-        <node concept="28jJK3" id="1hKvMRdv3Md" role="39821P">
-          <node concept="2$gBol" id="1hKvMRdv3Me" role="28jJR8">
-            <property role="2$htvj" value="*" />
-            <node concept="NbPM2" id="1hKvMRdv3Mf" role="2$htvi">
-              <node concept="3Mxwew" id="1hKvMRdv3Mg" role="3MwsjC">
-                <property role="3MwjfP" value="product-info.json" />
+            <node concept="1688n2" id="1hKvMRdv3Mk" role="28jJR8">
+              <property role="1688n3" value="\$build\$" />
+              <property role="1688n6" value="g" />
+              <node concept="NbPM2" id="1hKvMRdv3Ml" role="1688n0">
+                <node concept="3Mxwey" id="1hKvMRdv3Mm" role="3MwsjC">
+                  <ref role="3Mxwex" node="1hKvMRdv3EH" resolve="build.number" />
+                </node>
               </node>
             </node>
-          </node>
-          <node concept="1688n2" id="1hKvMRdv3Mh" role="28jJR8">
-            <property role="1688n3" value="\$version\$" />
-            <property role="1688n6" value="g" />
-            <node concept="NbPM2" id="1hKvMRdv3Mi" role="1688n0">
-              <node concept="3Mxwey" id="1hKvMRdv3Mj" role="3MwsjC">
-                <ref role="3Mxwex" node="1hKvMRdv3Kc" resolve="version" />
+            <node concept="1688n2" id="1hKvMRdv3Mn" role="28jJR8">
+              <property role="1688n3" value="\$path\.selector\$" />
+              <property role="1688n6" value="g" />
+              <node concept="NbPM2" id="1hKvMRdv3Mo" role="1688n0">
+                <node concept="3Mxwew" id="1hKvMRdv3Mp" role="3MwsjC">
+                  <property role="3MwjfP" value="verbal1.0" />
+                </node>
               </node>
             </node>
-          </node>
-          <node concept="1688n2" id="1hKvMRdv3Mk" role="28jJR8">
-            <property role="1688n3" value="\$build\$" />
-            <property role="1688n6" value="g" />
-            <node concept="NbPM2" id="1hKvMRdv3Ml" role="1688n0">
-              <node concept="3Mxwey" id="1hKvMRdv3Mm" role="3MwsjC">
-                <ref role="3Mxwex" node="1hKvMRdv3EH" resolve="build.number" />
-              </node>
+            <node concept="3co7Ac" id="1hKvMRdv3Mq" role="28jJR8">
+              <property role="3co7Am" value="3D3G23Q8WAL/lf" />
+              <property role="3cpA_W" value="true" />
             </node>
-          </node>
-          <node concept="1688n2" id="1hKvMRdv3Mn" role="28jJR8">
-            <property role="1688n3" value="\$path\.selector\$" />
-            <property role="1688n6" value="g" />
-            <node concept="NbPM2" id="1hKvMRdv3Mo" role="1688n0">
-              <node concept="3Mxwew" id="1hKvMRdv3Mp" role="3MwsjC">
-                <property role="3MwjfP" value="verbal1.0" />
-              </node>
-            </node>
-          </node>
-          <node concept="3co7Ac" id="1hKvMRdv3Mq" role="28jJR8">
-            <property role="3co7Am" value="3D3G23Q8WAL/lf" />
-            <property role="3cpA_W" value="true" />
-          </node>
-          <node concept="55IIr" id="1hKvMRdv3Mr" role="28jJRO">
-            <node concept="2Ry0Ak" id="1hKvMRdv3KF" role="iGT6I">
-              <property role="2Ry0Am" value="solutions" />
-              <node concept="2Ry0Ak" id="1hKvMRdv3KG" role="2Ry0An">
-                <property role="2Ry0Am" value="VeRBAL.build" />
-                <node concept="2Ry0Ak" id="1hKvMRdv3KH" role="2Ry0An">
-                  <property role="2Ry0Am" value="source_gen" />
-                  <node concept="2Ry0Ak" id="1hKvMRdv3KI" role="2Ry0An">
-                    <property role="2Ry0Am" value="VeRBAL" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3KJ" role="2Ry0An">
-                      <property role="2Ry0Am" value="build" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3KK" role="2Ry0An">
-                        <property role="2Ry0Am" value="product-info-linux-amd64.json" />
+            <node concept="55IIr" id="1hKvMRdv3Mr" role="28jJRO">
+              <node concept="2Ry0Ak" id="1hKvMRdv3KF" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="1hKvMRdv3KG" role="2Ry0An">
+                  <property role="2Ry0Am" value="VeRBAL.build" />
+                  <node concept="2Ry0Ak" id="1hKvMRdv3KH" role="2Ry0An">
+                    <property role="2Ry0Am" value="source_gen" />
+                    <node concept="2Ry0Ak" id="1hKvMRdv3KI" role="2Ry0An">
+                      <property role="2Ry0Am" value="VeRBAL" />
+                      <node concept="2Ry0Ak" id="1hKvMRdv3KJ" role="2Ry0An">
+                        <property role="2Ry0Am" value="build" />
+                        <node concept="2Ry0Ak" id="1hKvMRdv3KK" role="2Ry0An">
+                          <property role="2Ry0Am" value="product-info-linux-amd64.json" />
+                        </node>
                       </node>
                     </node>
                   </node>
@@ -1796,67 +1915,31 @@
         </node>
       </node>
       <node concept="3981dG" id="1hKvMRdv3Nv" role="39821P">
-        <node concept="398223" id="vbxJbrWf" role="39821P">
-          <node concept="3_J27D" id="vbxJbrWn" role="Nbhlr">
-            <node concept="3Mxwew" id="vbxJbrWw" role="3MwsjC">
-              <property role="3MwjfP" value="jbr" />
+        <node concept="398223" id="vbxTopW" role="39821P">
+          <node concept="3_J27D" id="vbxTopWn" role="Nbhlr">
+            <node concept="3Mxwew" id="vbxTopWa" role="3MwsjC">
+              <property role="3MwjfP" value="VeRBAL " />
+            </node>
+            <node concept="3Mxwey" id="vbxTopWb" role="3MwsjC">
+              <ref role="3Mxwex" node="1hKvMRdv3Kc" resolve="version" />
             </node>
           </node>
-          <node concept="2HvfSZ" id="vbxJbrWc" role="39821P">
-            <node concept="55IIr" id="vbxJbrWs" role="2HvfZ0">
-              <node concept="2Ry0Ak" id="vbxJbrWp0" role="iGT6I">
-                <property role="2Ry0Am" value="lib" />
-                <node concept="2Ry0Ak" id="vbxJbrWp1" role="2Ry0An">
-                  <property role="2Ry0Am" value="jbr" />
-                  <node concept="2Ry0Ak" id="vbxJbrWp2" role="2Ry0An">
-                    <property role="2Ry0Am" value="windows-x64" />
-                    <node concept="2Ry0Ak" id="vbxJbrWp3" role="2Ry0An">
-                      <property role="2Ry0Am" value="jbr_jcef-21.0.8-windows-x64-b895.146" />
-                    </node>
-                  </node>
-                </node>
+          <node concept="398223" id="vbxJbrWf" role="39821P">
+            <node concept="3_J27D" id="vbxJbrWn" role="Nbhlr">
+              <node concept="3Mxwew" id="vbxJbrWw" role="3MwsjC">
+                <property role="3MwjfP" value="jbr" />
               </node>
             </node>
-          </node>
-        </node>
-        <node concept="3ygNvl" id="1hKvMRdv3Nw" role="39821P">
-          <ref role="3ygNvj" node="1hKvMRdv3Hp" />
-        </node>
-        <node concept="398223" id="1hKvMRdv3Nx" role="39821P">
-          <node concept="28u9K_" id="1hKvMRdv3Ny" role="39821P">
-            <property role="28hIV_" value="Startup options for 32 and 64 bit systems" />
-          </node>
-          <node concept="3_J27D" id="1hKvMRdv3Nz" role="Nbhlr">
-            <node concept="3Mxwew" id="1hKvMRdv3N$" role="3MwsjC">
-              <property role="3MwjfP" value="bin" />
-            </node>
-          </node>
-          <node concept="28jJK3" id="1hKvMRdv3N_" role="39821P">
-            <node concept="2$gBol" id="1hKvMRdv3NA" role="28jJR8">
-              <property role="2$htvj" value="*" />
-              <node concept="NbPM2" id="1hKvMRdv3NB" role="2$htvi">
-                <node concept="3Mxwew" id="1hKvMRdv3NC" role="3MwsjC">
-                  <property role="3MwjfP" value="verbal.exe.vmoptions" />
-                </node>
-              </node>
-            </node>
-            <node concept="3co7Ac" id="1hKvMRdv3ND" role="28jJR8">
-              <property role="3co7Am" value="3D3G23Q8WAM/crlf" />
-            </node>
-            <node concept="55IIr" id="1hKvMRdv3NE" role="28jJRO">
-              <node concept="2Ry0Ak" id="1hKvMRdv3NF" role="iGT6I">
-                <property role="2Ry0Am" value="solutions" />
-                <node concept="2Ry0Ak" id="1hKvMRdv3NG" role="2Ry0An">
-                  <property role="2Ry0Am" value="VeRBAL.build" />
-                  <node concept="2Ry0Ak" id="1hKvMRdv3NH" role="2Ry0An">
-                    <property role="2Ry0Am" value="source_gen" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3NI" role="2Ry0An">
-                      <property role="2Ry0Am" value="VeRBAL" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3NJ" role="2Ry0An">
-                        <property role="2Ry0Am" value="build" />
-                        <node concept="2Ry0Ak" id="1hKvMRdv3NK" role="2Ry0An">
-                          <property role="2Ry0Am" value="verbal.vmoptions" />
-                        </node>
+            <node concept="2HvfSZ" id="vbxJbrWc" role="39821P">
+              <node concept="55IIr" id="vbxJbrWs" role="2HvfZ0">
+                <node concept="2Ry0Ak" id="vbxJbrWp0" role="iGT6I">
+                  <property role="2Ry0Am" value="lib" />
+                  <node concept="2Ry0Ak" id="vbxJbrWp1" role="2Ry0An">
+                    <property role="2Ry0Am" value="jbr" />
+                    <node concept="2Ry0Ak" id="vbxJbrWp2" role="2Ry0An">
+                      <property role="2Ry0Am" value="windows-x64" />
+                      <node concept="2Ry0Ak" id="vbxJbrWp3" role="2Ry0An">
+                        <property role="2Ry0Am" value="jbr_jcef-21.0.8-windows-x64-b895.146" />
                       </node>
                     </node>
                   </node>
@@ -1864,31 +1947,44 @@
               </node>
             </node>
           </node>
-          <node concept="28jJK3" id="1hKvMRdv3NL" role="39821P">
-            <node concept="2$gBol" id="1hKvMRdv3NM" role="28jJR8">
-              <property role="2$htvj" value="*" />
-              <node concept="NbPM2" id="1hKvMRdv3NN" role="2$htvi">
-                <node concept="3Mxwew" id="1hKvMRdv3NO" role="3MwsjC">
-                  <property role="3MwjfP" value="verbal64.exe.vmoptions" />
-                </node>
+          <node concept="3ygNvl" id="1hKvMRdv3Nw" role="39821P">
+            <ref role="3ygNvj" node="1hKvMRdv3Hp" />
+          </node>
+          <node concept="398223" id="1hKvMRdv3Nx" role="39821P">
+            <node concept="28u9K_" id="1hKvMRdv3Ny" role="39821P">
+              <property role="28hIV_" value="Startup options for 32 and 64 bit systems" />
+            </node>
+            <node concept="3_J27D" id="1hKvMRdv3Nz" role="Nbhlr">
+              <node concept="3Mxwew" id="1hKvMRdv3N$" role="3MwsjC">
+                <property role="3MwjfP" value="bin" />
               </node>
             </node>
-            <node concept="3co7Ac" id="1hKvMRdv3NP" role="28jJR8">
-              <property role="3co7Am" value="3D3G23Q8WAM/crlf" />
-            </node>
-            <node concept="55IIr" id="1hKvMRdv3NQ" role="28jJRO">
-              <node concept="2Ry0Ak" id="1hKvMRdv3NR" role="iGT6I">
-                <property role="2Ry0Am" value="solutions" />
-                <node concept="2Ry0Ak" id="1hKvMRdv3NS" role="2Ry0An">
-                  <property role="2Ry0Am" value="VeRBAL.build" />
-                  <node concept="2Ry0Ak" id="1hKvMRdv3NT" role="2Ry0An">
-                    <property role="2Ry0Am" value="source_gen" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3NU" role="2Ry0An">
-                      <property role="2Ry0Am" value="VeRBAL" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3NV" role="2Ry0An">
-                        <property role="2Ry0Am" value="build" />
-                        <node concept="2Ry0Ak" id="1hKvMRdv3NW" role="2Ry0An">
-                          <property role="2Ry0Am" value="verbal64.vmoptions" />
+            <node concept="28jJK3" id="1hKvMRdv3N_" role="39821P">
+              <node concept="2$gBol" id="1hKvMRdv3NA" role="28jJR8">
+                <property role="2$htvj" value="*" />
+                <node concept="NbPM2" id="1hKvMRdv3NB" role="2$htvi">
+                  <node concept="3Mxwew" id="1hKvMRdv3NC" role="3MwsjC">
+                    <property role="3MwjfP" value="verbal.exe.vmoptions" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3co7Ac" id="1hKvMRdv3ND" role="28jJR8">
+                <property role="3co7Am" value="3D3G23Q8WAM/crlf" />
+              </node>
+              <node concept="55IIr" id="1hKvMRdv3NE" role="28jJRO">
+                <node concept="2Ry0Ak" id="1hKvMRdv3NF" role="iGT6I">
+                  <property role="2Ry0Am" value="solutions" />
+                  <node concept="2Ry0Ak" id="1hKvMRdv3NG" role="2Ry0An">
+                    <property role="2Ry0Am" value="VeRBAL.build" />
+                    <node concept="2Ry0Ak" id="1hKvMRdv3NH" role="2Ry0An">
+                      <property role="2Ry0Am" value="source_gen" />
+                      <node concept="2Ry0Ak" id="1hKvMRdv3NI" role="2Ry0An">
+                        <property role="2Ry0Am" value="VeRBAL" />
+                        <node concept="2Ry0Ak" id="1hKvMRdv3NJ" role="2Ry0An">
+                          <property role="2Ry0Am" value="build" />
+                          <node concept="2Ry0Ak" id="1hKvMRdv3NK" role="2Ry0An">
+                            <property role="2Ry0Am" value="verbal.vmoptions" />
+                          </node>
                         </node>
                       </node>
                     </node>
@@ -1896,197 +1992,291 @@
                 </node>
               </node>
             </node>
-          </node>
-          <node concept="28u9K_" id="1hKvMRdv3NX" role="39821P">
-            <property role="28hIV_" value="Required files for execution" />
-          </node>
-          <node concept="2HvfSZ" id="1hKvMRdv3NY" role="39821P">
-            <node concept="3LWZYq" id="1hKvMRdv3NZ" role="2HvfZ1">
-              <property role="3LWZYl" value="**/*.exe" />
-            </node>
-            <node concept="3LWZYq" id="1hKvMRdv3O0" role="2HvfZ1">
-              <property role="3LWZYl" value="**/*.bat" />
-            </node>
-            <node concept="398BVA" id="1hKvMRdv3M$" role="2HvfZ0">
-              <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
-              <node concept="2Ry0Ak" id="1hKvMRdv3M_" role="iGT6I">
-                <property role="2Ry0Am" value="bin" />
-                <node concept="2Ry0Ak" id="1hKvMRdv3MA" role="2Ry0An">
-                  <property role="2Ry0Am" value="win" />
+            <node concept="28jJK3" id="1hKvMRdv3NL" role="39821P">
+              <node concept="2$gBol" id="1hKvMRdv3NM" role="28jJR8">
+                <property role="2$htvj" value="*" />
+                <node concept="NbPM2" id="1hKvMRdv3NN" role="2$htvi">
+                  <node concept="3Mxwew" id="1hKvMRdv3NO" role="3MwsjC">
+                    <property role="3MwjfP" value="verbal64.exe.vmoptions" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3co7Ac" id="1hKvMRdv3NP" role="28jJR8">
+                <property role="3co7Am" value="3D3G23Q8WAM/crlf" />
+              </node>
+              <node concept="55IIr" id="1hKvMRdv3NQ" role="28jJRO">
+                <node concept="2Ry0Ak" id="1hKvMRdv3NR" role="iGT6I">
+                  <property role="2Ry0Am" value="solutions" />
+                  <node concept="2Ry0Ak" id="1hKvMRdv3NS" role="2Ry0An">
+                    <property role="2Ry0Am" value="VeRBAL.build" />
+                    <node concept="2Ry0Ak" id="1hKvMRdv3NT" role="2Ry0An">
+                      <property role="2Ry0Am" value="source_gen" />
+                      <node concept="2Ry0Ak" id="1hKvMRdv3NU" role="2Ry0An">
+                        <property role="2Ry0Am" value="VeRBAL" />
+                        <node concept="2Ry0Ak" id="1hKvMRdv3NV" role="2Ry0An">
+                          <property role="2Ry0Am" value="build" />
+                          <node concept="2Ry0Ak" id="1hKvMRdv3NW" role="2Ry0An">
+                            <property role="2Ry0Am" value="verbal64.vmoptions" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
                 </node>
               </node>
             </node>
-          </node>
-          <node concept="28u9K_" id="1hKvMRdv3O1" role="39821P">
-            <property role="28hIV_" value="Windows executable files and fsnotifier" />
-          </node>
-          <node concept="yKbIv" id="1hKvMRdv3O2" role="39821P">
-            <property role="yKbIr" value="755" />
-            <node concept="2HvfSZ" id="1hKvMRdv3O3" role="39821P">
-              <node concept="3LWZYx" id="1hKvMRdv3O4" role="2HvfZ1">
-                <property role="3LWZYw" value="**/*.exe" />
+            <node concept="28u9K_" id="1hKvMRdv3NX" role="39821P">
+              <property role="28hIV_" value="Required files for execution" />
+            </node>
+            <node concept="2HvfSZ" id="1hKvMRdv3NY" role="39821P">
+              <node concept="3LWZYq" id="1hKvMRdv3NZ" role="2HvfZ1">
+                <property role="3LWZYl" value="**/*.exe" />
               </node>
-              <node concept="3LWZYx" id="1hKvMRdv3O5" role="2HvfZ1">
-                <property role="3LWZYw" value="**/append.bat" />
+              <node concept="3LWZYq" id="1hKvMRdv3O0" role="2HvfZ1">
+                <property role="3LWZYl" value="**/*.bat" />
               </node>
-              <node concept="398BVA" id="1hKvMRdv3ME" role="2HvfZ0">
+              <node concept="398BVA" id="1hKvMRdv3M$" role="2HvfZ0">
                 <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
-                <node concept="2Ry0Ak" id="1hKvMRdv3MF" role="iGT6I">
+                <node concept="2Ry0Ak" id="1hKvMRdv3M_" role="iGT6I">
                   <property role="2Ry0Am" value="bin" />
-                  <node concept="2Ry0Ak" id="1hKvMRdv3MG" role="2Ry0An">
+                  <node concept="2Ry0Ak" id="1hKvMRdv3MA" role="2Ry0An">
                     <property role="2Ry0Am" value="win" />
                   </node>
                 </node>
               </node>
             </node>
+            <node concept="28u9K_" id="1hKvMRdv3O1" role="39821P">
+              <property role="28hIV_" value="Windows executable files and fsnotifier" />
+            </node>
+            <node concept="yKbIv" id="1hKvMRdv3O2" role="39821P">
+              <property role="yKbIr" value="755" />
+              <node concept="2HvfSZ" id="1hKvMRdv3O3" role="39821P">
+                <node concept="3LWZYx" id="1hKvMRdv3O4" role="2HvfZ1">
+                  <property role="3LWZYw" value="**/*.exe" />
+                </node>
+                <node concept="3LWZYx" id="1hKvMRdv3O5" role="2HvfZ1">
+                  <property role="3LWZYw" value="**/append.bat" />
+                </node>
+                <node concept="398BVA" id="1hKvMRdv3ME" role="2HvfZ0">
+                  <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
+                  <node concept="2Ry0Ak" id="1hKvMRdv3MF" role="iGT6I">
+                    <property role="2Ry0Am" value="bin" />
+                    <node concept="2Ry0Ak" id="1hKvMRdv3MG" role="2Ry0An">
+                      <property role="2Ry0Am" value="win" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="28u9K_" id="1hKvMRdv3O6" role="39821P">
+              <property role="28hIV_" value="Startup .bat file" />
+            </node>
+            <node concept="28jJK3" id="1hKvMRdv3O7" role="39821P">
+              <property role="28jJZ5" value="755" />
+              <node concept="3co7Ac" id="1hKvMRdv3O8" role="28jJR8">
+                <property role="3co7Am" value="3D3G23Q8WAM/crlf" />
+              </node>
+              <node concept="55IIr" id="1hKvMRdv3O9" role="28jJRO">
+                <node concept="2Ry0Ak" id="1hKvMRdv3L3" role="iGT6I">
+                  <property role="2Ry0Am" value="solutions" />
+                  <node concept="2Ry0Ak" id="1hKvMRdv3L4" role="2Ry0An">
+                    <property role="2Ry0Am" value="VeRBAL.build" />
+                    <node concept="2Ry0Ak" id="1hKvMRdv3L5" role="2Ry0An">
+                      <property role="2Ry0Am" value="source_gen" />
+                      <node concept="2Ry0Ak" id="1hKvMRdv3L6" role="2Ry0An">
+                        <property role="2Ry0Am" value="VeRBAL" />
+                        <node concept="2Ry0Ak" id="1hKvMRdv3L7" role="2Ry0An">
+                          <property role="2Ry0Am" value="build" />
+                          <node concept="2Ry0Ak" id="1hKvMRdv3L8" role="2Ry0An">
+                            <property role="2Ry0Am" value="verbal.bat" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
           </node>
-          <node concept="28u9K_" id="1hKvMRdv3O6" role="39821P">
-            <property role="28hIV_" value="Startup .bat file" />
+          <node concept="398223" id="1hKvMRdv3Oa" role="39821P">
+            <node concept="398223" id="1hKvMRdv3Ob" role="39821P">
+              <node concept="3_J27D" id="1hKvMRdv3Oc" role="Nbhlr">
+                <node concept="3Mxwew" id="1hKvMRdv3Od" role="3MwsjC">
+                  <property role="3MwjfP" value="jna" />
+                </node>
+              </node>
+              <node concept="28jJK3" id="1hKvMRdv3Oe" role="39821P">
+                <node concept="398BVA" id="1hKvMRdv3MM" role="28jJRO">
+                  <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
+                  <node concept="2Ry0Ak" id="1hKvMRdv3MN" role="iGT6I">
+                    <property role="2Ry0Am" value="lib" />
+                    <node concept="2Ry0Ak" id="1hKvMRdv3MO" role="2Ry0An">
+                      <property role="2Ry0Am" value="jna" />
+                      <node concept="2Ry0Ak" id="1hKvMRdv3MP" role="2Ry0An">
+                        <property role="2Ry0Am" value="amd64" />
+                        <node concept="2Ry0Ak" id="1hKvMRdv3MQ" role="2Ry0An">
+                          <property role="2Ry0Am" value="jnidispatch.dll" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="398223" id="1hKvMRdv3Of" role="39821P">
+              <node concept="398223" id="1hKvMRdv3Og" role="39821P">
+                <node concept="398223" id="1hKvMRdv3Oh" role="39821P">
+                  <node concept="28jJK3" id="1hKvMRdv3Oi" role="39821P">
+                    <node concept="398BVA" id="1hKvMRdv3MW" role="28jJRO">
+                      <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
+                      <node concept="2Ry0Ak" id="1hKvMRdv3MX" role="iGT6I">
+                        <property role="2Ry0Am" value="lib" />
+                        <node concept="2Ry0Ak" id="1hKvMRdv3MY" role="2Ry0An">
+                          <property role="2Ry0Am" value="pty4j" />
+                          <node concept="2Ry0Ak" id="1hKvMRdv3MZ" role="2Ry0An">
+                            <property role="2Ry0Am" value="x86-64" />
+                            <node concept="2Ry0Ak" id="1hKvMRdv3N0" role="2Ry0An">
+                              <property role="2Ry0Am" value="cyglaunch.exe" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="28jJK3" id="1hKvMRdv3Oj" role="39821P">
+                    <node concept="398BVA" id="1hKvMRdv3N6" role="28jJRO">
+                      <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
+                      <node concept="2Ry0Ak" id="1hKvMRdv3N7" role="iGT6I">
+                        <property role="2Ry0Am" value="lib" />
+                        <node concept="2Ry0Ak" id="1hKvMRdv3N8" role="2Ry0An">
+                          <property role="2Ry0Am" value="pty4j" />
+                          <node concept="2Ry0Ak" id="1hKvMRdv3N9" role="2Ry0An">
+                            <property role="2Ry0Am" value="x86-64" />
+                            <node concept="2Ry0Ak" id="1hKvMRdv3Na" role="2Ry0An">
+                              <property role="2Ry0Am" value="win-helper.dll" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="28jJK3" id="1hKvMRdv3Ok" role="39821P">
+                    <node concept="398BVA" id="1hKvMRdv3Ng" role="28jJRO">
+                      <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
+                      <node concept="2Ry0Ak" id="1hKvMRdv3Nh" role="iGT6I">
+                        <property role="2Ry0Am" value="lib" />
+                        <node concept="2Ry0Ak" id="1hKvMRdv3Ni" role="2Ry0An">
+                          <property role="2Ry0Am" value="pty4j" />
+                          <node concept="2Ry0Ak" id="1hKvMRdv3Nj" role="2Ry0An">
+                            <property role="2Ry0Am" value="x86-64" />
+                            <node concept="2Ry0Ak" id="1hKvMRdv3Nk" role="2Ry0An">
+                              <property role="2Ry0Am" value="winpty-agent.exe" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="28jJK3" id="1hKvMRdv3Ol" role="39821P">
+                    <node concept="398BVA" id="1hKvMRdv3Nq" role="28jJRO">
+                      <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
+                      <node concept="2Ry0Ak" id="1hKvMRdv3Nr" role="iGT6I">
+                        <property role="2Ry0Am" value="lib" />
+                        <node concept="2Ry0Ak" id="1hKvMRdv3Ns" role="2Ry0An">
+                          <property role="2Ry0Am" value="pty4j" />
+                          <node concept="2Ry0Ak" id="1hKvMRdv3Nt" role="2Ry0An">
+                            <property role="2Ry0Am" value="x86-64" />
+                            <node concept="2Ry0Ak" id="1hKvMRdv3Nu" role="2Ry0An">
+                              <property role="2Ry0Am" value="winpty.dll" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3_J27D" id="1hKvMRdv3Om" role="Nbhlr">
+                    <node concept="3Mxwew" id="1hKvMRdv3On" role="3MwsjC">
+                      <property role="3MwjfP" value="x86-64" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="3_J27D" id="1hKvMRdv3Oo" role="Nbhlr">
+                  <node concept="3Mxwew" id="1hKvMRdv3Op" role="3MwsjC">
+                    <property role="3MwjfP" value="win" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3_J27D" id="1hKvMRdv3Oq" role="Nbhlr">
+                <node concept="3Mxwew" id="1hKvMRdv3Or" role="3MwsjC">
+                  <property role="3MwjfP" value="pty4j" />
+                </node>
+              </node>
+            </node>
+            <node concept="3_J27D" id="1hKvMRdv3Os" role="Nbhlr">
+              <node concept="3Mxwew" id="1hKvMRdv3Ot" role="3MwsjC">
+                <property role="3MwjfP" value="lib" />
+              </node>
+            </node>
           </node>
-          <node concept="28jJK3" id="1hKvMRdv3O7" role="39821P">
-            <property role="28jJZ5" value="755" />
-            <node concept="3co7Ac" id="1hKvMRdv3O8" role="28jJR8">
+          <node concept="28jJK3" id="1hKvMRdv3Oz" role="39821P">
+            <node concept="2$gBol" id="1hKvMRdv3O$" role="28jJR8">
+              <property role="2$htvj" value="*" />
+              <node concept="NbPM2" id="1hKvMRdv3O_" role="2$htvi">
+                <node concept="3Mxwew" id="1hKvMRdv3OA" role="3MwsjC">
+                  <property role="3MwjfP" value="product-info.json" />
+                </node>
+              </node>
+            </node>
+            <node concept="1688n2" id="1hKvMRdv3OB" role="28jJR8">
+              <property role="1688n3" value="\$version\$" />
+              <property role="1688n6" value="g" />
+              <node concept="NbPM2" id="1hKvMRdv3OC" role="1688n0">
+                <node concept="3Mxwey" id="1hKvMRdv3OD" role="3MwsjC">
+                  <ref role="3Mxwex" node="1hKvMRdv3Kc" resolve="version" />
+                </node>
+              </node>
+            </node>
+            <node concept="1688n2" id="1hKvMRdv3OE" role="28jJR8">
+              <property role="1688n3" value="\$build\$" />
+              <property role="1688n6" value="g" />
+              <node concept="NbPM2" id="1hKvMRdv3OF" role="1688n0">
+                <node concept="3Mxwey" id="1hKvMRdv3OG" role="3MwsjC">
+                  <ref role="3Mxwex" node="1hKvMRdv3EH" resolve="build.number" />
+                </node>
+              </node>
+            </node>
+            <node concept="1688n2" id="1hKvMRdv3OH" role="28jJR8">
+              <property role="1688n3" value="\$path\.selector\$" />
+              <property role="1688n6" value="g" />
+              <node concept="NbPM2" id="1hKvMRdv3OI" role="1688n0">
+                <node concept="3Mxwew" id="1hKvMRdv3OJ" role="3MwsjC">
+                  <property role="3MwjfP" value="verbal1.0" />
+                </node>
+              </node>
+            </node>
+            <node concept="3co7Ac" id="1hKvMRdv3OK" role="28jJR8">
               <property role="3co7Am" value="3D3G23Q8WAM/crlf" />
+              <property role="3cpA_W" value="true" />
             </node>
-            <node concept="55IIr" id="1hKvMRdv3O9" role="28jJRO">
-              <node concept="2Ry0Ak" id="1hKvMRdv3L3" role="iGT6I">
+            <node concept="55IIr" id="1hKvMRdv3OL" role="28jJRO">
+              <node concept="2Ry0Ak" id="1hKvMRdv3K_" role="iGT6I">
                 <property role="2Ry0Am" value="solutions" />
-                <node concept="2Ry0Ak" id="1hKvMRdv3L4" role="2Ry0An">
+                <node concept="2Ry0Ak" id="1hKvMRdv3KA" role="2Ry0An">
                   <property role="2Ry0Am" value="VeRBAL.build" />
-                  <node concept="2Ry0Ak" id="1hKvMRdv3L5" role="2Ry0An">
+                  <node concept="2Ry0Ak" id="1hKvMRdv3KB" role="2Ry0An">
                     <property role="2Ry0Am" value="source_gen" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3L6" role="2Ry0An">
+                    <node concept="2Ry0Ak" id="1hKvMRdv3KC" role="2Ry0An">
                       <property role="2Ry0Am" value="VeRBAL" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3L7" role="2Ry0An">
+                      <node concept="2Ry0Ak" id="1hKvMRdv3KD" role="2Ry0An">
                         <property role="2Ry0Am" value="build" />
-                        <node concept="2Ry0Ak" id="1hKvMRdv3L8" role="2Ry0An">
-                          <property role="2Ry0Am" value="verbal.bat" />
+                        <node concept="2Ry0Ak" id="1hKvMRdv3KE" role="2Ry0An">
+                          <property role="2Ry0Am" value="product-info-windows-amd64.json" />
                         </node>
                       </node>
                     </node>
                   </node>
                 </node>
               </node>
-            </node>
-          </node>
-        </node>
-        <node concept="398223" id="1hKvMRdv3Oa" role="39821P">
-          <node concept="398223" id="1hKvMRdv3Ob" role="39821P">
-            <node concept="3_J27D" id="1hKvMRdv3Oc" role="Nbhlr">
-              <node concept="3Mxwew" id="1hKvMRdv3Od" role="3MwsjC">
-                <property role="3MwjfP" value="jna" />
-              </node>
-            </node>
-            <node concept="28jJK3" id="1hKvMRdv3Oe" role="39821P">
-              <node concept="398BVA" id="1hKvMRdv3MM" role="28jJRO">
-                <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
-                <node concept="2Ry0Ak" id="1hKvMRdv3MN" role="iGT6I">
-                  <property role="2Ry0Am" value="lib" />
-                  <node concept="2Ry0Ak" id="1hKvMRdv3MO" role="2Ry0An">
-                    <property role="2Ry0Am" value="jna" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3MP" role="2Ry0An">
-                      <property role="2Ry0Am" value="amd64" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3MQ" role="2Ry0An">
-                        <property role="2Ry0Am" value="jnidispatch.dll" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
-          </node>
-          <node concept="398223" id="1hKvMRdv3Of" role="39821P">
-            <node concept="398223" id="1hKvMRdv3Og" role="39821P">
-              <node concept="398223" id="1hKvMRdv3Oh" role="39821P">
-                <node concept="28jJK3" id="1hKvMRdv3Oi" role="39821P">
-                  <node concept="398BVA" id="1hKvMRdv3MW" role="28jJRO">
-                    <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3MX" role="iGT6I">
-                      <property role="2Ry0Am" value="lib" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3MY" role="2Ry0An">
-                        <property role="2Ry0Am" value="pty4j" />
-                        <node concept="2Ry0Ak" id="1hKvMRdv3MZ" role="2Ry0An">
-                          <property role="2Ry0Am" value="x86-64" />
-                          <node concept="2Ry0Ak" id="1hKvMRdv3N0" role="2Ry0An">
-                            <property role="2Ry0Am" value="cyglaunch.exe" />
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="28jJK3" id="1hKvMRdv3Oj" role="39821P">
-                  <node concept="398BVA" id="1hKvMRdv3N6" role="28jJRO">
-                    <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3N7" role="iGT6I">
-                      <property role="2Ry0Am" value="lib" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3N8" role="2Ry0An">
-                        <property role="2Ry0Am" value="pty4j" />
-                        <node concept="2Ry0Ak" id="1hKvMRdv3N9" role="2Ry0An">
-                          <property role="2Ry0Am" value="x86-64" />
-                          <node concept="2Ry0Ak" id="1hKvMRdv3Na" role="2Ry0An">
-                            <property role="2Ry0Am" value="win-helper.dll" />
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="28jJK3" id="1hKvMRdv3Ok" role="39821P">
-                  <node concept="398BVA" id="1hKvMRdv3Ng" role="28jJRO">
-                    <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3Nh" role="iGT6I">
-                      <property role="2Ry0Am" value="lib" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3Ni" role="2Ry0An">
-                        <property role="2Ry0Am" value="pty4j" />
-                        <node concept="2Ry0Ak" id="1hKvMRdv3Nj" role="2Ry0An">
-                          <property role="2Ry0Am" value="x86-64" />
-                          <node concept="2Ry0Ak" id="1hKvMRdv3Nk" role="2Ry0An">
-                            <property role="2Ry0Am" value="winpty-agent.exe" />
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="28jJK3" id="1hKvMRdv3Ol" role="39821P">
-                  <node concept="398BVA" id="1hKvMRdv3Nq" role="28jJRO">
-                    <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3Nr" role="iGT6I">
-                      <property role="2Ry0Am" value="lib" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3Ns" role="2Ry0An">
-                        <property role="2Ry0Am" value="pty4j" />
-                        <node concept="2Ry0Ak" id="1hKvMRdv3Nt" role="2Ry0An">
-                          <property role="2Ry0Am" value="x86-64" />
-                          <node concept="2Ry0Ak" id="1hKvMRdv3Nu" role="2Ry0An">
-                            <property role="2Ry0Am" value="winpty.dll" />
-                          </node>
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                </node>
-                <node concept="3_J27D" id="1hKvMRdv3Om" role="Nbhlr">
-                  <node concept="3Mxwew" id="1hKvMRdv3On" role="3MwsjC">
-                    <property role="3MwjfP" value="x86-64" />
-                  </node>
-                </node>
-              </node>
-              <node concept="3_J27D" id="1hKvMRdv3Oo" role="Nbhlr">
-                <node concept="3Mxwew" id="1hKvMRdv3Op" role="3MwsjC">
-                  <property role="3MwjfP" value="win" />
-                </node>
-              </node>
-            </node>
-            <node concept="3_J27D" id="1hKvMRdv3Oq" role="Nbhlr">
-              <node concept="3Mxwew" id="1hKvMRdv3Or" role="3MwsjC">
-                <property role="3MwjfP" value="pty4j" />
-              </node>
-            </node>
-          </node>
-          <node concept="3_J27D" id="1hKvMRdv3Os" role="Nbhlr">
-            <node concept="3Mxwew" id="1hKvMRdv3Ot" role="3MwsjC">
-              <property role="3MwjfP" value="lib" />
             </node>
           </node>
         </node>
@@ -2102,67 +2292,6 @@
           </node>
           <node concept="3Mxwew" id="1hKvMRdv3Oy" role="3MwsjC">
             <property role="3MwjfP" value=".win.zip" />
-          </node>
-        </node>
-        <node concept="28jJK3" id="1hKvMRdv3Oz" role="39821P">
-          <node concept="2$gBol" id="1hKvMRdv3O$" role="28jJR8">
-            <property role="2$htvj" value="*" />
-            <node concept="NbPM2" id="1hKvMRdv3O_" role="2$htvi">
-              <node concept="3Mxwew" id="1hKvMRdv3OA" role="3MwsjC">
-                <property role="3MwjfP" value="product-info.json" />
-              </node>
-            </node>
-          </node>
-          <node concept="1688n2" id="1hKvMRdv3OB" role="28jJR8">
-            <property role="1688n3" value="\$version\$" />
-            <property role="1688n6" value="g" />
-            <node concept="NbPM2" id="1hKvMRdv3OC" role="1688n0">
-              <node concept="3Mxwey" id="1hKvMRdv3OD" role="3MwsjC">
-                <ref role="3Mxwex" node="1hKvMRdv3Kc" resolve="version" />
-              </node>
-            </node>
-          </node>
-          <node concept="1688n2" id="1hKvMRdv3OE" role="28jJR8">
-            <property role="1688n3" value="\$build\$" />
-            <property role="1688n6" value="g" />
-            <node concept="NbPM2" id="1hKvMRdv3OF" role="1688n0">
-              <node concept="3Mxwey" id="1hKvMRdv3OG" role="3MwsjC">
-                <ref role="3Mxwex" node="1hKvMRdv3EH" resolve="build.number" />
-              </node>
-            </node>
-          </node>
-          <node concept="1688n2" id="1hKvMRdv3OH" role="28jJR8">
-            <property role="1688n3" value="\$path\.selector\$" />
-            <property role="1688n6" value="g" />
-            <node concept="NbPM2" id="1hKvMRdv3OI" role="1688n0">
-              <node concept="3Mxwew" id="1hKvMRdv3OJ" role="3MwsjC">
-                <property role="3MwjfP" value="verbal1.0" />
-              </node>
-            </node>
-          </node>
-          <node concept="3co7Ac" id="1hKvMRdv3OK" role="28jJR8">
-            <property role="3co7Am" value="3D3G23Q8WAM/crlf" />
-            <property role="3cpA_W" value="true" />
-          </node>
-          <node concept="55IIr" id="1hKvMRdv3OL" role="28jJRO">
-            <node concept="2Ry0Ak" id="1hKvMRdv3K_" role="iGT6I">
-              <property role="2Ry0Am" value="solutions" />
-              <node concept="2Ry0Ak" id="1hKvMRdv3KA" role="2Ry0An">
-                <property role="2Ry0Am" value="VeRBAL.build" />
-                <node concept="2Ry0Ak" id="1hKvMRdv3KB" role="2Ry0An">
-                  <property role="2Ry0Am" value="source_gen" />
-                  <node concept="2Ry0Ak" id="1hKvMRdv3KC" role="2Ry0An">
-                    <property role="2Ry0Am" value="VeRBAL" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3KD" role="2Ry0An">
-                      <property role="2Ry0Am" value="build" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3KE" role="2Ry0An">
-                        <property role="2Ry0Am" value="product-info-windows-amd64.json" />
-                      </node>
-                    </node>
-                  </node>
-                </node>
-              </node>
-            </node>
           </node>
         </node>
       </node>
@@ -2615,10 +2744,7 @@
           </node>
           <node concept="3_J27D" id="1hKvMRdv3RM" role="Nbhlr">
             <node concept="3Mxwew" id="1hKvMRdv3RN" role="3MwsjC">
-              <property role="3MwjfP" value="VeRBAL " />
-            </node>
-            <node concept="3Mxwey" id="1hKvMRdv3RO" role="3MwsjC">
-              <ref role="3Mxwex" node="1hKvMRdv3Kc" resolve="version" />
+              <property role="3MwjfP" value="VeRBAL" />
             </node>
             <node concept="3Mxwew" id="1hKvMRdv3RP" role="3MwsjC">
               <property role="3MwjfP" value=".app" />
@@ -3061,10 +3187,7 @@
           </node>
           <node concept="3_J27D" id="1hKvMRdv3Uk" role="Nbhlr">
             <node concept="3Mxwew" id="1hKvMRdv3Ul" role="3MwsjC">
-              <property role="3MwjfP" value="VeRBAL " />
-            </node>
-            <node concept="3Mxwey" id="1hKvMRdv3Um" role="3MwsjC">
-              <ref role="3Mxwex" node="1hKvMRdv3Kc" resolve="version" />
+              <property role="3MwjfP" value="VeRBAL" />
             </node>
             <node concept="3Mxwew" id="1hKvMRdv3Un" role="3MwsjC">
               <property role="3MwjfP" value=".app" />
