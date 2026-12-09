@@ -12,15 +12,15 @@
   <img src="https://img.shields.io/badge/JetBrains%20MPS-2025.1-000000?logo=jetbrains" alt="JetBrains MPS 2025.1">
   <img src="https://img.shields.io/badge/MPSExtensions-2025.1-63ac1b" alt="MPSExtensions 2025.1">
 
-## </p>
+</p>
 
-VeRBAL is a visual domain-specific language that lets domain experts specify behavioral requirements for automated driving, such as traffic rules, without writing formal logic by hand. Requirements are translated into formulas in [CMFTBL](https://github.com/tudo-aqua/stars) and into monitors for the [STARS](https://tudo-aqua.github.io/stars/) framework ([GitHub](https://github.com/tudo-aqua/stars)), which uses them to classify and validate recorded driving scenarios.
+VeRBAL is a visual domain-specific language that lets domain experts specify behavioral requirements for automated driving, such as traffic rules, without writing formal logic by hand. Requirements are translated into formulas in [CMFTBL](https://github.com/tudo-aqua/stars) and into monitors for the [STARS](https://tudo-aqua.github.io/stars/) framework[^1] ([GitHub](https://github.com/tudo-aqua/stars)), which uses them to classify and validate recorded driving scenarios.
 
 More about the project: [VeRBAL at AQUA, TU Dortmund](https://aqua.cs.tu-dortmund.de/research/projects/verbal/)
 
 ## 🛠️ Setup
 
-Requires [JetBrains MPS 2025.1](https://www.jetbrains.com/mps/download/previous.html) and [MPSExtensions](https://github.com/jetbrains/mps-extensions/releases) 2025.1. Everything else is included in the repository.
+Requires [JetBrains MPS 2025.1](https://www.jetbrains.com/mps/download/previous.html)[^2] and [MPSExtensions](https://github.com/jetbrains/mps-extensions/releases) 2025.1[^3]. Everything else is included in the repository.
 
 1. Install the latest MPS 2025.1.x. A clean installation is recommended.
 2. Clone this repository.
@@ -83,7 +83,7 @@ Compared to plain MPS, the standalone IDE:
 
 The `visualSandbox` solution contains example models.
 
-The monitors generated from these models are tested in [stars-verbal-experiments](https://github.com/tudo-aqua/stars-verbal-experiments). The reproduction package is archived on Zenodo: [10.5281/zenodo.23078635](https://doi.org/10.5281/zenodo.23078635).
+The monitors generated from these models are tested in [stars-verbal-experiments](https://github.com/tudo-aqua/stars-verbal-experiments). The reproduction package is archived on Zenodo: [10.5281/zenodo.23078635](https://doi.org/10.5281/zenodo.23078635)[^4].
 
 ## 📁 Repository Structure
 
@@ -106,8 +106,18 @@ The monitors generated from these models are tested in [stars-verbal-experiments
 
 ## 📄 License
 
-VeRBAL is licensed under the [Apache License 2.0](LICENSE). The TU Dortmund and AQUA logos are trademarks of TU Dortmund University and are not covered by this license.
+VeRBAL is licensed under the [Apache License, Version 2.0](LICENSE). The TU Dortmund and AQUA logos are trademarks of TU Dortmund University and are not covered by this license. Dependencies, especially MPS, MPSExtensions and the JetBrains Runtime bundled with the standalone IDE, use other licenses: see [NOTICE](NOTICE). The license texts are included in the distributions under `license/` and `jbr/legal/`.
 
-The standalone IDE bundles MPS, MPSExtensions (both Apache 2.0) and the JetBrains Runtime (GPL v2 with Classpath Exception). See [NOTICE](NOTICE); the license texts are included in the distributions under `license/` and `jbr/legal/`.
+[^1]:
+    Schallau, T., Mäckel, D., Naujokat, S., & Howar, F. (2024). STARS: A tool for measuring scenario coverage when testing autonomous robotic systems. In B. Sangchoolie, R. Adler, R. Hawkins, P. Schleiss, A. Arteconi, & A. Mancini (Eds.), _Dependable computing – EDCC 2024 workshops_ (pp. 62–70). Springer Nature Switzerland. https://doi.org/10.1007/978-3-031-56776-6_6
+
+[^2]:
+    JetBrains. (2025). _JetBrains MPS_ (Version 2025.1) [Computer software]. https://www.jetbrains.com/mps/
+
+[^3]:
+    MPS-extensions contributors. (2025). _MPS-extensions_ (Version 2025.1) [Computer software]. https://github.com/JetBrains/MPS-extensions
+
+[^4]:
+    Schmid, D., Pawlinorz, N., & Schallau, T. (2026). _Data from: From traffic rules to executable monitors: A visual DSL for specifying driving requirements_ [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23078635
 
 ---
