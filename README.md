@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./docs/verbal-banner.svg" alt="VeRBAL" width="100%">
+  <img src="./docs/VeRBAL_logo.svg" alt="VeRBAL logo" width="240">
 </p>
 
 <h1 align="center">VeRBAL: Vehicle Requirements Specification and Behavior Analysis Language</h1>
@@ -11,9 +11,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/JetBrains%20MPS-2025.1-000000?logo=jetbrains" alt="JetBrains MPS 2025.1">
   <img src="https://img.shields.io/badge/MPSExtensions-2025.1-63ac1b" alt="MPSExtensions 2025.1">
-  <a href="https://aqua.cs.tu-dortmund.de/research/projects/verbal/"><img src="https://img.shields.io/badge/TU%20Dortmund-AQUA-83b818" alt="TU Dortmund AQUA"></a>
-</p>
----
+
+## </p>
 
 VeRBAL is a visual domain-specific language that lets domain experts specify behavioral requirements for automated driving, such as traffic rules, without writing formal logic by hand. Requirements are translated into formulas in [CMFTBL](https://github.com/tudo-aqua/stars) and into monitors for the [STARS](https://tudo-aqua.github.io/stars/) framework ([GitHub](https://github.com/tudo-aqua/stars)), which uses them to classify and validate recorded driving scenarios.
 
@@ -90,7 +89,3 @@ The monitors generated from these models are tested in [stars-verbal-experiments
 - For the standalone build (downloaded by `src/build.sh`): [MPS 2025.1.1](https://download.jetbrains.com/mps/2025.1/MPS-2025.1.1.zip) (platform-independent) and [JetBrains Runtime](https://github.com/JetBrains/JetBrainsRuntime) 21.0.8
 
 ---
-
-<p align="center">
-  <img src="./docs/VeRBAL_logo.svg" alt="VeRBAL logo" width="240">
-</p>
