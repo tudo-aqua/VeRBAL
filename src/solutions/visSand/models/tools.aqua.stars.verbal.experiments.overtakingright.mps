@@ -354,15 +354,15 @@
           <ref role="2YAgWb" to="lrpp:7N3uKgoMQtF" resolve="Tick" />
         </node>
       </node>
-      <node concept="2YyI2p" id="fuz_OwvhQ0" role="2$78S3">
-        <property role="TrG5h" value="utku" />
-        <node concept="2YAgXb" id="fuz_OwvhQa" role="2YDC02">
-          <ref role="2YAgWb" to="lrpp:7N3uKgoMQvO" resolve="Car" />
-        </node>
-      </node>
       <node concept="2YyI2p" id="fuz_OwvhT4" role="2$78S3">
         <property role="TrG5h" value="ego" />
         <node concept="2YAgXb" id="fuz_OwvhTa" role="2YDC02">
+          <ref role="2YAgWb" to="lrpp:7N3uKgoMQvO" resolve="Car" />
+        </node>
+      </node>
+      <node concept="2YyI2p" id="fuz_OwvhQ0" role="2$78S3">
+        <property role="TrG5h" value="utku" />
+        <node concept="2YAgXb" id="fuz_OwvhQa" role="2YDC02">
           <ref role="2YAgWb" to="lrpp:7N3uKgoMQvO" resolve="Car" />
         </node>
       </node>
@@ -461,6 +461,18 @@
         <property role="TrG5h" value="red/orange" />
         <property role="3fjIaw" value="2aIImjHSbor/undefined" />
         <property role="3fjIlr" value="utku,|ego," />
+      </node>
+      <node concept="2YyI2p" id="1hKvMRcsNbz" role="2$78S3">
+        <property role="TrG5h" value="ego" />
+        <node concept="2YAgXb" id="1hKvMRcsNb$" role="2YDC02">
+          <ref role="2YAgWb" to="lrpp:7N3uKgoMQvO" resolve="Car" />
+        </node>
+      </node>
+      <node concept="2YyI2p" id="1hKvMRcsNb_" role="2$78S3">
+        <property role="TrG5h" value="utku" />
+        <node concept="2YAgXb" id="1hKvMRcsNbA" role="2YDC02">
+          <ref role="2YAgWb" to="lrpp:7N3uKgoMQvO" resolve="Car" />
+        </node>
       </node>
     </node>
     <node concept="3KYrAx" id="fuz_OwvhOi" role="1$fl7T">
@@ -633,6 +645,18 @@
         <property role="3fjIaw" value="2aIImjHSbor/undefined" />
         <property role="3fjIlr" value="utku,|ego," />
       </node>
+      <node concept="2YyI2p" id="1hKvMRcsNcF" role="2$78S3">
+        <property role="TrG5h" value="ego" />
+        <node concept="2YAgXb" id="1hKvMRcsNcG" role="2YDC02">
+          <ref role="2YAgWb" to="lrpp:7N3uKgoMQvO" resolve="Car" />
+        </node>
+      </node>
+      <node concept="2YyI2p" id="1hKvMRcsNcH" role="2$78S3">
+        <property role="TrG5h" value="utku" />
+        <node concept="2YAgXb" id="1hKvMRcsNcI" role="2YDC02">
+          <ref role="2YAgWb" to="lrpp:7N3uKgoMQvO" resolve="Car" />
+        </node>
+      </node>
     </node>
     <node concept="3KYrAx" id="fuz_OwvhMS" role="1$fl7T">
       <ref role="3KYrAw" node="fuz_OwvhLv" resolve="Start" />
@@ -662,6 +686,18 @@
         <property role="TrG5h" value="red/orange" />
         <property role="3fjIaw" value="2aIImjHSbor/undefined" />
         <property role="3fjIlr" value="utku,|ego," />
+      </node>
+      <node concept="2YyI2p" id="1hKvMRcsNcJ" role="2$78S3">
+        <property role="TrG5h" value="ego" />
+        <node concept="2YAgXb" id="1hKvMRcsNcK" role="2YDC02">
+          <ref role="2YAgWb" to="lrpp:7N3uKgoMQvO" resolve="Car" />
+        </node>
+      </node>
+      <node concept="2YyI2p" id="1hKvMRcsNcL" role="2$78S3">
+        <property role="TrG5h" value="utku" />
+        <node concept="2YAgXb" id="1hKvMRcsNcM" role="2YDC02">
+          <ref role="2YAgWb" to="lrpp:7N3uKgoMQvO" resolve="Car" />
+        </node>
       </node>
     </node>
     <node concept="3KYrAx" id="fuz_OwvhNg" role="1$fl7T">

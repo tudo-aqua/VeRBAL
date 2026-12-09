@@ -425,15 +425,15 @@
           <ref role="2YAgWb" to="lrpp:7N3uKgoMQtF" resolve="Tick" />
         </node>
       </node>
-      <node concept="2YyI2p" id="fuz_OwvhAa" role="2$78S3">
-        <property role="TrG5h" value="ego" />
-        <node concept="2YAgXb" id="fuz_OwvhAb" role="2YDC02">
+      <node concept="2YyI2p" id="fuz_OwvhCc" role="2$78S3">
+        <property role="TrG5h" value="Utku" />
+        <node concept="2YAgXb" id="fuz_OwvhCi" role="2YDC02">
           <ref role="2YAgWb" to="lrpp:7N3uKgoMQvO" resolve="Car" />
         </node>
       </node>
-      <node concept="2YyI2p" id="fuz_OwvhCc" role="2$78S3">
-        <property role="TrG5h" value="utku" />
-        <node concept="2YAgXb" id="fuz_OwvhCi" role="2YDC02">
+      <node concept="2YyI2p" id="fuz_OwvhAa" role="2$78S3">
+        <property role="TrG5h" value="ego" />
+        <node concept="2YAgXb" id="fuz_OwvhAb" role="2YDC02">
           <ref role="2YAgWb" to="lrpp:7N3uKgoMQvO" resolve="Car" />
         </node>
       </node>
@@ -469,7 +469,7 @@
             <ref role="1ilqUB" to="lrpp:1aGVDPGI7FJ" resolve="effVelocityInKmPH" />
           </node>
           <node concept="2FpCWG" id="fuz_OwvhCI" role="1iiXEG">
-            <ref role="2FpCZu" node="fuz_OwvhCc" resolve="utku" />
+            <ref role="2FpCZu" node="fuz_OwvhCc" resolve="Utku" />
           </node>
         </node>
       </node>

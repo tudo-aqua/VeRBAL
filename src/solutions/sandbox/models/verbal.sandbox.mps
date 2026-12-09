@@ -135,6 +135,7 @@
         <property id="6720495385597071503" name="bounds_width" index="gqqTX" />
         <property id="6720495385597071501" name="bounds_x" index="gqqTZ" />
         <property id="4583510071007917016" name="portTransform" index="TgtnS" />
+        <child id="738815095926774816" name="portLayouts" index="1pap1a" />
       </concept>
       <concept id="2319506556913310852" name="de.itemis.mps.editor.diagram.layout.structure.Layout_Connection" flags="ng" index="2VclpC">
         <child id="2319506556913311101" name="anchors" index="2Vcluh" />
@@ -150,6 +151,10 @@
       <concept id="8963411245960991903" name="de.itemis.mps.editor.diagram.layout.structure.LayoutMapEntry" flags="ng" index="37mRIm">
         <property id="8963411245960998400" name="key" index="37mO49" />
         <child id="8963411245960998404" name="value" index="37mO4d" />
+      </concept>
+      <concept id="738815095926749345" name="de.itemis.mps.editor.diagram.layout.structure.Layout_Port" flags="ng" index="1pa3jb">
+        <property id="7964702570467115501" name="ordinal" index="2gRgW$" />
+        <property id="738815095926749379" name="portName" index="1pa3iD" />
       </concept>
       <concept id="4767615435799372731" name="de.itemis.mps.editor.diagram.layout.structure.Layout_EdgeLabel" flags="ng" index="3ul5H1">
         <property id="4767615435799372759" name="type" index="3ul5GH" />
@@ -363,21 +368,29 @@
       <node concept="37mRIm" id="1hKvMR6kDuH" role="37mRID">
         <property role="37mO49" value="1472816912727709610" />
         <node concept="gqqVs" id="1hKvMR6kDuF" role="37mO4d">
-          <property role="gqqTZ" value="39.0" />
-          <property role="gqqTW" value="23.0" />
-          <property role="gqqTX" value="166.0" />
-          <property role="gqqTy" value="153.0" />
+          <property role="gqqTZ" value="12.0" />
+          <property role="gqqTW" value="75.0" />
+          <property role="gqqTX" value="164.0" />
+          <property role="gqqTy" value="151.0" />
           <property role="TgtnS" value="1.0;0.0;0.0;1.0;0.0;0.0" />
+          <node concept="1pa3jb" id="1hKvMRci73g" role="1pap1a">
+            <property role="1pa3iD" value="" />
+            <property role="2gRgW$" value="1604144410" />
+          </node>
         </node>
       </node>
       <node concept="37mRIm" id="1hKvMR6kDxt" role="37mRID">
         <property role="37mO49" value="1472816912727709679" />
         <node concept="gqqVs" id="1hKvMR6kDxs" role="37mO4d">
-          <property role="gqqTZ" value="322.0" />
-          <property role="gqqTW" value="23.0" />
-          <property role="gqqTX" value="212.0" />
-          <property role="gqqTy" value="279.0" />
+          <property role="gqqTZ" value="264.0" />
+          <property role="gqqTW" value="12.0" />
+          <property role="gqqTX" value="210.0" />
+          <property role="gqqTy" value="277.0" />
           <property role="TgtnS" value="1.0;0.0;0.0;1.0;0.0;0.0" />
+          <node concept="1pa3jb" id="1hKvMRci73h" role="1pap1a">
+            <property role="1pa3iD" value="" />
+            <property role="2gRgW$" value="1605547914" />
+          </node>
         </node>
       </node>
       <node concept="37mRIm" id="1hKvMR6kDyV" role="37mRID">
@@ -387,8 +400,8 @@
             <property role="3ul5GH" value="label" />
             <node concept="3wpmZ1" id="1hKvMR6kDyX" role="3ul5Gz">
               <node concept="2VclrF" id="1hKvMR6kDyY" role="3wpmZR">
-                <property role="2Vclpx" value="242.0" />
-                <property role="2Vclpz" value="116.75" />
+                <property role="2Vclpx" value="200.0" />
+                <property role="2Vclpz" value="119.5" />
               </node>
               <node concept="2VclrF" id="1hKvMR6kDyZ" role="3wpmZP">
                 <property role="2Vclpx" value="0.0" />
@@ -435,8 +448,8 @@
             <property role="3ul5GH" value="label" />
             <node concept="3wpmZ1" id="1hKvMR6kD_C" role="3ul5Gz">
               <node concept="2VclrF" id="1hKvMR6kD_D" role="3wpmZR">
-                <property role="2Vclpx" value="258.0" />
-                <property role="2Vclpz" value="315.5" />
+                <property role="2Vclpx" value="196.0" />
+                <property role="2Vclpz" value="332.0" />
               </node>
               <node concept="2VclrF" id="1hKvMR6kD_E" role="3wpmZP">
                 <property role="2Vclpx" value="0.0" />
@@ -445,12 +458,12 @@
             </node>
           </node>
           <node concept="2VclrF" id="1hKvMR6kD_F" role="2Vcluh">
-            <property role="2Vclpx" value="122.0" />
-            <property role="2Vclpz" value="288.17983829094555" />
+            <property role="2Vclpx" value="95.0" />
+            <property role="2Vclpz" value="321.0" />
           </node>
           <node concept="2VclrF" id="1hKvMR6kD_G" role="2Vcluh">
-            <property role="2Vclpx" value="405.0" />
-            <property role="2Vclpz" value="288.17983829094555" />
+            <property role="2Vclpx" value="370.0" />
+            <property role="2Vclpz" value="321.0" />
           </node>
         </node>
       </node>
@@ -487,11 +500,15 @@
       <node concept="37mRIm" id="1hKvMR7Xu0h" role="37mRID">
         <property role="37mO49" value="1472816912755187682" />
         <node concept="gqqVs" id="1hKvMR7Xu0g" role="37mO4d">
-          <property role="gqqTZ" value="677.0" />
-          <property role="gqqTW" value="23.0" />
-          <property role="gqqTX" value="166.0" />
-          <property role="gqqTy" value="283.0" />
+          <property role="gqqTZ" value="554.0" />
+          <property role="gqqTW" value="42.5" />
+          <property role="gqqTX" value="164.0" />
+          <property role="gqqTy" value="216.0" />
           <property role="TgtnS" value="1.0;0.0;0.0;1.0;0.0;0.0" />
+          <node concept="1pa3jb" id="1hKvMRci73i" role="1pap1a">
+            <property role="1pa3iD" value="" />
+            <property role="2gRgW$" value="1372701826" />
+          </node>
         </node>
       </node>
       <node concept="37mRIm" id="1hKvMR7Xu3l" role="37mRID">
@@ -501,8 +518,8 @@
             <property role="3ul5GH" value="label" />
             <node concept="3wpmZ1" id="1hKvMR7Xu3n" role="3ul5Gz">
               <node concept="2VclrF" id="1hKvMR7Xu3o" role="3wpmZR">
-                <property role="2Vclpx" value="582.5" />
-                <property role="2Vclpz" value="132.0" />
+                <property role="2Vclpx" value="494.0" />
+                <property role="2Vclpz" value="162.5" />
               </node>
               <node concept="2VclrF" id="1hKvMR7Xu3p" role="3wpmZP">
                 <property role="2Vclpx" value="0.0" />
@@ -515,11 +532,15 @@
       <node concept="37mRIm" id="1hKvMRb1iD3" role="37mRID">
         <property role="37mO49" value="1472816912806521367" />
         <node concept="gqqVs" id="1hKvMRb1iD2" role="37mO4d">
-          <property role="gqqTZ" value="919.0" />
-          <property role="gqqTW" value="66.0" />
-          <property role="gqqTX" value="244.0" />
-          <property role="gqqTy" value="239.0" />
+          <property role="gqqTZ" value="798.0" />
+          <property role="gqqTW" value="42.5" />
+          <property role="gqqTX" value="242.0" />
+          <property role="gqqTy" value="216.0" />
           <property role="TgtnS" value="1.0;0.0;0.0;1.0;0.0;0.0" />
+          <node concept="1pa3jb" id="1hKvMRci73j" role="1pap1a">
+            <property role="1pa3iD" value="" />
+            <property role="2gRgW$" value="1529837211" />
+          </node>
         </node>
       </node>
       <node concept="37mRIm" id="1hKvMRb1iPu" role="37mRID">
@@ -529,8 +550,8 @@
             <property role="3ul5GH" value="label" />
             <node concept="3wpmZ1" id="1hKvMRb1iPw" role="3ul5Gz">
               <node concept="2VclrF" id="1hKvMRb1iPx" role="3wpmZR">
-                <property role="2Vclpx" value="881.0" />
-                <property role="2Vclpz" value="175.0" />
+                <property role="2Vclpx" value="738.0" />
+                <property role="2Vclpz" value="162.5" />
               </node>
               <node concept="2VclrF" id="1hKvMRb1iPy" role="3wpmZP">
                 <property role="2Vclpx" value="0.0" />
