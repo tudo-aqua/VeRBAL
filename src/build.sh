@@ -10,6 +10,8 @@
 #   - generic MPS distribution  -> lib/mps-generic
 #   - JetBrains Runtime per OS  -> lib/jbr/<platform>
 #
+# Also compiles the VeRBAL IDE Support plugin (plugins/verbal.ide) into build/plugins.
+#
 # Output: build/artifacts/VeRBALDistribution/
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -77,6 +79,7 @@ ant() {
     -Dmps_home="$MPS_HOME" "$@"
 }
 
+ant -f plugins/verbal.ide/build.xml build
 ant -f build.xml clean build
 ant -f buildDistribution.xml clean build
 

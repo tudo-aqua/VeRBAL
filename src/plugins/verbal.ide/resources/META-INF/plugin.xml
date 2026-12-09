@@ -1,0 +1,29 @@
+<idea-plugin>
+  <id>tools.aqua.verbal.ide</id>
+  <name>VeRBAL IDE Support</name>
+  <version>1.0</version>
+  <vendor url="https://aqua.cs.tu-dortmund.de/research/projects/verbal/">TU Dortmund AQUA</vendor>
+  <description>Onboarding for the VeRBAL standalone IDE: VeRBAL pane, examples browser and welcome hint.</description>
+
+  <depends>com.intellij.modules.platform</depends>
+  <depends>jetbrains.mps.core</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <notificationGroup id="VeRBAL" displayType="BALLOON"/>
+    <postStartupActivity implementation="tools.aqua.verbal.ide.ToolWindowSetup"/>
+    <postStartupActivity implementation="tools.aqua.verbal.ide.ExamplesNotifier"/>
+    <toolWindow id="VeRBAL" anchor="right" icon="/icons/verbalToolWindow.svg"
+                factoryClass="tools.aqua.verbal.ide.VerbalToolWindowFactory"/>
+  </extensions>
+
+  <actions>
+    <group id="VeRBAL.HelpGroup">
+      <separator/>
+      <action id="VeRBAL.ShowPane" class="tools.aqua.verbal.ide.ShowVerbalPaneAction"
+              text="VeRBAL Overview" description="Open the VeRBAL pane with examples, help and links"/>
+      <action id="VeRBAL.OpenExample" class="tools.aqua.verbal.ide.OpenExampleAction"
+              text="VeRBAL Examples..." description="Open one of the bundled VeRBAL examples"/>
+      <add-to-group group-id="HelpMenu" anchor="last"/>
+    </group>
+  </actions>
+</idea-plugin>

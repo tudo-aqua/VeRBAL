@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Builds the small IntelliJ plugin "VeRBAL IDE Support" (VeRBAL pane, examples browser, welcome hint).
+     The tool window icon is taken from the branding in icons/ (verbal-v.svg).
+     Output: build/plugins/verbal-ide/lib/verbal-ide.jar, picked up by the VeRBAL standalone build.
+     Called from src/build.sh with -Dmps_home=... -->
+<project name="verbal-ide" default="build" basedir="../..">
+  <property name="out" location="build/verbal-ide" />
+
+  <target name="build">
+    <delete dir="${out}" />
+    <mkdir dir="${out}/classes" />
+    <javac srcdir="plugins/verbal.ide/src" destdir="${out}/classes" release="21"
+           includeantruntime="false" encoding="UTF-8" debug="true">
+      <classpath>
+        <fileset dir="${mps_home}/lib" includes="*.jar" />
+      </classpath>
+    </javac>
+    <jar destfile="build/plugins/verbal-ide/lib/verbal-ide.jar">
+      <fileset dir="${out}/classes" />
+      <fileset dir="plugins/verbal.ide/resources" />
+      <zipfileset file="icons/verbal-v.svg" fullpath="icons/verbalToolWindow.svg" />
+      <zipfileset file="icons/verbal-v_dark.svg" fullpath="icons/verbalToolWindow_dark.svg" />
+    </jar>
+  </target>
+</project>

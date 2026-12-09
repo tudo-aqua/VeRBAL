@@ -32,3 +32,6 @@ src/cell-screenshots
 
 # Standalone build output
 src/build/
+
+# generated branding output (installed copies live in src/icons/ and docs/)
+docs/branding/out/

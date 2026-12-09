@@ -167,6 +167,10 @@
       </concept>
     </language>
     <language id="0cf935df-4699-4e9c-a132-fa109541cba3" name="jetbrains.mps.build.mps">
+      <concept id="8174907532631605600" name="jetbrains.mps.build.mps.structure.BuildMps_TipsDir" flags="ng" index="3jnLDQ">
+        <child id="5102190059026414892" name="path" index="U0IfZ" />
+      </concept>
+      <concept id="3189788309731840247" name="jetbrains.mps.build.mps.structure.BuildMps_Solution" flags="ng" index="1E1JtA" />
       <concept id="322010710375794190" name="jetbrains.mps.build.mps.structure.BuildMps_DevKit" flags="ng" index="3LEwk6">
         <child id="322010710375832962" name="exports" index="3LEDUa" />
       </concept>
@@ -514,7 +518,13 @@
     </node>
     <node concept="3jsGME" id="1hKvMRdv3Hn" role="3989C9">
       <property role="TrG5h" value="mps-tips" />
-      <node concept="3jmSaf" id="1hKvMRdv3Ho" role="3jmSa1" />
+      <node concept="3jnLDQ" id="vbxTipsDir" role="3jmSa1">
+        <node concept="55IIr" id="vbxTipsDirP" role="U0IfZ">
+          <node concept="2Ry0Ak" id="vbxTipsDirA" role="iGT6I">
+            <property role="2Ry0Am" value="tips" />
+          </node>
+        </node>
+      </node>
     </node>
     <node concept="1l3spV" id="1hKvMRdv3Hp" role="1l3spN">
       <node concept="3_I8Xc" id="1hKvMRdv3H_" role="39821P">
@@ -619,9 +629,32 @@
           <node concept="1zDrgl" id="1hKvMRdv3HZ" role="39821P">
             <ref role="1zDrgn" node="1hKvMRdv3F0" resolve="VeRBAL 1.0" />
           </node>
+          <node concept="28jJK3" id="vbxSplash2x" role="39821P">
+            <node concept="55IIr" id="vbxSplash2xP" role="28jJRO">
+              <node concept="2Ry0Ak" id="vbxSplash2xA" role="iGT6I">
+                <property role="2Ry0Am" value="icons" />
+                <node concept="2Ry0Ak" id="vbxSplash2xB" role="2Ry0An">
+                  <property role="2Ry0Am" value="splash@2x.png" />
+                </node>
+              </node>
+            </node>
+          </node>
         </node>
       </node>
       <node concept="398223" id="1hKvMRdv3I0" role="39821P">
+        <node concept="28u9K_" id="vbxIdeCmt" role="39821P">
+          <property role="28hIV_" value="VeRBAL IDE Support plugin, compiled by build.sh (plugins/verbal.ide)" />
+        </node>
+        <node concept="2HvfSZ" id="vbxIdeFiles" role="39821P">
+          <node concept="55IIr" id="vbxIdeFilesP" role="2HvfZ0">
+            <node concept="2Ry0Ak" id="vbxIdeFilesA" role="iGT6I">
+              <property role="2Ry0Am" value="build" />
+              <node concept="2Ry0Ak" id="vbxIdeFilesB" role="2Ry0An">
+                <property role="2Ry0Am" value="plugins" />
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="2HvfSZ" id="vbxFiles01" role="39821P">
           <node concept="3LWZYq" id="bxFiles01x0" role="2HvfZ1">
             <property role="3LWZYl" value="mps-samples/**" />
@@ -1081,6 +1114,22 @@
         </node>
         <node concept="3LEDTy" id="vbxDevKitE3" role="3LEDUa">
           <ref role="3LEDTV" to="90a9:56Tfdun3uan" resolve="de.itemis.mps.editor.diagram.layout" />
+        </node>
+      </node>
+      <node concept="1E1JtA" id="vbxExamples0" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="TrG5h" value="verbal.examples" />
+        <property role="3LESm3" value="1acdfc61-cd95-4efc-9479-9885fda63908" />
+        <node concept="55IIr" id="vbxExamplesP" role="3LF7KH">
+          <node concept="2Ry0Ak" id="vbxExamplesA" role="iGT6I">
+            <property role="2Ry0Am" value="solutions" />
+            <node concept="2Ry0Ak" id="vbxExamplesB" role="2Ry0An">
+              <property role="2Ry0Am" value="verbal.examples" />
+              <node concept="2Ry0Ak" id="vbxExamplesC" role="2Ry0An">
+                <property role="2Ry0Am" value="verbal.examples.msd" />
+              </node>
+            </node>
+          </node>
         </node>
       </node>
       <node concept="1E1JtD" id="1hKvMRdv3Gf" role="2G$12L">
@@ -1739,7 +1788,7 @@
             <property role="3MwjfP" value="-" />
           </node>
           <node concept="3Mxwey" id="1hKvMRdv3Mv" role="3MwsjC">
-            <ref role="3Mxwex" node="1hKvMRdv3EH" resolve="build.number" />
+            <ref role="3Mxwex" node="1hKvMRdv3Kc" resolve="version" />
           </node>
           <node concept="3Mxwew" id="1hKvMRdv3Mw" role="3MwsjC">
             <property role="3MwjfP" value=".tar.gz" />
@@ -2049,7 +2098,7 @@
             <property role="3MwjfP" value="-" />
           </node>
           <node concept="3Mxwey" id="1hKvMRdv3Ox" role="3MwsjC">
-            <ref role="3Mxwex" node="1hKvMRdv3EH" resolve="build.number" />
+            <ref role="3Mxwex" node="1hKvMRdv3Kc" resolve="version" />
           </node>
           <node concept="3Mxwew" id="1hKvMRdv3Oy" role="3MwsjC">
             <property role="3MwjfP" value=".win.zip" />
@@ -2126,7 +2175,7 @@
             <property role="3MwjfP" value="-" />
           </node>
           <node concept="3Mxwey" id="1hKvMRdv3Qi" role="3MwsjC">
-            <ref role="3Mxwex" node="1hKvMRdv3EH" resolve="build.number" />
+            <ref role="3Mxwex" node="1hKvMRdv3Kc" resolve="version" />
           </node>
           <node concept="3Mxwew" id="1hKvMRdv3Qj" role="3MwsjC">
             <property role="3MwjfP" value=".macos.zip" />
@@ -2180,9 +2229,6 @@
               <node concept="3_I8Xc" id="1hKvMRdv3Qt" role="39821P">
                 <ref role="3_I8Xa" node="1hKvMRdv3Im" />
               </node>
-              <node concept="28u9K_" id="1hKvMRdv3Qu" role="39821P">
-                <property role="28hIV_" value="TODO: replace with product icon" />
-              </node>
               <node concept="28jJK3" id="1hKvMRdv3Qv" role="39821P">
                 <node concept="2$gBol" id="1hKvMRdv3Qw" role="28jJR8">
                   <property role="2$htvj" value="*" />
@@ -2192,21 +2238,11 @@
                     </node>
                   </node>
                 </node>
-                <node concept="398BVA" id="1hKvMRdv3OS" role="28jJRO">
-                  <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
-                  <node concept="2Ry0Ak" id="1hKvMRdv3OT" role="iGT6I">
-                    <property role="2Ry0Am" value="bin" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3OU" role="2Ry0An">
-                      <property role="2Ry0Am" value="mac" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3OV" role="2Ry0An">
-                        <property role="2Ry0Am" value="Contents" />
-                        <node concept="2Ry0Ak" id="1hKvMRdv3OW" role="2Ry0An">
-                          <property role="2Ry0Am" value="Resources" />
-                          <node concept="2Ry0Ak" id="1hKvMRdv3OX" role="2Ry0An">
-                            <property role="2Ry0Am" value="mps.icns" />
-                          </node>
-                        </node>
-                      </node>
+                <node concept="55IIr" id="1hKvMRdv3OS" role="28jJRO">
+                  <node concept="2Ry0Ak" id="1hKvMRdv3OSa" role="iGT6I">
+                    <property role="2Ry0Am" value="icons" />
+                    <node concept="2Ry0Ak" id="1hKvMRdv3OSb" role="2Ry0An">
+                      <property role="2Ry0Am" value="verbal.icns" />
                     </node>
                   </node>
                 </node>
@@ -2639,9 +2675,6 @@
               <node concept="3_I8Xc" id="1hKvMRdv3S5" role="39821P">
                 <ref role="3_I8Xa" node="1hKvMRdv3Im" />
               </node>
-              <node concept="28u9K_" id="1hKvMRdv3S6" role="39821P">
-                <property role="28hIV_" value="TODO: replace with product icon" />
-              </node>
               <node concept="28jJK3" id="1hKvMRdv3S7" role="39821P">
                 <node concept="2$gBol" id="1hKvMRdv3S8" role="28jJR8">
                   <property role="2$htvj" value="*" />
@@ -2651,21 +2684,11 @@
                     </node>
                   </node>
                 </node>
-                <node concept="398BVA" id="1hKvMRdv3Sb" role="28jJRO">
-                  <ref role="398BVh" node="1hKvMRdv3Kb" resolve="mps_home" />
-                  <node concept="2Ry0Ak" id="1hKvMRdv3Sc" role="iGT6I">
-                    <property role="2Ry0Am" value="bin" />
-                    <node concept="2Ry0Ak" id="1hKvMRdv3Sd" role="2Ry0An">
-                      <property role="2Ry0Am" value="mac" />
-                      <node concept="2Ry0Ak" id="1hKvMRdv3Se" role="2Ry0An">
-                        <property role="2Ry0Am" value="Contents" />
-                        <node concept="2Ry0Ak" id="1hKvMRdv3Sf" role="2Ry0An">
-                          <property role="2Ry0Am" value="Resources" />
-                          <node concept="2Ry0Ak" id="1hKvMRdv3Sg" role="2Ry0An">
-                            <property role="2Ry0Am" value="mps.icns" />
-                          </node>
-                        </node>
-                      </node>
+                <node concept="55IIr" id="1hKvMRdv3Sb" role="28jJRO">
+                  <node concept="2Ry0Ak" id="1hKvMRdv3Sba" role="iGT6I">
+                    <property role="2Ry0Am" value="icons" />
+                    <node concept="2Ry0Ak" id="1hKvMRdv3Sbb" role="2Ry0An">
+                      <property role="2Ry0Am" value="verbal.icns" />
                     </node>
                   </node>
                 </node>
@@ -3056,7 +3079,7 @@
             <property role="3MwjfP" value="-" />
           </node>
           <node concept="3Mxwey" id="1hKvMRdv3Ur" role="3MwsjC">
-            <ref role="3Mxwex" node="1hKvMRdv3EH" resolve="build.number" />
+            <ref role="3Mxwex" node="1hKvMRdv3Kc" resolve="version" />
           </node>
           <node concept="3Mxwew" id="1hKvMRdv3Us" role="3MwsjC">
             <property role="3MwjfP" value="-macos-aarch64.zip" />

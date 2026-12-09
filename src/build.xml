@@ -117,9 +117,13 @@
       <fileset file="${basedir}/icons/verbal_16.svg" />
       <fileset file="${basedir}/icons/logo.png" />
       <fileset file="${basedir}/icons/splash.png" />
+      <fileset file="${basedir}/icons/splash@2x.png" />
       <fileset dir="${build.tmp}/default/branding.jar" />
     </jar>
     <mkdir dir="${build.layout}/plugins" />
+    <copy todir="${build.layout}/plugins">
+      <fileset dir="${basedir}/build/plugins" />
+    </copy>
     <copy todir="${build.layout}/plugins">
       <fileset dir="${mps_home}/plugins">
         <exclude name="mps-samples/**" />
@@ -570,6 +574,36 @@
     <jar destfile="${build.layout}/plugins/VeRBAL/languages/VeRBAL/verbal.devkit.jar" duplicate="preserve">
       <zipfileset file="${basedir}/devkits/verbal.devkit/verbal.devkit" prefix="module" />
       <fileset dir="${build.tmp}/default/verbal.devkit.jar" />
+    </jar>
+    <mkdir dir="${build.tmp}/default/verbal.examples.jar" />
+    <mkdir dir="${build.tmp}/default/verbal.examples.jar/META-INF" />
+    <echoxml file="${build.tmp}/default/verbal.examples.jar/META-INF/module.xml">
+      <module namespace="verbal.examples" type="solution" uuid="1acdfc61-cd95-4efc-9479-9885fda63908">
+        <dependencies />
+        <uses>
+          <language id="l:8ca79d43-eb45-4791-bdd4-0d6130ff895b:de.itemis.mps.editor.diagram.layout" />
+          <language id="l:6eca1865-4149-4511-8fd3-38dbc88d137c:verbal.kotlin" />
+          <language id="l:768330db-b21e-4570-9afc-257269acce67:verbal.visual" />
+        </uses>
+        <sources jar="verbal.examples-src.jar" descriptor="verbal.examples.msd" />
+      </module>
+    </echoxml>
+    <jar destfile="${build.layout}/plugins/VeRBAL/languages/VeRBAL/verbal.examples.jar" duplicate="preserve">
+      <fileset dir="${basedir}/solutions/verbal.examples/source_gen" includes="**/trace.info, **/exports, **/*.mps, **/checkpoints" />
+      <fileset dir="${build.tmp}/default/verbal.examples.jar" />
+    </jar>
+    <copyModels todir="${build.tmp}/customProcessors/copyModels/solutions-verbal.examples-models">
+      <fileset dir="${basedir}/solutions/verbal.examples/models" includes="**/*.mps, **/*.mpsr, **/.model" />
+    </copyModels>
+    <jar destfile="${build.layout}/plugins/VeRBAL/languages/VeRBAL/verbal.examples-src.jar" duplicate="preserve">
+      <fileset dir="${basedir}/solutions/verbal.examples/source_gen">
+        <exclude name="**/trace.info" />
+        <exclude name="**/exports" />
+        <exclude name="**/checkpoints" />
+        <exclude name="**/*.mps" />
+      </fileset>
+      <zipfileset file="${basedir}/solutions/verbal.examples/verbal.examples.msd" prefix="module" />
+      <zipfileset dir="${build.tmp}/customProcessors/copyModels/solutions-verbal.examples-models" prefix="module/models" />
     </jar>
     <mkdir dir="${build.tmp}/default/verbal.util.jar" />
     <mkdir dir="${build.tmp}/default/verbal.util.jar/META-INF" />
@@ -1287,7 +1321,9 @@
         <module file="${basedir}/languages/verbal.generator.tex/verbal.generator.tex.mpl" />
         <module file="${basedir}/languages/verbal.visual/verbal.visual.mpl" />
       </chunk>
-      <chunk />
+      <chunk>
+        <module file="${basedir}/solutions/verbal.examples/verbal.examples.msd" />
+      </chunk>
       <jvmargs>
         <arg value="-ea" />
         <arg value="-Xmx512m" />
@@ -2050,17 +2086,17 @@
     <delete dir="${basedir}/languages/verbal.generator.tex/source_gen" />
     <delete dir="${basedir}/languages/verbal/kotlin_source/source_gen" />
     <delete dir="${basedir}/languages/verbal.visual/source_gen" />
+    <delete dir="${basedir}/solutions/verbal.examples/source_gen" />
     <delete dir="${basedir}/languages/verbal.generator.tex/generator/source_gen" />
   </target>
   
   <target name="collect-tips-mps-tips">
     <mkdir dir="${build.tmp}/out/mps-tips/mps-tips/tips/css" />
     <mkdir dir="${build.tmp}/out/mps-tips/mps-tips/tips/images" />
-    <unjar src="${mps_home}/lib/mps-tips.jar" dest="${build.tmp}/out/mps-tips/mps-tips">
-      <patternset>
-        <include name="tips/**" />
-      </patternset>
-    </unjar>
+    <mkdir dir="${build.tmp}/out/mps-tips/mps-tips/tips" />
+    <copy todir="${build.tmp}/out/mps-tips/mps-tips/tips">
+      <fileset dir="${basedir}/tips" />
+    </copy>
     <mkdir dir="${build.tmp}/out/mps-tips/mps-tips/META-INF" />
     <fileset id="contents" includes="*.*" dir="${build.tmp}/out/mps-tips/mps-tips/tips" />
     <property name="mps-tips.prop.contents" refid="contents" />

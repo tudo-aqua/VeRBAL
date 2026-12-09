@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="./docs/VeRBAL_logo.svg" alt="VeRBAL Logo" width="240">
+  <img src="./docs/verbal-banner.svg" alt="VeRBAL" width="100%">
 </p>
 
-<h1 align="center">VeRBAL: A Visual DSL for Specifying Driving Requirements</h1>
+<h1 align="center">VeRBAL: Vehicle Requirements Specification and Behavior Analysis Language</h1>
 
 <p align="center">
-  <b>Ve</b>hicle <b>R</b>equirements Specification and <b>B</b>ehavior <b>A</b>nalysis <b>L</b>anguage 🚗💬
+  A visual DSL for specifying driving requirements 🚗💬
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/JetBrains%20MPS-2025.1-000000?logo=jetbrains" alt="JetBrains MPS 2025.1">
   <img src="https://img.shields.io/badge/MPSExtensions-2025.1-63ac1b" alt="MPSExtensions 2025.1">
+  <a href="https://aqua.cs.tu-dortmund.de/research/projects/verbal/"><img src="https://img.shields.io/badge/TU%20Dortmund-AQUA-83b818" alt="TU Dortmund AQUA"></a>
 </p>
-
 ---
 
 VeRBAL is a visual domain-specific language that lets domain experts specify behavioral requirements for automated driving, such as traffic rules, without writing formal logic by hand. Requirements are translated into formulas in [CMFTBL](https://github.com/tudo-aqua/stars) and into monitors for the [STARS](https://tudo-aqua.github.io/stars/) framework ([GitHub](https://github.com/tudo-aqua/stars)), which uses them to classify and validate recorded driving scenarios.
@@ -40,7 +40,16 @@ VeRBAL can be built as a standalone IDE based on MPS, with its own branding and 
 
 1. Complete the setup above and make all VeRBAL languages in MPS.
 2. If you changed `VeRBAL.build`: right-click it and select _Rebuild Solution_ to regenerate the Ant scripts.
-3. Run the build script:
+3. If the version changed: update the branding version (major/minor) in `VeRBAL` and the `version` macro in `VeRBALDistribution` (used for the archive names, e.g. `VeRBAL-1.0-macos-aarch64.zip`). Leave the build number (`251.SNAPSHOT`) as it is: the bundled MPS plugins check their compatibility against it.
+   If the version or the branding changed: regenerate the splash screen and icons in `src/icons/`. The splash is a static image with the version baked in; the IDE does not render it. Without `--version`, the major.minor version from the branding in `VeRBAL.build` is used (or `VERSION` at the top of the script).
+
+   ```bash
+   python3 docs/branding/build_branding.py --version 1.1 --install
+   ```
+
+   Requires Python 3 with `fontTools` and `Pillow`, `rsvg-convert` (`brew install librsvg`) and the [Inter](https://rsms.me/inter/) font (looked up in the system/user font folders, TeX Live or `$INTER_DIR`).
+
+4. Run the build script:
 
    ```bash
    src/build.sh
@@ -48,10 +57,10 @@ VeRBAL can be built as a standalone IDE based on MPS, with its own branding and 
 
 On the first run, the script downloads the large build dependencies and verifies their checksums. They are not part of the repository:
 
-| Path                    | Contents                                                     | Size     |
-| ----------------------- | ------------------------------------------------------------ | -------- |
-| `src/lib/mps-generic/`  | Platform-independent MPS 2025.1.1 distribution               | ~1.1 GB  |
-| `src/lib/jbr/`          | JetBrains Runtime 21 for each target platform                 | ~1.7 GB  |
+| Path                   | Contents                                       | Size    |
+| ---------------------- | ---------------------------------------------- | ------- |
+| `src/lib/mps-generic/` | Platform-independent MPS 2025.1.1 distribution | ~1.1 GB |
+| `src/lib/jbr/`         | JetBrains Runtime 21 for each target platform  | ~1.7 GB |
 
 The distributions (~900 MB each) are written to `src/build/artifacts/VeRBALDistribution/`. To start the macOS build, unzip it and open `VeRBAL 1.0.app`. The app is not signed, so on first launch macOS may require _right-click → Open_.
 
@@ -63,16 +72,25 @@ The monitors generated from these models are tested in [stars-verbal-experiments
 
 ## 📁 Repository Structure
 
-| Path                           | Contents                                                         |
-| ------------------------------ | ---------------------------------------------------------------- |
-| `src/`                         | MPS project (languages, solutions)                               |
-| `src/lib/`                     | Project libraries (MPSExtensions, `icons.jar`), build downloads  |
-| `src/solutions/VeRBAL.build/`  | Build definition of the standalone IDE                           |
-| `src/icons/`                   | Branding of the standalone IDE (splash, icons)                   |
-| `src/build/`                   | Build output (not versioned)                                     |
-| `docs/`                        | Logo                                                             |
+| Path                             | Contents                                                                                                 |
+| -------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `src/`                           | MPS project (languages, solutions)                                                                       |
+| `src/lib/`                       | Project libraries (MPSExtensions, `icons.jar`), build downloads                                          |
+| `src/solutions/VeRBAL.build/`    | Build definition of the standalone IDE                                                                   |
+| `src/icons/`                     | Branding of the standalone IDE (splash, icons), generated by `docs/branding/build_branding.py --install` |
+| `src/tips/`                      | Tip of the Day texts of the standalone IDE                                                               |
+| `src/plugins/verbal.ide/`        | IDE plugin of the standalone IDE (examples browser, welcome hint)                                        |
+| `src/solutions/verbal.examples/` | Example rules shipped with the standalone IDE                                                            |
+| `src/build/`                     | Build output (not versioned)                                                                             |
+| `docs/`                          | README banner and logo; `docs/branding/` holds the generator for banner, mark, app icons and splash      |
 
 ## 🔗 Dependencies
 
 - [mbeddr MPSExtensions](https://github.com/jetbrains/mps-extensions) v2025.1
 - For the standalone build (downloaded by `src/build.sh`): [MPS 2025.1.1](https://download.jetbrains.com/mps/2025.1/MPS-2025.1.1.zip) (platform-independent) and [JetBrains Runtime](https://github.com/JetBrains/JetBrainsRuntime) 21.0.8
+
+---
+
+<p align="center">
+  <img src="./docs/VeRBAL_logo.svg" alt="VeRBAL logo" width="240">
+</p>

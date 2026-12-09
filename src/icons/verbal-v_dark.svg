@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><defs></defs><g transform="translate(6.815,7.986) scale(0.05343)"><linearGradient id="vd-g" gradientUnits="userSpaceOnUse" x1="-118.2" y1="-100.0" x2="92.4" y2="150.7"><stop offset="0" stop-color="#B4E04A"/><stop offset="0.45" stop-color="#9CCF26"/><stop offset="1" stop-color="#83B818"/></linearGradient>
+  <clipPath id="vd-clip"><polygon points="-400.00,-100.00 -7.65,-100.00 57.51,100.54 -400.00,100.54"/></clipPath>
+  <g>
+    <polyline points="298.15,304.86 0.00,38.20 -58.78,80.90 -36.33,11.80 -95.11,-30.90 -22.45,-30.90 0.00,-100.00 12.36,-61.96" fill="none" stroke="url(#vd-g)" stroke-width="20.25"
+              stroke-linejoin="miter" stroke-miterlimit="10" clip-path="url(#vd-clip)"/>
+    <polygon points="-10.65,-100.00 43.25,-100.00 77.33,4.87 111.40,-100.00 162.54,-100.00 97.38,100.54 54.51,100.54" fill="url(#vd-g)"/>
+    
+  </g></g></svg>
