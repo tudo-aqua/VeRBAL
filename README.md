@@ -40,13 +40,7 @@ VeRBAL can be built as a standalone IDE based on MPS, with its own branding and 
 1. Complete the setup above and make all VeRBAL languages in MPS.
 2. If you changed `VeRBAL.build`: right-click it and select _Rebuild Solution_ to regenerate the Ant scripts.
 3. If the version changed: update the branding version (major/minor) in `VeRBAL` and the `version` macro in `VeRBALDistribution` (used for the archive names, e.g. `VeRBAL-1.0-macos-aarch64.zip`). Leave the build number (`251.SNAPSHOT`) as it is: the bundled MPS plugins check their compatibility against it.
-   If the version or the branding changed: regenerate the splash screen and icons in `src/icons/`. The splash is a static image with the version baked in; the IDE does not render it. Without `--version`, the major.minor version from the branding in `VeRBAL.build` is used (or `VERSION` at the top of the script).
-
-   ```bash
-   python3 docs/branding/build_branding.py --version 1.1 --install
-   ```
-
-   Requires Python 3 with `fontTools` and `Pillow`, `rsvg-convert` (`brew install librsvg`) and the [Inter](https://rsms.me/inter/) font (looked up in the system/user font folders, TeX Live or `$INTER_DIR`).
+   The splash screen shows this version: `src/build.sh` renders it on every build (`docs/branding/build_branding.py --splash-only`). This needs Python 3 with `fontTools`, `rsvg-convert` (`brew install librsvg`) and the [Inter](https://rsms.me/inter/) font (looked up in the system/user font folders, TeX Live or `$INTER_DIR`). If the branding itself changed (logo, icons), regenerate all assets with `python3 docs/branding/build_branding.py --install` (additionally needs `Pillow`, and `iconutil` on macOS).
 
 4. Run the build script:
 

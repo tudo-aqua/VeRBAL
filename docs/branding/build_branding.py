@@ -14,6 +14,8 @@ Inter is looked up in $INTER_DIR, ~/Library/Fonts, /Library/Fonts and the TeX Li
 Run:      python3 docs/branding/build_branding.py                  -> docs/branding/out/ (incl. README banner)
           python3 docs/branding/build_branding.py --install        -> additionally copies the IDE assets to src/icons/
           python3 docs/branding/build_branding.py --version 1.1    -> splash shows "Version 1.1"
+          python3 docs/branding/build_branding.py --splash-only    -> only splash.png/splash@2x.png in src/icons/
+                                                                      (done by src/build.sh on every build)
 
 Splash version, first match wins: --version parameter > VERSION below > branding version in the MPS build model.
 """
@@ -333,7 +335,7 @@ def product_version():
         minor = re.search(r'role="3ZAF13">.*?value="([^"]+)"', block, re.S).group(1)
         return f"{major}.{minor}"
     except (OSError, ValueError, AttributeError):
-        return "1.0"
+        sys.exit(f"could not read the branding version from {BUILD_MODEL}; pass --version")
 
 
 def logo_parts():
@@ -491,10 +493,18 @@ def main():
     ap = argparse.ArgumentParser(description="Generate the VeRBAL branding assets.")
     ap.add_argument("--version", help='version text on the splash, e.g. "1.1" (overrides VERSION)')
     ap.add_argument("--install", action="store_true", help="copy the IDE assets to src/icons/")
+    ap.add_argument("--splash-only", action="store_true",
+                    help="only render the splash screen into src/icons/ (run by src/build.sh)")
     args = ap.parse_args()
 
     OUT.mkdir(exist_ok=True)
     version = args.version or VERSION or product_version()
+    if args.splash_only:
+        (OUT / "splash.svg").write_text(splash_svg(version=version))
+        rsvg(OUT / "splash.svg", ICONS_DIR / "splash.png", 640, 400)
+        rsvg(OUT / "splash.svg", ICONS_DIR / "splash@2x.png", 1280, 800)
+        print(f"splash screen for version {version} written to {ICONS_DIR}")
+        return
     files = {
         # transparent marks, natural aspect ratio (docs, slides, web)
         "verbal-mark.svg": mark_svg("grad"),

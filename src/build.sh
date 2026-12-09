@@ -10,7 +10,9 @@
 #   - generic MPS distribution  -> lib/mps-generic
 #   - JetBrains Runtime per OS  -> lib/jbr/<platform>
 #
-# Also compiles the VeRBAL IDE Support plugin (plugins/verbal.ide) into build/plugins.
+# Also renders the splash screen with the current version (docs/branding/build_branding.py --splash-only;
+# needs python3 with fontTools, rsvg-convert and the Inter font, see README) and compiles the
+# VeRBAL IDE Support plugin (plugins/verbal.ide) into build/plugins.
 #
 # Output: build/artifacts/VeRBALDistribution/
 set -euo pipefail
@@ -77,6 +79,12 @@ ant() {
   "$JAVA" -cp "$ANT_LIB/ant-launcher.jar" org.apache.tools.ant.launch.Launcher \
     -lib "$ANT_LIB" -lib "$MPS_HOME/lib/util-8.jar" \
     -Dmps_home="$MPS_HOME" "$@"
+}
+
+# --- splash screen: shows the branding version from the build model ----------
+python3 ../docs/branding/build_branding.py --splash-only || {
+  echo "Rendering the splash screen failed - see README (Standalone IDE) for the requirements." >&2
+  exit 1
 }
 
 ant -f plugins/verbal.ide/build.xml build
