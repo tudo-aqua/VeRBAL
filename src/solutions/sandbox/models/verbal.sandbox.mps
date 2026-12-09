@@ -684,14 +684,6 @@
           <ref role="2YAgWb" node="7N3uKgoMQvO" resolve="Car" />
         </node>
       </node>
-      <node concept="1iiXCh" id="1hKvMRb1iCu" role="2$Ys23">
-        <node concept="1ilqVl" id="1hKvMRb1iCv" role="1iiXHG">
-          <ref role="1ilqUB" node="fuz_OwvftX" resolve="indicatorOff" />
-        </node>
-        <node concept="2FpCWG" id="1hKvMRb1iCw" role="1iiXEG">
-          <ref role="2FpCZu" node="1hKvMRb1iCq" resolve="Utku" />
-        </node>
-      </node>
       <node concept="2ZlfYU" id="1hKvMRb1iQr" role="2$Ys23">
         <node concept="2ZsCvo" id="1hKvMRb1iQ$" role="2ZjEt5">
           <property role="2ZsCu1" value="30" />

@@ -6,6 +6,7 @@
     <devkit ref="00000000-0000-4000-0000-1de82b3a4936(jetbrains.mps.devkit.aspect.typesystem)" />
   </languages>
   <imports>
+    <import index="i0ns" ref="r:8dad3e06-460c-4837-b0b8-037782a7419e(verbal.kotlin.structure)" />
     <import index="skxi" ref="r:172e6a12-8f3f-4a5d-be7e-69142a8b91ad(verbal.visual.structure)" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" />
     <import index="7r6b" ref="r:37ba2f68-4fe9-447d-a752-83487bd07e0e(verbal.visual.behavior)" />
@@ -137,6 +138,10 @@
         <child id="1216391046856" name="descriptionBlock" index="QzAvj" />
       </concept>
       <concept id="1216390987552" name="jetbrains.mps.lang.typesystem.structure.QuickFixDescriptionBlock" flags="in" index="QznSV" />
+      <concept id="1174657487114" name="jetbrains.mps.lang.typesystem.structure.TypeOfExpression" flags="nn" index="1Z2H0r">
+        <child id="1174657509053" name="term" index="1Z2MuG" />
+      </concept>
+      <concept id="1176544042499" name="jetbrains.mps.lang.typesystem.structure.Node_TypeOperation" flags="nn" index="3JvlWi" />
     </language>
     <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
       <concept id="1153944233411" name="jetbrains.mps.baseLanguage.collections.structure.ForEachVariableReference" flags="nn" index="2GrUjf">
@@ -189,6 +194,9 @@
         <child id="6733348108486823193" name="leftExpression" index="1m5AlR" />
       </concept>
       <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI" />
+      <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
+        <child id="1177027386292" name="conceptArgument" index="cj9EA" />
+      </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
@@ -1344,6 +1352,74 @@
           </node>
         </node>
       </node>
+    </node>
+  </node>
+  <node concept="18kY7G" id="tmpTrule">
+    <property role="TrG5h" value="check_Scene_ConstraintTypes" />
+    <node concept="3clFbS" id="tmpT00q" role="18ibNy">
+      <node concept="2Gpval" id="tmpT00p" role="3cqZAp">
+        <node concept="2GrKxI" id="tmpT001" role="2Gsz3X">
+          <property role="TrG5h" value="constraint" />
+        </node>
+        <node concept="2OqwBi" id="tmpT00n" role="2GsD0m">
+          <node concept="1YBJjd" id="tmpT00l" role="2Oq$k0">
+            <ref role="1YBMHb" node="tmpTcr" resolve="scene" />
+          </node>
+          <node concept="3Tsc0h" id="tmpT00m" role="2OqNvi">
+            <ref role="3TtcxE" to="skxi:1Q1$JATu59U" resolve="constraints" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="tmpT00o" role="2LFqv$">
+          <node concept="3cpWs8" id="tmpT006" role="3cqZAp">
+            <node concept="3cpWsn" id="tmpT002" role="3cpWs9">
+              <property role="TrG5h" value="type" />
+              <node concept="3Tqbb2" id="tmpT005" role="1tU5fm" />
+              <node concept="2OqwBi" id="tmpU002" role="33vP2m">
+                <node concept="2GrUjf" id="tmpT003" role="2Oq$k0">
+                  <ref role="2Gs0qQ" node="tmpT001" resolve="constraint" />
+                </node>
+                <node concept="3JvlWi" id="tmpU001" role="2OqNvi" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbJ" id="tmpT00k" role="3cqZAp">
+            <node concept="3clFbS" id="tmpT00j" role="3clFbx">
+              <node concept="2MkqsV" id="tmpT00i" role="3cqZAp">
+                <node concept="Xl_RD" id="tmpT00g" role="2MkJ7o">
+                  <property role="Xl_RC" value="A scene constraint must be a Boolean expression" />
+                </node>
+                <node concept="2GrUjf" id="tmpT00h" role="1urrMF">
+                  <ref role="2Gs0qQ" node="tmpT001" resolve="constraint" />
+                </node>
+              </node>
+            </node>
+            <node concept="1Wc70l" id="tmpT00f" role="3clFbw">
+              <node concept="3y3z36" id="tmpT00d" role="3uHU7B">
+                <node concept="37vLTw" id="tmpT00b" role="3uHU7B">
+                  <ref role="3cqZAo" node="tmpT002" resolve="type" />
+                </node>
+                <node concept="10Nm6u" id="tmpT00c" role="3uHU7w" />
+              </node>
+              <node concept="3fqX7Q" id="tmpT00e" role="3uHU7w">
+                <node concept="2OqwBi" id="tmpT00a" role="3fr31v">
+                  <node concept="37vLTw" id="tmpT007" role="2Oq$k0">
+                    <ref role="3cqZAo" node="tmpT002" resolve="type" />
+                  </node>
+                  <node concept="1mIQ4w" id="tmpT009" role="2OqNvi">
+                    <node concept="chp4Y" id="tmpT008" role="cj9EA">
+                      <ref role="cht4Q" to="i0ns:295sYYsR7Lq" resolve="KBooleanType" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="tmpTcr" role="1YuTPh">
+      <property role="TrG5h" value="scene" />
+      <ref role="1YaFvo" to="skxi:u99FrayuB7" resolve="Scene" />
     </node>
   </node>
 </model>
