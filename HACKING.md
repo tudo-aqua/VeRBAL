@@ -1,0 +1,77 @@
+# Hacking on VeRBAL
+
+This guide is for working on VeRBAL itself: the languages, the IDE plugin and the build of the standalone IDE. To use VeRBAL, download the IDE instead (see [README](README.md#-installation)).
+
+## 🛠️ Setup
+
+Requires [JetBrains MPS 2025.1](https://www.jetbrains.com/mps/download/previous.html) and [MPSExtensions](https://github.com/jetbrains/mps-extensions/releases) 2025.1. Everything else is included in the repository.
+
+1. Install the latest MPS 2025.1.x. A clean installation is recommended.
+2. Clone this repository.
+3. Download the MPSExtensions 2025.1 release and extract it to `src/lib/de.itemis.mps.extensions/`, so that the plugin folders (e.g. `com.mbeddr.mpsutil.intentions`) are directly inside it.
+4. In MPS, open the `src/` directory as a project.
+5. Right-click `verbal.visual` and select _Make Language 'verbal.visual'_. The first build takes a few minutes.
+
+The libraries are referenced via relative paths and should be picked up automatically. If something does not resolve, check:
+
+- _Settings → Project Libraries_ contains `mps-extensions` pointing to `$PROJECT_DIR$/lib/de.itemis.mps.extensions`.
+- `verbal.visual` → _Module Properties_ → _Java_ lists `icons.jar` under _Libraries_.
+
+## 📦 Building the Standalone IDE
+
+VeRBAL can be built as a standalone IDE based on MPS, with its own branding and a bundled Java runtime, for Windows, Linux and macOS (Intel and Apple Silicon). The build is defined in the `VeRBAL.build` solution; the generated Ant scripts are `src/build.xml` and `src/buildDistribution.xml`.
+
+1. Complete the setup above and make all VeRBAL languages in MPS.
+2. If you changed `VeRBAL.build`: right-click it and select _Rebuild Solution_ to regenerate the Ant scripts.
+3. If the version changed: update the branding version (major/minor) in `VeRBAL` and the `version` macro in `VeRBALDistribution` (used for the archive names, e.g. `VeRBAL-1.0-macos-aarch64.zip`). Leave the build number (`251.SNAPSHOT`) as it is: the bundled MPS plugins check their compatibility against it.
+   The splash screen shows this version: `src/build.sh` renders it on every build (`docs/branding/build_branding.py --splash-only`). This needs Python 3 with `fontTools`, `rsvg-convert` (`brew install librsvg`) and the [Inter](https://rsms.me/inter/) font (looked up in the system/user font folders, TeX Live or `$INTER_DIR`). If the branding itself changed (logo, icons), regenerate all assets with `python3 docs/branding/build_branding.py --install` (additionally needs `Pillow`, and `iconutil` on macOS).
+
+4. Run the build script:
+
+   ```bash
+   src/build.sh
+   ```
+
+On the first run, the script downloads the large build dependencies and verifies their checksums. They are not part of the repository:
+
+| Path                   | Contents                                       | Size    |
+| ---------------------- | ---------------------------------------------- | ------- |
+| `src/lib/mps-generic/` | Platform-independent MPS 2025.1.1 distribution | ~1.1 GB |
+| `src/lib/jbr/`         | JetBrains Runtime 21 for each target platform  | ~1.7 GB |
+
+The distributions (~850 MB each) are written to `src/build/artifacts/VeRBALDistribution/`:
+
+| Archive                        | Platform              | Start                       |
+| ------------------------------ | --------------------- | --------------------------- |
+| `VeRBAL-1.0-macos-aarch64.zip` | macOS (Apple Silicon) | `VeRBAL.app`                |
+| `VeRBAL-1.0.macos.zip`         | macOS (Intel)         | `VeRBAL.app`                |
+| `VeRBAL-1.0.win.zip`           | Windows (x64)         | `VeRBAL 1.0\bin\verbal.bat` |
+| `VeRBAL-1.0.tar.gz`            | Linux (x64)           | `VeRBAL 1.0/bin/verbal.sh`  |
+
+Compared to plain MPS, the standalone IDE:
+
+- creates new projects with _File → New Project → VeRBAL Project_: a solution with a model that already uses `verbal.devkit`. More models are added with _New → VeRBAL Model_ on a solution.
+- hides language development (language projects, plain solution and empty projects).
+- leaves out plugins VeRBAL does not need, e.g. Terminal, Subversion, GitHub, Settings Sync, Tasks and Language Vis. Git and Markdown are included.
+- adds the _VeRBAL_ tool window with examples and links, VeRBAL tips and _Help → VeRBAL Examples_.
+
+The IDE plugin lives in `src/plugins/verbal.ide/`. The first step of `src/build.sh` compiles it to `src/build/plugins/verbal-ide/lib/verbal-ide.jar`; to test a plugin change without unpacking a new distribution, copy that jar into `plugins/verbal-ide/lib/` of an unpacked IDE (on macOS: `VeRBAL.app/Contents/plugins/verbal-ide/lib/`).
+
+## 📁 Repository Structure
+
+| Path                             | Contents                                                                                                 |
+| -------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `src/`                           | MPS project (languages, solutions)                                                                       |
+| `src/lib/`                       | Project libraries (MPSExtensions, `icons.jar`), build downloads                                          |
+| `src/solutions/VeRBAL.build/`    | Build definition of the standalone IDE                                                                   |
+| `src/icons/`                     | Branding of the standalone IDE (splash, icons), generated by `docs/branding/build_branding.py --install` |
+| `src/tips/`                      | Tip of the Day texts of the standalone IDE                                                               |
+| `src/plugins/verbal.ide/`        | IDE plugin of the standalone IDE (project and model templates, VeRBAL tool window, examples)             |
+| `src/solutions/verbal.examples/` | Example rules shipped with the standalone IDE                                                            |
+| `src/build/`                     | Build output (not versioned)                                                                             |
+| `docs/`                          | README banner and logo; `docs/branding/` holds the generator for banner, mark, app icons and splash      |
+
+## 🔗 Dependencies
+
+- [mbeddr MPSExtensions](https://github.com/jetbrains/mps-extensions) v2025.1
+- For the standalone build (downloaded by `src/build.sh`): [MPS 2025.1.1](https://download.jetbrains.com/mps/2025.1/MPS-2025.1.1.zip) (platform-independent) and [JetBrains Runtime](https://github.com/JetBrains/JetBrainsRuntime) 21.0.8
