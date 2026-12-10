@@ -3,7 +3,7 @@
   <name>VeRBAL IDE Support</name>
   <version>1.0</version>
   <vendor url="https://aqua.cs.tu-dortmund.de/research/projects/verbal/">TU Dortmund AQUA</vendor>
-  <description>Onboarding for the VeRBAL standalone IDE: VeRBAL pane, examples browser and welcome hint.</description>
+  <description>VeRBAL standalone IDE: project and model templates, VeRBAL pane, examples browser and welcome hint.</description>
 
   <depends>com.intellij.modules.platform</depends>
   <depends>jetbrains.mps.core</depends>

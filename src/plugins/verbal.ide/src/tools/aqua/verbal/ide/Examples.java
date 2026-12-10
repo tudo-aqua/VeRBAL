@@ -69,7 +69,7 @@ final class Examples {
         .setTitle("VeRBAL Examples")
         .setRenderer(SimpleListCellRenderer.<Example>create((label, example, index) ->
             label.setText("<html>" + escape(example.title())
-                + " <font color=gray>— " + escape(example.group()) + "</font></html>")))
+                + " <font color=gray>(" + escape(example.group()) + ")</font></html>")))
         .setNamerForFiltering(example -> example.title() + " " + example.group())
         .setItemChosenCallback(example -> open(project, example))
         .createPopup()
