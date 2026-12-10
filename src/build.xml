@@ -6,7 +6,7 @@
   <tstamp>
     <format property="date" pattern="yyyyMMdd" />
   </tstamp>
-  <property name="build.number" value="251.SNAPSHOT" />
+  <property name="build.number" value="251.28774.610" />
   <property name="mps_home" location="${basedir}/lib/mps-generic" />
   <property name="extensions_home" location="${basedir}/lib/de.itemis.mps.extensions" />
   <property name="artifacts.mpsTroveCollections" location="${mps_home}/plugins" />

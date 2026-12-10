@@ -23,7 +23,7 @@ VeRBAL can be built as a standalone IDE based on MPS, with its own branding and 
 
 1. Complete the setup above and make all VeRBAL languages in MPS.
 2. If you changed `VeRBAL.build`: right-click it and select _Rebuild Solution_ to regenerate the Ant scripts.
-3. If the version changed: update the branding version (major/minor) in `VeRBAL` and the `version` macro in `VeRBALDistribution` (used for the archive names, e.g. `VeRBAL-1.0-macos-aarch64.zip`). Leave the build number (`251.SNAPSHOT`) as it is: the bundled MPS plugins check their compatibility against it.
+3. If the version changed: update the branding version (major/minor) in `VeRBAL` and the `version` macro in `VeRBALDistribution` (used for the archive names, e.g. `VeRBAL-1.0-macos-aarch64.zip`). The build number (`251.28774.610`, shown in _About_) is the one of the bundled MPS 2025.1.1 (`src/lib/mps-generic/build.txt`): the bundled MPS and MPSExtensions plugins check their compatibility against it. Update it only together with the MPS version.
    The splash screen shows this version: `src/build.sh` renders it on every build (`docs/branding/build_branding.py --splash-only`). This needs Python 3 with `fontTools`, `rsvg-convert` (`brew install librsvg`) and the [Inter](https://rsms.me/inter/) font (looked up in the system/user font folders, TeX Live or `$INTER_DIR`). If the branding itself changed (logo, icons), regenerate all assets with `python3 docs/branding/build_branding.py --install` (additionally needs `Pillow`, and `iconutil` on macOS).
 
 4. Run the build script:
