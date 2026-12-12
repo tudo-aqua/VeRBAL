@@ -457,7 +457,7 @@
       </node>
       <node concept="3fjIbt" id="fuz_OwvhOc" role="3fjIaU">
         <property role="TrG5h" value="red/orange" />
-        <property role="3fjIaw" value="2aIImjHSbor/undefined" />
+        <property role="3fjIaw" value="2aIImjHS5IW/default" />
         <property role="3fjIlr" value="utku,|ego," />
       </node>
       <node concept="2YyI2p" id="1hKvMRcsNbz" role="2$78S3">
@@ -682,7 +682,7 @@
       </node>
       <node concept="3fjIbt" id="fuz_OwvhN0" role="3fjIaU">
         <property role="TrG5h" value="red/orange" />
-        <property role="3fjIaw" value="2aIImjHSbor/undefined" />
+        <property role="3fjIaw" value="2aIImjHS5IW/default" />
         <property role="3fjIlr" value="utku,|ego," />
       </node>
       <node concept="2YyI2p" id="1hKvMRcsNcJ" role="2$78S3">
