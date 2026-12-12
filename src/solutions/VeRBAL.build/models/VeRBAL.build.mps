@@ -374,7 +374,7 @@
         </node>
         <node concept="3_J27D" id="1hKvMRdv3Fu" role="3ZAF13">
           <node concept="3Mxwew" id="1hKvMRdv3Fv" role="3MwsjC">
-            <property role="3MwjfP" value="0" />
+            <property role="3MwjfP" value="1" />
           </node>
         </node>
         <node concept="NbPM2" id="1hKvMRdv3Fw" role="3ZAF12">
@@ -688,7 +688,7 @@
             </node>
           </node>
           <node concept="1zDrgl" id="1hKvMRdv3HZ" role="39821P">
-            <ref role="1zDrgn" node="1hKvMRdv3F0" resolve="VeRBAL 1.0" />
+            <ref role="1zDrgn" node="1hKvMRdv3F0" resolve="VeRBAL 1.1" />
           </node>
           <node concept="28jJK3" id="vbxSplash2x" role="39821P">
             <node concept="55IIr" id="vbxSplash2xP" role="28jJRO">
@@ -846,7 +846,7 @@
           <property role="1TblLn" value="version" />
           <node concept="NbPM2" id="1hKvMRdv3Ik" role="1TblLm">
             <node concept="3Mxwew" id="1hKvMRdv3Il" role="3MwsjC">
-              <property role="3MwjfP" value="1.0" />
+              <property role="3MwjfP" value="1.1" />
             </node>
           </node>
         </node>
@@ -878,7 +878,7 @@
       </node>
       <node concept="3_J27D" id="1hKvMRdv3Hf" role="m$_w8">
         <node concept="3Mxwew" id="1hKvMRdv3Hg" role="3MwsjC">
-          <property role="3MwjfP" value="1.0" />
+          <property role="3MwjfP" value="1.1" />
         </node>
       </node>
       <node concept="m$f5U" id="1hKvMRdv3Hh" role="m$_yh">
@@ -1869,7 +1869,7 @@
               <property role="1688n6" value="g" />
               <node concept="NbPM2" id="1hKvMRdv3Mo" role="1688n0">
                 <node concept="3Mxwew" id="1hKvMRdv3Mp" role="3MwsjC">
-                  <property role="3MwjfP" value="verbal1.0" />
+                  <property role="3MwjfP" value="verbal1.1" />
                 </node>
               </node>
             </node>
@@ -2250,7 +2250,7 @@
               <property role="1688n6" value="g" />
               <node concept="NbPM2" id="1hKvMRdv3OI" role="1688n0">
                 <node concept="3Mxwew" id="1hKvMRdv3OJ" role="3MwsjC">
-                  <property role="3MwjfP" value="verbal1.0" />
+                  <property role="3MwjfP" value="verbal1.1" />
                 </node>
               </node>
             </node>
@@ -2408,7 +2408,7 @@
                   <property role="1688n6" value="g" />
                   <node concept="NbPM2" id="1hKvMRdv3QI" role="1688n0">
                     <node concept="3Mxwew" id="1hKvMRdv3QJ" role="3MwsjC">
-                      <property role="3MwjfP" value="verbal1.0" />
+                      <property role="3MwjfP" value="verbal1.1" />
                     </node>
                   </node>
                 </node>
@@ -2851,7 +2851,7 @@
                   <property role="1688n6" value="g" />
                   <node concept="NbPM2" id="1hKvMRdv3Ss" role="1688n0">
                     <node concept="3Mxwew" id="1hKvMRdv3St" role="3MwsjC">
-                      <property role="3MwjfP" value="verbal1.0" />
+                      <property role="3MwjfP" value="verbal1.1" />
                     </node>
                   </node>
                 </node>
@@ -3226,7 +3226,7 @@
       <node concept="aVJcg" id="1hKvMRdv3Kd" role="aVJcv">
         <node concept="NbPM2" id="1hKvMRdv3Ke" role="aVJcq">
           <node concept="3Mxwew" id="1hKvMRdv3Kf" role="3MwsjC">
-            <property role="3MwjfP" value="1.0" />
+            <property role="3MwjfP" value="1.1" />
           </node>
         </node>
       </node>
@@ -3235,7 +3235,7 @@
   <node concept="26EafH" id="1hKvMRdv3WE">
     <property role="26FY9R" value="jetbrains.mps.Launcher" />
     <property role="TrG5h" value="VeRBALScripts" />
-    <ref role="1_kbm$" node="1hKvMRdv3F0" resolve="VeRBAL 1.0" />
+    <ref role="1_kbm$" node="1hKvMRdv3F0" resolve="VeRBAL 1.1" />
     <node concept="26EafG" id="1hKvMRdv3WF" role="26Ea7d">
       <property role="26EafJ" value="lib/annotations.jar" />
     </node>

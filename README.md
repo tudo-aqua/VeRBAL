@@ -24,10 +24,10 @@ Download the archive for your platform from the [latest release](https://github.
 
 | Platform              | Archive                        | Start                       |
 | --------------------- | ------------------------------ | --------------------------- |
-| macOS (Apple Silicon) | `VeRBAL-1.0-macos-aarch64.zip` | `VeRBAL.app`                |
-| macOS (Intel)         | `VeRBAL-1.0.macos.zip`         | `VeRBAL.app`                |
-| Windows (x64)         | `VeRBAL-1.0.win.zip`           | `VeRBAL 1.0\bin\verbal.bat` |
-| Linux (x64)           | `VeRBAL-1.0.tar.gz`            | `VeRBAL 1.0/bin/verbal.sh`  |
+| macOS (Apple Silicon) | `VeRBAL-1.1-macos-aarch64.zip` | `VeRBAL.app`                |
+| macOS (Intel)         | `VeRBAL-1.1.macos.zip`         | `VeRBAL.app`                |
+| Windows (x64)         | `VeRBAL-1.1.win.zip`           | `VeRBAL 1.1\bin\verbal.bat` |
+| Linux (x64)           | `VeRBAL-1.1.tar.gz`            | `VeRBAL 1.1/bin/verbal.sh`  |
 
 The macOS app is not signed, so on first launch macOS may require _right-click → Open_. VeRBAL keeps its settings separate from a regular MPS installation.
 

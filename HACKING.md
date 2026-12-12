@@ -23,7 +23,7 @@ VeRBAL can be built as a standalone IDE based on MPS, with its own branding and 
 
 1. Complete the setup above and make all VeRBAL languages in MPS.
 2. If you changed `VeRBAL.build`: right-click it and select _Rebuild Solution_ to regenerate the Ant scripts.
-3. If the version changed: update the branding version (major/minor) in `VeRBAL` and the `version` macro in `VeRBALDistribution` (used for the archive names, e.g. `VeRBAL-1.0-macos-aarch64.zip`). The build number (`251.28774.610`, shown in _About_) is the one of the bundled MPS 2025.1.1 (`src/lib/mps-generic/build.txt`): the bundled MPS and MPSExtensions plugins check their compatibility against it. Update it only together with the MPS version.
+3. If the version changed: update the branding version (major/minor) in `VeRBAL` and the `version` macro in `VeRBALDistribution` (used for the archive names, e.g. `VeRBAL-1.1-macos-aarch64.zip`), and the path selector `verbal1.1` in the launcher properties of all platforms (the folder name for settings, caches and logs). The build number (`251.28774.610`, shown in _About_) is the one of the bundled MPS 2025.1.1 (`src/lib/mps-generic/build.txt`): the bundled MPS and MPSExtensions plugins check their compatibility against it. Update it only together with the MPS version.
    The splash screen shows this version: `src/build.sh` renders it on every build (`docs/branding/build_branding.py --splash-only`). This needs Python 3 with `fontTools`, `rsvg-convert` (`brew install librsvg`) and the [Inter](https://rsms.me/inter/) font (looked up in the system/user font folders, TeX Live or `$INTER_DIR`). If the branding itself changed (logo, icons), regenerate all assets with `python3 docs/branding/build_branding.py --install` (additionally needs `Pillow`, and `iconutil` on macOS).
 
 4. Run the build script:
@@ -43,10 +43,10 @@ The distributions (~850 MB each) are written to `src/build/artifacts/VeRBALDistr
 
 | Archive                        | Platform              | Start                       |
 | ------------------------------ | --------------------- | --------------------------- |
-| `VeRBAL-1.0-macos-aarch64.zip` | macOS (Apple Silicon) | `VeRBAL.app`                |
-| `VeRBAL-1.0.macos.zip`         | macOS (Intel)         | `VeRBAL.app`                |
-| `VeRBAL-1.0.win.zip`           | Windows (x64)         | `VeRBAL 1.0\bin\verbal.bat` |
-| `VeRBAL-1.0.tar.gz`            | Linux (x64)           | `VeRBAL 1.0/bin/verbal.sh`  |
+| `VeRBAL-1.1-macos-aarch64.zip` | macOS (Apple Silicon) | `VeRBAL.app`                |
+| `VeRBAL-1.1.macos.zip`         | macOS (Intel)         | `VeRBAL.app`                |
+| `VeRBAL-1.1.win.zip`           | Windows (x64)         | `VeRBAL 1.1\bin\verbal.bat` |
+| `VeRBAL-1.1.tar.gz`            | Linux (x64)           | `VeRBAL 1.1/bin/verbal.sh`  |
 
 Compared to plain MPS, the standalone IDE:
 

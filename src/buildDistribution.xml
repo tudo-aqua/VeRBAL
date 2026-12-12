@@ -4,7 +4,7 @@
   <property name="build.tmp" location="${build.dir}/tmp/VeRBALDistribution" />
   <property name="build.layout" location="${build.dir}/artifacts/VeRBALDistribution" />
   <property name="mps_home" location="${basedir}/lib/mps-generic" />
-  <property name="version" value="1.0" />
+  <property name="version" value="1.1" />
   <property name="artifacts.VeRBAL" location="${build.dir}/artifacts/VeRBAL" />
   <property file="${artifacts.VeRBAL}/build.properties" prefix="import.VeRBAL" />
   <property name="VeRBAL.date" value="${import.VeRBAL.VeRBAL.date}" />
@@ -61,7 +61,7 @@
           <replaceregex pattern="\$build\$" replace="${VeRBAL.build.number}" flags="g" />
         </tokenfilter>
         <tokenfilter>
-          <replaceregex pattern="\$path\.selector\$" replace="verbal1.0" flags="g" />
+          <replaceregex pattern="\$path\.selector\$" replace="verbal1.1" flags="g" />
         </tokenfilter>
         <fixcrlf eol="lf" eof="remove" />
       </filterchain>
@@ -110,7 +110,7 @@
           <replaceregex pattern="\$build\$" replace="${VeRBAL.build.number}" flags="g" />
         </tokenfilter>
         <tokenfilter>
-          <replaceregex pattern="\$path\.selector\$" replace="verbal1.0" flags="g" />
+          <replaceregex pattern="\$path\.selector\$" replace="verbal1.1" flags="g" />
         </tokenfilter>
         <fixcrlf eol="crlf" eof="remove" />
       </filterchain>
@@ -153,7 +153,7 @@
           <replaceregex pattern="\$build\$" replace="${VeRBAL.build.number}" flags="g" />
         </tokenfilter>
         <tokenfilter>
-          <replaceregex pattern="\$path\.selector\$" replace="verbal1.0" flags="g" />
+          <replaceregex pattern="\$path\.selector\$" replace="verbal1.1" flags="g" />
         </tokenfilter>
         <fixcrlf eol="lf" eof="remove" />
       </filterchain>
@@ -223,7 +223,7 @@
           <replaceregex pattern="\$build\$" replace="${VeRBAL.build.number}" flags="g" />
         </tokenfilter>
         <tokenfilter>
-          <replaceregex pattern="\$path\.selector\$" replace="verbal1.0" flags="g" />
+          <replaceregex pattern="\$path\.selector\$" replace="verbal1.1" flags="g" />
         </tokenfilter>
         <fixcrlf eol="lf" eof="remove" />
       </filterchain>

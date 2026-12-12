@@ -6,13 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.1] - 2026-12-12
+
 ### Changed
 
 - The default road border of a scene is now _undefined_ instead of _barrier_. Borders that are not set are not checked.
 
 ### Fixed
 
-- Generated monitors now check the road borders of each scene. A _lane_ border requires an adjacent driving lane next to the outermost actor lane, and a _barrier_ border requires that there is none.
+- Generated monitors now check the road borders of each scene. A _lane_ border requires an adjacent driving lane next to the outermost actor lane, and a _barrier_ border requires that there is none ([#4](https://github.com/tudo-aqua/VeRBAL/issues/4)).
+- The Lane Change and Overtaking Right examples now require a broken lane marking where the ego vehicle changes lanes or overtakes.
+
 ## [1.0] - 2026-12-10
 
 First release of the standalone VeRBAL IDE.
@@ -25,4 +29,6 @@ First release of the standalone VeRBAL IDE.
 - Bundled examples (Lane Change, Emergency Lane, Getting Overtaken, Overtaking Right, Overtaking as Truck) via _Help → VeRBAL Examples_.
 - VeRBAL pane with examples, help and links, and VeRBAL tips in _Tip of the Day_.
 
+[Unreleased]: https://github.com/tudo-aqua/VeRBAL/compare/v1.1...HEAD
+[1.1]: https://github.com/tudo-aqua/VeRBAL/compare/v1.0...v1.1
 [1.0]: https://github.com/tudo-aqua/VeRBAL/releases/tag/v1.0

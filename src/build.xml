@@ -110,7 +110,7 @@
     <mkdir dir="${build.tmp}/default/branding.jar/idea" />
     <echoxml file="${build.tmp}/default/branding.jar/idea/IdeaApplicationInfo.xml">
       <component>
-        <version major="1" minor="0.0" eap="false" />
+        <version major="1" minor="1.0" eap="false" />
         <company name="TU Dortmund AQUA" url="https://aqua.cs.tu-dortmund.de/research/projects/verbal/" copyrightStart="2025" />
         <build number="${build.number}" date="${date}" />
         <logo url="/splash.png" textcolor="FFFFFF" progressColor="FFFFFF" />
@@ -210,7 +210,7 @@
       <idea-plugin xmlns:xi="http://www.w3.org/2001/XInclude">
         <id>VeRBAL</id>
         <name>VeRBAL</name>
-        <version>1.0</version>
+        <version>1.1</version>
         <depends>com.intellij.modules.platform</depends>
         <depends>jetbrains.mps.core</depends>
         <depends>de.itemis.mps.editor.diagram</depends>
@@ -1262,7 +1262,7 @@
       <zipfileset file="${basedir}/languages/verbal.kotlin.source/verbal.kotlin.source.mpl" prefix="module" />
       <zipfileset dir="${build.tmp}/customProcessors/copyModels/languages-verbal.kotlin.source-models" prefix="module/models" />
     </jar>
-    <echo file="${build.layout}/build.number">build.number=${build.number}${line.separator}date=${date}${line.separator}version=1.0</echo>
+    <echo file="${build.layout}/build.number">build.number=${build.number}${line.separator}date=${date}${line.separator}version=1.1</echo>
     <copy todir="${build.layout}">
       <fileset file="${mps_home}/build.txt" />
       <filterchain>
