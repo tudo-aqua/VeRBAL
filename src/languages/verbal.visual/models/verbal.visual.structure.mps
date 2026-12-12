@@ -654,7 +654,7 @@
     <property role="3F6X1D" value="3971793177416329006" />
     <property role="3GE5qa" value="util" />
     <property role="TrG5h" value="RoadBorder" />
-    <ref role="1H5jkz" node="3suDdBPe6sJ" resolve="BARRIER" />
+    <ref role="1H5jkz" node="3suDdBPe6vG" resolve="UNDEFINED" />
     <node concept="25R33" id="3suDdBPe6sJ" role="25R1y">
       <property role="3tVfz5" value="3971793177416329007" />
       <property role="TrG5h" value="BARRIER" />
