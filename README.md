@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./docs/VeRBAL_logo.svg" alt="VeRBAL logo" width="240">
+  <img src="./docs/verbal-banner.svg" alt="VeRBAL logo">
 </p>
 
 <h1 align="center">VeRBAL: Vehicle Requirements Specification and Behavior Analysis Language</h1>
@@ -54,16 +54,12 @@ To work on VeRBAL itself (languages, IDE plugin, building the standalone IDE), s
 
 VeRBAL is licensed under the [Apache License, Version 2.0](LICENSE). The TU Dortmund and AQUA logos are trademarks of TU Dortmund University and are not covered by this license. Dependencies, especially MPS, MPSExtensions and the JetBrains Runtime bundled with the standalone IDE, use other licenses: see [NOTICE](NOTICE). The license texts are included in the distributions under `license/` and `jbr/legal/`.
 
-[^1]:
-    Schallau, T., Mäckel, D., Naujokat, S., & Howar, F. (2024). STARS: A tool for measuring scenario coverage when testing autonomous robotic systems. In B. Sangchoolie, R. Adler, R. Hawkins, P. Schleiss, A. Arteconi, & A. Mancini (Eds.), _Dependable computing – EDCC 2024 workshops_ (pp. 62–70). Springer Nature Switzerland. https://doi.org/10.1007/978-3-031-56776-6_6
+[^1]: Schallau, T., Mäckel, D., Naujokat, S., & Howar, F. (2024). STARS: A tool for measuring scenario coverage when testing autonomous robotic systems. In B. Sangchoolie, R. Adler, R. Hawkins, P. Schleiss, A. Arteconi, & A. Mancini (Eds.), _Dependable computing – EDCC 2024 workshops_ (pp. 62–70). Springer Nature Switzerland. https://doi.org/10.1007/978-3-031-56776-6_6
 
-[^2]:
-    JetBrains. (2025). _JetBrains MPS_ (Version 2025.1) [Computer software]. https://www.jetbrains.com/mps/
+[^2]: JetBrains. (2025). _JetBrains MPS_ (Version 2025.1) [Computer software]. https://www.jetbrains.com/mps/
 
-[^3]:
-    MPS-extensions contributors. (2025). _MPS-extensions_ (Version 2025.1) [Computer software]. https://github.com/JetBrains/MPS-extensions
+[^3]: MPS-extensions contributors. (2025). _MPS-extensions_ (Version 2025.1) [Computer software]. https://github.com/JetBrains/MPS-extensions
 
-[^4]:
-    Schmid, D., Pawlinorz, N., & Schallau, T. (2026). _Data from: From traffic rules to executable monitors: A visual DSL for specifying driving requirements_ [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23078635
+[^4]: Schmid, D., Pawlinorz, N., & Schallau, T. (2026). _Data from: From traffic rules to executable monitors: A visual DSL for specifying driving requirements_ [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23078635
 
 ---
